@@ -28,7 +28,7 @@ The page also includes:
 - **Signposts** describing the results that would change the page.
 - **A method note and source library** so every empirical claim can be checked.
 
-Evidence is current to **22 December 2026**. The page is dated, carries no ads, sponsors or analytics, and accepts corrections through GitHub issues.
+Evidence is current to **22 December 2026**. The page is dated, carries no ads, sponsors or first-party analytics, and accepts corrections through GitHub issues.
 
 ## Features
 
@@ -92,7 +92,7 @@ There are no environment variables or secrets.
 | `theme.js` | Applies the stored or OS colour theme before first paint |
 | `app.js` | Theme toggle, optional casebook filter, section highlighting |
 
-The page loads Chakra Petch, IBM Plex Sans and JetBrains Mono from Google Fonts. If fonts fail to load, the system fallbacks in `tokens.css` apply. The strict CSP allows styles from `fonts.googleapis.com` and fonts from `fonts.gstatic.com` only.
+The page loads Chakra Petch, IBM Plex Sans and JetBrains Mono from Google Fonts. If fonts fail to load, the system fallbacks in `tokens.css` apply. The strict CSP allows styles from `fonts.googleapis.com` and fonts from `fonts.gstatic.com` only. Cloudflare’s zone-level Web Analytics beacon is blocked by the CSP, so the page loads no third-party JavaScript; if host analytics is wanted later, add `https://static.cloudflareinsights.com` to `script-src` and update the privacy wording.
 
 ## Project Structure
 
