@@ -1,5 +1,5 @@
-/* Julian Unified UI tokens. Source: thebooleanjulian-branding/tokens/unified.json.
-   This is the only stylesheet allowed to contain raw colour values. */
+/* Julian Unified UI tokens. Source: tbj-brand tokens/unified.json (local clone:
+   thebooleanjulian-branding). This is the only stylesheet allowed to contain raw colour values. */
 
 :root,
 [data-theme="dark"] {
