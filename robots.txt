@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ai-for-and-against.thebooleanjulian.dev/sitemap.xml
