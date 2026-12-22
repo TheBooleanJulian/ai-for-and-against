@@ -178,7 +178,7 @@ Hosted on **Cloudflare Workers (static assets)** at `ai-for-and-against.theboole
 - `wrangler.jsonc` serves the repository root and uses `.assetsignore` to exclude non-site files. `not_found_handling` is `404-page`.
 - The custom domain is declared as a Workers custom domain; certificate and DNS are managed by Cloudflare.
 - Deploy manually from `main` with `npx wrangler deploy`.
-- For push-to-deploy, connect the repository in the Cloudflare dashboard under Workers Builds with a blank build command and `npx wrangler deploy` as the deploy command. This is also what makes the daily watch commits go live without a manual deploy.
+- For push-to-deploy, connect the repository in the Cloudflare dashboard under Workers Builds with a blank build command (or `npm run build`) and `npx wrangler deploy` as the deploy command. `wrangler.jsonc` runs a no-op `npm run build` syntax check on every deploy, so either build-command setting works. This is also what makes the daily watch commits go live without a manual deploy.
 - Rollback: remove the `routes` entry in `wrangler.jsonc` and redeploy, or roll back to a previous Worker version in the Cloudflare dashboard.
 
 ## Editorial method

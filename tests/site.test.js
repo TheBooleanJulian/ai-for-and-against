@@ -128,6 +128,7 @@ test("wrangler config serves the repo root as static assets on the custom domain
   assert.equal(config.account_id, "c580c4403524273d1bece674117472dd");
   assert.equal(config.assets.directory, ".");
   assert.equal(config.assets.not_found_handling, "404-page");
+  assert.deepEqual(config.build, { command: "npm run build" });
   assert.deepEqual(config.routes, [{ pattern: "ai-for-and-against.thebooleanjulian.dev", custom_domain: true }]);
   const ignoreLines = read(".assetsignore").split(/\r?\n/);
   for (const excluded of [".git", ".github", "README.md", "LICENSE", "wrangler.jsonc", "tests", "docs", "scripts"]) {
