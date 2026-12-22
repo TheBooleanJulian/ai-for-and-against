@@ -1,0 +1,26 @@
+# Keep non-site files out of the Workers static assets upload.
+.git
+.github
+.wrangler
+.wrangler-dry
+.claude
+.vscode
+node_modules
+tests
+docs
+README.md
+AGENTS.md
+CHANGELOG.md
+LICENSE
+COMMERCIAL-LICENSE.md
+wrangler.jsonc
+package.json
+package-lock.json
+.tbj.toml
+.editorconfig
+.assetsignore
+.gitignore
+desktop.ini
+Thumbs.db
+.DS_Store
+*.log

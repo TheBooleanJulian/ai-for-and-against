@@ -1,0 +1,1169 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI, For and Against — What the evidence actually says</title>
+  <meta name="description" content="A balanced, research-backed casebook on AI and generative AI: the strongest arguments for and against, graded by evidence strength and paired with their limits.">
+  <meta name="author" content="TheBooleanJulian">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#05060d">
+  <link rel="canonical" href="https://ai-for-and-against.thebooleanjulian.dev/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AI, For and Against">
+  <meta property="og:title" content="AI, For and Against — What the evidence actually says">
+  <meta property="og:description" content="Both sides get their strongest honest arguments. Weak ones are left out. A research-backed casebook on AI and generative AI.">
+  <meta property="og:url" content="https://ai-for-and-against.thebooleanjulian.dev/">
+  <meta property="og:image" content="https://ai-for-and-against.thebooleanjulian.dev/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="AI, For and Against — a research-backed casebook on what the evidence says about AI.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AI, For and Against — What the evidence actually says">
+  <meta name="twitter:description" content="Nine evidence-graded arguments for, nine against, and a clear account of what the research does not show.">
+  <meta name="twitter:image" content="https://ai-for-and-against.thebooleanjulian.dev/og-image.png">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
+  <script src="/theme.js"></script>
+  <link rel="stylesheet" href="/tokens.css">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="topbar" id="top">
+    <div class="wrap topbar__inner">
+      <a class="brand" href="#top" aria-label="AI, For and Against — top of page">
+        <span class="brand__mark signal" aria-hidden="true"></span>
+        <span class="brand__text">AI / For &amp; Against</span>
+      </a>
+      <nav class="topnav" aria-label="Page sections">
+        <a href="#overview">Overview</a>
+        <a href="#casebook">Casebook</a>
+        <a href="#shared">Shared ground</a>
+        <a href="#fallacies">Fallacy filter</a>
+        <a href="#sources">Sources</a>
+      </nav>
+      <div class="topbar__actions">
+        <a class="icon-btn" href="https://github.com/TheBooleanJulian/ai-for-and-against" target="_blank" rel="noopener noreferrer" aria-label="Source code and corrections on GitHub" title="GitHub">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M9 19c-4.3 1.4-4.3-2.2-6-2.6m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.7-1.4 5.7-6.2a4.8 4.8 0 0 0-1.3-3.3 4.5 4.5 0 0 0-.1-3.3s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.4 0C6.5 2.8 5.4 3.1 5.4 3.1a4.5 4.5 0 0 0-.1 3.3A4.8 4.8 0 0 0 4 9.7c0 4.8 2.9 5.9 5.7 6.2-.4.4-.6.9-.6 1.5V21"/>
+          </svg>
+        </a>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to light theme" title="Switch theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <div class="hero__hairline signal" aria-hidden="true"></div>
+          <p class="eyebrow">Evidence review <span class="eyebrow__sep">/</span> Updated 22 Dec 2026</p>
+          <h1 class="hero__title" id="hero-title">
+            <span class="hero__line">AI, for</span>
+            <span class="hero__line">and against</span>
+          </h1>
+          <p class="hero__lede">A research-backed casebook on artificial intelligence and generative AI. Both sides get their strongest honest arguments. Weak ones are left out.</p>
+          <p class="hero__body">Every case file states a claim, the evidence behind it and what that evidence does not show. We separate what studies measure from what advocates predict, grade the strength of the evidence, and say plainly where the research is still too thin to call.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary btn--lg" href="#casebook">Open the casebook</a>
+            <a class="btn btn--lg" href="#method">How we judge evidence</a>
+          </div>
+          <p class="hero__meta">
+            <span>18 CASE FILES</span><span class="sep">/</span>
+            <span>09 FOR</span><span class="sep">/</span>
+            <span>09 AGAINST</span><span class="sep">/</span>
+            <span>NO ADS, NO SPONSORS</span>
+          </p>
+        </div>
+
+        <aside class="panel panel--bracket snapshot" aria-labelledby="snapshot-title">
+          <h2 class="panel__title" id="snapshot-title">Four numbers that frame the debate <span>2024–30</span></h2>
+          <dl class="stat-grid">
+            <div class="stat">
+              <dt class="stat__label">Population adoption of generative AI in three years</dt>
+              <dd class="stat__value">53<span class="stat__unit">%</span></dd>
+              <dd class="stat__note">Faster than the PC or the internet. 88% of surveyed organisations use AI in at least one function.</dd>
+            </div>
+            <div class="stat">
+              <dt class="stat__label">Measured productivity gain in support and software tasks</dt>
+              <dd class="stat__value">14–26<span class="stat__unit">%</span></dd>
+              <dd class="stat__note">Task-specific gains. Complex, high-context work can show no gain or a slowdown.</dd>
+            </div>
+            <div class="stat">
+              <dt class="stat__label">Relative employment gap, ages 22–25, most AI-exposed occupations</dt>
+              <dd class="stat__value">~19<span class="stat__unit">%</span></dd>
+              <dd class="stat__note">By June 2026. Descriptive, not proven causal; no economy-wide displacement observed.</dd>
+            </div>
+            <div class="stat">
+              <dt class="stat__label">Projected data-centre electricity demand, 2030</dt>
+              <dd class="stat__value">945<span class="stat__unit">TWh</span></dd>
+              <dd class="stat__note">Up from ~415 TWh in 2024. IEA Base Case; the 2035 range across scenarios is 700–1,700 TWh.</dd>
+            </div>
+          </dl>
+          <p class="snapshot__foot">Sources: Stanford AI Index 2026; Stanford Digital Economy Lab 2026; IEA 2025. Each figure comes with a scope and a caveat—the case files unpack both.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section--tight section--line" id="overview" aria-labelledby="overview-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="kicker"><span class="dot dot--cyan" aria-hidden="true"></span> The short version</p>
+            <h2 class="section-title" id="overview-title">What the evidence supports</h2>
+          </div>
+          <p class="section-head__intro">There is no single score for AI. Four findings survive contact with the research; most disagreements are about weight, distribution and governance.</p>
+        </div>
+
+        <div class="verdict-grid">
+          <article class="verdict">
+            <span class="badge badge--success">Well supported</span>
+            <h3>Structured tasks: real gains</h3>
+            <p>Across writing, customer support and software experiments, AI assistants raise speed and output for many workers—especially novices. The effect shrinks or reverses on complex, high-context work.</p>
+            <div class="verdict__links">
+              <a class="text-link" href="#for-01">For 01</a>
+              <a class="text-link" href="#for-02">For 02</a>
+            </div>
+          </article>
+          <article class="verdict">
+            <span class="badge badge--success">Well supported</span>
+            <h3>Fluency is not accuracy</h3>
+            <p>Hallucination has not been engineered away. Legal research tools hallucinated in 17–33% of preregistered queries, and benchmark error rates still vary widely by model and task.</p>
+            <div class="verdict__links">
+              <a class="text-link" href="#against-01">Against 01</a>
+              <a class="text-link" href="#for-05">For 05</a>
+            </div>
+          </article>
+          <article class="verdict">
+            <span class="badge badge--warning">Emerging</span>
+            <h3>The pressure point is entry-level work</h3>
+            <p>Payroll data show no economy-wide collapse, but a widening employment gap for young workers in AI-exposed occupations. The pattern is real; the size of AI’s causal share is not settled.</p>
+            <div class="verdict__links">
+              <a class="text-link" href="#against-03">Against 03</a>
+              <a class="text-link" href="#for-02">For 02</a>
+            </div>
+          </article>
+          <article class="verdict">
+            <span class="badge">Normative</span>
+            <h3>The net verdict is political</h3>
+            <p>Evidence cannot tell you how much to weigh consumer surplus against displaced workers, or speed against energy and concentration. Those are choices about rules, ownership and consent.</p>
+            <div class="verdict__links">
+              <a class="text-link" href="#against-05">Against 05</a>
+              <a class="text-link" href="#against-06">Against 06</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--line" id="casebook" aria-labelledby="casebook-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="kicker"><span class="dot dot--cyan" aria-hidden="true"></span> The casebook</p>
+            <h2 class="section-title" id="casebook-title">Both cases, strongest form first</h2>
+          </div>
+          <p class="section-head__intro">Nine arguments for, nine against. Each is steelmanned, graded by the evidence behind it, and paired with its limits. The filters are optional; all 18 case files are in this page.</p>
+        </div>
+
+        <div class="casebook__bar" id="casebook-bar" hidden>
+          <div class="filter-group" role="group" aria-label="Filter case files by side">
+            <button class="filter-btn" type="button" data-filter="both" aria-pressed="true">Both sides <span class="filter-btn__count">18</span></button>
+            <button class="filter-btn" type="button" data-filter="for" aria-pressed="false">For <span class="filter-btn__count">09</span></button>
+            <button class="filter-btn" type="button" data-filter="against" aria-pressed="false">Against <span class="filter-btn__count">09</span></button>
+          </div>
+          <p class="casebook__hint" id="filter-status" aria-live="polite">Showing all 18 case files.</p>
+        </div>
+
+        <div class="casebook__grid" id="casebook-grid">
+          <div class="side side--for" data-side="for">
+            <div class="side__head">
+              <div class="side__label side__label--for"><span class="side__swatch" aria-hidden="true"></span> For <span class="side__count">09 FILES</span></div>
+              <h3 class="side__title">The case that AI creates real, broad value</h3>
+            </div>
+            <div class="cards">
+
+              <article class="card" id="for-01">
+                <header class="card__meta">
+                  <span class="card__side card__side--for"><span class="dot dot--cyan" aria-hidden="true"></span> For 01</span>
+                  <span class="badge badge--success">Strong evidence</span>
+                </header>
+                <h3 class="card__title">On well-scoped tasks, generative AI produces large, measurable gains.</h3>
+                <p class="card__label">What the evidence shows</p>
+                <ul class="evidence">
+                  <li>A preregistered experiment with <strong>453 college-educated professionals</strong> found ChatGPT cut average time on professional writing tasks by <strong>40%</strong> and raised graded quality by <strong>18%</strong>.</li>
+                  <li>At a Fortune 500 software firm, support agents resolved <strong>14% more issues per hour</strong> on average; novice and low-skilled agents gained <strong>34%</strong>.</li>
+                  <li>Across three randomized field experiments with <strong>~4,900 developers</strong> at Microsoft, Accenture and a Fortune 100 company, an AI coding assistant raised completed tasks by <strong>26%</strong> on average.</li>
+                  <li>In a field experiment with 758 BCG consultants, those working inside the AI capability frontier completed <strong>12.2% more tasks</strong>, <strong>25.1% faster</strong>, at <strong>over 40% higher quality</strong>.</li>
+                </ul>
+                <p class="card__label">Limits and what it doesn’t show</p>
+                <p class="card__limits"><strong>Not a universal speed-up.</strong> METR’s 2025 trial found 16 experienced open-source maintainers were 19% slower on their own complex repositories; its 2026 follow-up was inconclusive because of selection effects. Gains depend on the task, tool, experience and how output is checked.</p>
+                <div class="card__sources">
+                  <p class="card__label">Sources</p>
+                  <div class="chips">
+                    <a class="chip" href="https://www.science.org/doi/10.1126/science.adh2586" target="_blank" rel="noopener noreferrer">Noy &amp; Zhang 2023</a>
+                    <a class="chip" href="https://www.nber.org/papers/w31161" target="_blank" rel="noopener noreferrer">Brynjolfsson et al. 2025</a>
+                    <a class="chip" href="https://blueprintlabs.mit.edu/research/the-effects-of-generative-ai-on-high-skilled-work-evidence-from-three-field-experiments-with-software-developers/" target="_blank" rel="noopener noreferrer">Cui et al. 2026</a>
+                    <a class="chip" href="https://pubsonline.informs.org/doi/10.1287/orsc.2025.21838" target="_blank" rel="noopener noreferrer">Dell’Acqua et al. 2026</a>
+                    <a class="chip" href="https://metr.org/blog/2026-02-24-uplift-update" target="_blank" rel="noopener noreferrer">METR 2026</a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="card" id="for-02">
+                <header class="card__meta">
+                  <span class="card__side card__side--for"><span class="dot dot--cyan" aria-hidden="true"></span> For 02</span>
+                  <span class="badge badge--cyan">Moderate evidence</span>
+                </header>
+                <h3 class="card__title">It raises the floor for less-experienced workers.</h3>
+                <p class="card__label">What the evidence shows</p>
+                <ul class="evidence">
+                  <li>In the writing experiment, <strong>lower-ability writers gained more</strong>, and the performance gap between stronger and weaker workers narrowed—contrary to fears that AI would mainly help an elite.</li>
+                  <li>Among support agents, novice and low-skilled workers gained <strong>34%</strong> in issues resolved per hour, while the most experienced saw minimal improvement.</li>
+                  <li>In the BCG trial, bottom-half-skill consultants improved performance by <strong>43%</strong> inside the frontier, versus <strong>17%</strong> for the top half.</li>
+                  <li>In the short-story experiment, less-creative writers’ stories gained <strong>10.7% in novelty</strong> and <strong>11.5% in usefulness</strong>, catching up to more creative peers.</li>
+                </ul>
+                <p class="card__label">Limits and what it doesn’t show</p>
+                <p class="card__limits"><strong>Task gains are not career gains.</strong> The same compression may reduce demand for junior roles (see <a href="#against-03">Against 03</a>). Benefits assume access to capable tools, and some studies find no advantage—or a disadvantage—for experienced workers on unfamiliar or complex work.</p>
+                <div class="card__sources">
+                  <p class="card__label">Sources</p>
+                  <div class="chips">
+                    <a class="chip" href="https://www.science.org/doi/10.1126/science.adh2586" target="_blank" rel="noopener noreferrer">Noy &amp; Zhang 2023</a>
+                    <a class="chip" href="https://www.nber.org/papers/w31161" target="_blank" rel="noopener noreferrer">Brynjolfsson et al. 2025</a>
+                    <a class="chip" href="https://pubsonline.informs.org/doi/10.1287/orsc.2025.21838" target="_blank" rel="noopener noreferrer">Dell’Acqua et al. 2026</a>
+                    <a class="chip" href="https://www.science.org/doi/10.1126/sciadv.adn5290" target="_blank" rel="noopener noreferrer">Doshi &amp; Hauser 2024</a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="card" id="for-03">
+                <header class="card__meta">
+                  <span class="card__side card__side--for"><span class="dot dot--cyan" aria-hidden="true"></span> For 03</span>
+                  <span class="badge badge--cyan">Moderate evidence</span>
+                </header>
+                <h3 class="card__title">It is cheap enough to spread fast—and users put a high value on it.</h3>
+                <p class="card__label">What the evidence shows</p>
+                <ul class="evidence">
+                  <li>Generative AI reached roughly <strong>53% population adoption within three years</strong> of ChatGPT’s release, faster than the PC or the internet; <strong>88%</strong> of surveyed organisations reported using AI in at least one function in 2025.</li>
+                  <li>Estimated U.S. consumer surplus from generative AI rose from <strong>$112 billion</strong> (2025) to <strong>$172 billion</strong> (early 2026). Median value per user tripled from $3.40 to $11.40 a month.</li>
+                  <li>The real cost of computation keeps falling: GPU compute cost has dropped by <strong>more than 99% since 2006</strong>. Global corporate AI investment reached <strong>$581.7 billion</strong> in 2025; private generative-AI investment alone was $170.9 billion.</li>
+                </ul>
+                <p class="card__label">Limits and what it doesn’t show</p>
+                <p class="card__limits"><strong>Uptake is not net benefit.</strong> Consumer-surplus estimates come from willingness-to-accept surveys, not market revenue; organisational adoption is self-reported and often does not translate into measurable productivity gains. Energy, verification and integration costs are not in the sticker price—and harms scale quickly too (see <a href="#against-05">Against 05</a>–<a href="#against-08">Against 08</a>).</p>
+                <div class="card__sources">
+                  <p class="card__label">Sources</p>
+                  <div class="chips">
+                    <a class="chip" href="https://hai.stanford.edu/ai-index/2026-ai-index-report" target="_blank" rel="noopener noreferrer">AI Index 2026</a>
+                    <a class="chip" href="https://www.nber.org/papers/w32966" target="_blank" rel="noopener noreferrer">Bick et al. 2024</a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="card" id="for-04">
+                <header class="card__meta">
+                  <span class="card__side card__side--for"><span class="dot dot--cyan" aria-hidden="true"></span> For 04</span>
+                  <span class="badge">Emerging evidence</span>
+                </header>
+                <h3 class="card__title">As a structured tutor, it can outperform a large active-learning class.</h3>
+                <p class="card__label">What the evidence shows</p>
+                <ul class="evidence">
+                  <li>A randomized crossover trial with <strong>194 Harvard undergraduates</strong> in introductory physics compared a custom GPT-4 tutor with an active-learning class over two lessons.</li>
+                  <li>The AI-tutored group’s median post-test score was <strong>4.5 versus 3.5</strong>; median time on task was <strong>49 minutes versus a 60-minute lesson</strong>. The estimated effect size was <strong>0.73–1.3 standard deviations</strong>.</li>
+                  <li>The tutor used teacher-written prompts, scaffolds and worked solutions, and <strong>83%</strong> of students rated its explanations as good as or better than human instructors’. Students reported more engagement and motivation.</li>
+                </ul>
+                <p class="card__label">Limits and what it doesn’t show</p>
+                <p class="card__limits"><strong>One course, two lessons, a bespoke tutor.</strong> This is not an off-the-shelf chatbot, and the authors warn against replacing class time. In a separate high-school trial, unrestricted GPT-4 harmed exam performance (<a href="#against-02">Against 02</a>). Replication across subjects, ages and longer courses is still thin.</p>
+                <div class="card__sources">
+                  <p class="card__label">Sources</p>
+                  <div class="chips">
+                    <a class="chip" href="https://www.nature.com/articles/s41598-025-97652-6" target="_blank" rel="noopener noreferrer">Kestin et al. 2025</a>
+                    <a class="chip" href="https://www.pnas.org/doi/10.1073/pnas.2422633122" target="_blank" rel="noopener noreferrer">Bastani et al. 2025</a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="card" id="for-05">
+                <header class="card__meta">
+                  <span class="card__side card__side--for"><span class="dot dot--cyan" aria-hidden="true"></span> For 05</span>
+                  <span class="badge badge--cyan">Moderate evidence</span>
+                </header>
+                <h3 class="card__title">It cuts the documentation burden that drives clinician burnout.</h3>
+                <p class="card__label">What the evidence shows</p>
+                <ul class="evidence">
+                  <li>A three-arm randomized trial at UCLA Health with <strong>238 physicians</strong> in 14 specialties found that the Nabla scribe cut time spent writing notes by <strong>9.5%</strong> versus control; Microsoft’s DAX Copilot showed no significant change (−1.7%).</li>
+                  <li>Secondary survey scores suggested improvements in burnout, task load and work exhaustion for both scribes. Clinicians rated the tools <strong>4.2/5 and 3.8/5</strong> for helping them engage with patients.</li>
+                  <li>Across multiple hospital systems, the AI Index reports physicians spending <strong>up to 83% less time</strong> writing notes and significant reductions in burnout as ambient scribes scaled in 2025.</li>
+                </ul>
+                <p class="card__label">Limits and what it doesn’t show</p>
+                <p class="card__limits"><strong>Modest time savings, real inaccuracy risk.</strong> The trial covered one academic centre, English-only visits and two months; editing time was not fully captured, and burnout findings were secondary. Clinicians reported occasional clinically significant omissions, so oversight remains essential.</p>
+                <div class="card__sources">
+                  <p class="card__label">Sources</p>
+                  <div class="chips">
+                    <a class="chip" href="https://doi.org/10.1056/AIoa2501000" target="_blank" rel="noopener noreferrer">Lukac et al. 2025</a>
+                    <a class="chip" href="https://hai.stanford.edu/ai-index/2026-ai-index-report" target="_blank" rel="noopener noreferrer">AI Index 2026</a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="card" id="for-06">
+                <header class="card__meta">
+                  <span class="card__side card__side--for"><span class="dot dot--cyan" aria-hidden="true"></span> For 06</span>
+                  <span class="badge badge--cyan">Moderate evidence</span>
+                </header>
+                <h3 class="card__title">It is beginning to design real molecules and test them in patients.</h3>
+                <p class="card__label">What the evidence shows</p>
+                <ul class="evidence">
+                  <li><strong>RFdiffusion</strong> (Nature, 2023) generates new protein backbones and binders. Researchers experimentally characterized hundreds of designs; a cryo-EM structure of an influenza binder matched its design model.</li>
+                  <li>By 2025, the same approach was designing <strong>antibodies against specified targets with atomic accuracy</strong>, validated by cryo-EM binding poses.</li>
+                  <li><strong>Rentosertib</strong>, a TNIK inhibitor discovered with Insilico Medicine’s generative-AI platform, was tested in a 12-week, phase 2a trial of 71 patients with pulmonary fibrosis. The 60 mg arm gained <strong>+98.4 mL</strong> forced vital capacity versus <strong>−20.3 mL</strong> on placebo. A phase 3 trial has begun.</li>
+                </ul>
+                <p class="card__label">Limits and what it doesn’t show</p>
+                <p class="card__limits"><strong>Lab successes are not medicines.</strong> Rentosertib is one small, short, single-country trial; most drug candidates fail in later stages, and no drug discovered end-to-end by generative AI has yet been approved. AI is one component of a long pipeline involving chemistry, trials and regulation.</p>
+                <div class="card__sources">
+                  <p class="card__label">Sources</p>
+                  <div class="chips">
+                    <a class="chip" href="https://www.nature.com/articles/s41586-023-06415-8" target="_blank" rel="noopener noreferrer">Watson et al. 2023</a>
+                    <a class="chip" href="https://www.nature.com/articles/s41586-025-09721-5" target="_blank" rel="noopener noreferrer">Bennett et al. 2025</a>
+                    <a class="chip" href="https://www.nature.com/articles/s41591-025-03743-2" target="_blank" rel="noopener noreferrer">Xu et al. 2025</a>
+                    <a class="chip" href="https://insilico.com/news/isn1009261-insilico-medicine-doses-first-patient-genesis-ipf-3" target="_blank" rel="noopener noreferrer">Insilico 2026</a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="card" id="for-07">
+                <header class="card__meta">
+                  <span class="card__side card__side--for"><span class="dot dot--cyan" aria-hidden="true"></span> For 07</span>
+                  <span class="badge">Emerging evidence</span>
+                </header>
+                <h3 class="card__title">It widens access to expertise and to information across languages.</h3>
+                <p class="card__label">What the evidence shows</p>
+                <ul class="evidence">
+                  <li>In a field study, <strong>91 legal-aid professionals</strong> received one to two months of paid generative-AI access. <strong>90%</strong> reported a productivity increase and <strong>75%</strong> intended to keep using the tools. A randomly chosen subset given “concierge” support—peer use cases, office hours—had significantly better outcomes.</li>
+                  <li>Google Translate used its PaLM 2 model to add <strong>110 languages</strong> in a single 2024 release, covering more than <strong>614 million speakers</strong>—about 8% of the world’s population—including about a quarter of the new languages from Africa.</li>
+                </ul>
+                <p class="card__label">Limits and what it doesn’t show</p>
+                <p class="card__limits"><strong>Self-reported productivity, not client outcomes.</strong> The legal-aid study did not measure whether clients won better results, and legal AI tools still hallucinate (<a href="#against-01">Against 01</a>). Translation quality varies by language and dialect; AI performs best in English and standard varieties. Access needs connectivity, devices and data.</p>
+                <div class="card__sources">
+                  <p class="card__label">Sources</p>
+                  <div class="chips">
+                    <a class="chip" href="https://digitalcommons.lmu.edu/llr/vol57/iss4/2/" target="_blank" rel="noopener noreferrer">Chien &amp; Kim 2024</a>
+                    <a class="chip" href="https://blog.google/products-and-platforms/products/translate/google-translate-new-languages-2024/" target="_blank" rel="noopener noreferrer">Google Translate 2024</a>
+                    <a class="chip" href="https://hai.stanford.edu/ai-index/2026-ai-index-report" target="_blank" rel="noopener noreferrer">AI Index 2026</a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="card" id="for-08">
+                <header class="card__meta">
+                  <span class="card__side card__side--for"><span class="dot dot--cyan" aria-hidden="true"></span> For 08</span>
+                  <span class="badge badge--cyan">Moderate evidence</span>
+                </header>
+                <h3 class="card__title">It helps individuals produce more creative work.</h3>
+                <p class="card__label">What the evidence shows</p>
+                <ul class="evidence">
+                  <li>In a preregistered experiment, <strong>293 writers</strong> wrote eight-sentence stories; <strong>600 separate evaluators</strong> rated them blind. Access to up to five GPT-4 story ideas raised <strong>novelty by 8.1%</strong> and <strong>usefulness by 9.0%</strong> versus no AI.</li>
+                  <li>For writers who scored lower on a baseline creativity test, the gains reached <strong>10.7% novelty</strong> and <strong>11.5% usefulness</strong>, bringing them level with more creative peers. Stories were also rated more enjoyable and more likely to have a plot twist.</li>
+                </ul>
+                <p class="card__label">Limits and what it doesn’t show</p>
+                <p class="card__limits"><strong>Short stories, not professional careers.</strong> The study used UK online participants, GPT-4 in 2024 and eight-sentence stories with no financial stakes. The most inherently creative writers did not improve, and the same study found AI-assisted stories were more alike—a collective cost (<a href="#against-07">Against 07</a>). A separate CHI 2025 study of 1,100 participants found short-term creative boosts during assisted tasks but weaker independent performance afterwards.</p>
+                <div class="card__sources">
+                  <p class="card__label">Sources</p>
+                  <div class="chips">
+                    <a class="chip" href="https://www.science.org/doi/10.1126/sciadv.adn5290" target="_blank" rel="noopener noreferrer">Doshi &amp; Hauser 2024</a>
+                    <a class="chip" href="https://arxiv.org/abs/2410.03703" target="_blank" rel="noopener noreferrer">Kumar et al. 2025</a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="card" id="for-09">
+                <header class="card__meta">
+                  <span class="card__side card__side--for"><span class="dot dot--cyan" aria-hidden="true"></span> For 09</span>
+                  <span class="badge badge--cyan">Moderate evidence</span>
+                </header>
+                <h3 class="card__title">Open-weight models make capability harder to monopolise.</h3>
+                <p class="card__label">What the evidence shows</p>
+                <ul class="evidence">
+                  <li>Open-weight models have closed most of the gap with closed frontier systems. As of March 2026, the top closed model led the top open-weight model by <strong>49 Arena points—3.4%</strong>. That gap was 15.2% in May 2023, narrowed to 0.5% in August 2024, then widened again as new closed models arrived.</li>
+                  <li>Open development is broad: about <strong>5.6 million AI projects</strong> on GitHub, with Hugging Face model uploads tripling since 2023. Open weights can be downloaded, audited, fine-tuned and run on private infrastructure.</li>
+                  <li>The U.S.–China top-model performance gap has effectively closed, trading the lead several times since early 2025.</li>
+                </ul>
+                <p class="card__label">Limits and what it doesn’t show</p>
+                <p class="card__limits"><strong>Competitive, not equal.</strong> Closed models still lead at the frontier; frontier training needs capital and compute concentrated in a few firms and two countries (<a href="#against-06">Against 06</a>). Open weights can also make guardrail removal and misuse easier. The net effect on competition and safety is unsettled.</p>
+                <div class="card__sources">
+                  <p class="card__label">Sources</p>
+                  <div class="chips">
+                    <a class="chip" href="https://hai.stanford.edu/ai-index/2026-ai-index-report" target="_blank" rel="noopener noreferrer">AI Index 2026</a>
+                    <a class="chip" href="https://lmarena.ai/leaderboard" target="_blank" rel="noopener noreferrer">LMArena</a>
+                  </div>
+                </div>
+              </article>
+
+            </div>
+          </div>
+
+          <div class="side side--against" data-side="against">
+            <div class="side__head">
+              <div class="side__label side__label--against"><span class="side__swatch" aria-hidden="true"></span> Against <span class="side__count">09 FILES</span></div>
+              <h3 class="side__title">The case that current deployment creates serious, uneven harms</h3>
+            </div>
+            <div class="cards">
+
+              <article class="card" id="against-01">
+                <header class="card__meta">
+                  <span class="card__side card__side--against"><span class="dot dot--magenta" aria-hidden="true"></span> Against 01</span>
+                  <span class="badge badge--success">Strong evidence</span>
+                </header>
+                <h3 class="card__title">Fluent answers are not reliable answers.</h3>
+                <p class="card__label">What the evidence shows</p>
+                <ul class="evidence">
+                  <li>A preregistered audit of legal research tools across <strong>202 queries</strong> found that Lexis+ AI, Westlaw AI-Assisted Research and Ask Practical Law AI each hallucinated between <strong>17% and 33%</strong> of the time—better than raw GPT-4, but far from the “hallucination-free” marketing.</li>
+                  <li>The AI Index 2026 reports hallucination rates of <strong>22%–94% across 26 top models</strong> on a new accuracy benchmark. On the KaBLE test, GPT-4o’s accuracy fell from <strong>98.2% to 64.4%</strong> when a false claim was framed as the user’s own belief.</li>
+                  <li>The AI Incident Database recorded <strong>362 documented AI incidents</strong> in 2025, up from 233 in 2024—not all generative AI or hallucination, but a rising record of real-world harm.</li>
+                </ul>
+                <p class="card__label">Limits and what it doesn’t show</p>
+                <p class="card__limits"><strong>Not a fixed property.</strong> Error rates vary by model, task, prompting, retrieval and domain, and vendors are improving. But high-stakes use still shifts the cost of verification onto the user, and real-world error rates are often unknown because benchmarks can saturate or leak.</p>
+                <div class="card__sources">
+                  <p class="card__label">Sources</p>
+                  <div class="chips">
+                    <a class="chip" href="https://onlinelibrary.wiley.com/doi/full/10.1111/jels.12413" target="_blank" rel="noopener noreferrer">Magesh et al. 2025</a>
+                    <a class="chip" href="https://hai.stanford.edu/ai-index/2026-ai-index-report" target="_blank" rel="noopener noreferrer">AI Index 2026</a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="card" id="against-02">
+                <header class="card__meta">
+                  <span class="card__side card__side--against"><span class="dot dot--magenta" aria-hidden="true"></span> Against 02</span>
+                  <span class="badge badge--cyan">Moderate evidence</span>
+                </header>
+                <h3 class="card__title">Easy answers can undermine learning and critical thinking.</h3>
+                <p class="card__label">What the evidence shows</p>
+                <ul class="evidence">
+                  <li>In a randomized trial with nearly <strong>1,000 high-school maths students</strong>, unrestricted GPT-4 raised practice scores by <strong>48%</strong> but cut unassisted exam scores by <strong>17%</strong> versus control. Students did not perceive the harm.</li>
+                  <li>A guarded “GPT Tutor” with teacher-written hints eliminated the exam harm and raised practice scores by 127%—but produced no exam gain over control.</li>
+                  <li>Randomized experiments with developers learning a new programming library found AI use <strong>impaired conceptual understanding, code reading and debugging</strong>, without a significant average efficiency gain.</li>
+                  <li>In a survey of <strong>319 knowledge workers</strong> describing 936 real tasks, higher confidence in generative AI was associated with <strong>less critical thinking</strong>; higher self-confidence was associated with more.</li>
+                </ul>
+                <p class="card__label">Limits and what it doesn’t show</p>
+                <p class="card__limits"><strong>Short-term and design-dependent.</strong> The maths trial used 2023-era GPT-4 in one school; the developer study is a preprint; the worker survey is self-reported and correlational. These findings show that how a tool is built and used matters—not that AI always harms learning.</p>
+                <div class="card__sources">
+                  <p class="card__label">Sources</p>
+                  <div class="chips">
+                    <a class="chip" href="https://www.pnas.org/doi/10.1073/pnas.2422633122" target="_blank" rel="noopener noreferrer">Bastani et al. 2025</a>
+                    <a class="chip" href="https://arxiv.org/abs/2601.20245" target="_blank" rel="noopener noreferrer">Shen &amp; Tamkin 2026</a>
+                    <a class="chip" href="https://dl.acm.org/doi/10.1145/3706598.3713778" target="_blank" rel="noopener noreferrer">Lee et al. 2025</a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="card" id="against-03">
+                <header class="card__meta">
+                  <span class="card__side card__side--against"><span class="dot dot--magenta" aria-hidden="true"></span> Against 03</span>
+                  <span class="badge badge--cyan">Moderate evidence</span>
+                </header>
+                <h3 class="card__title">The bill is arriving first for young workers.</h3>
+                <p class="card__label">What the evidence shows</p>
+                <ul class="evidence">
+                  <li>Using ADP payroll data through June 2026, Stanford researchers found <strong>no widespread, economy-wide displacement</strong>. But employment of 22–25-year-olds in the most AI-exposed occupations was about <strong>19% below</strong> where it would be if it had tracked less-exposed peers—up from a 15% shortfall in the July 2025 data.</li>
+                  <li>In levels, employment for this age group in the two most exposed quintiles fell about <strong>11%</strong> from November 2022 to June 2026, while the least-exposed quintiles grew about 10%. The adjustment came mainly through <strong>reduced hiring</strong>, not layoffs; experienced workers showed no comparable gap.</li>
+                  <li>U.S. software developers aged 22–25 saw employment fall nearly <strong>20% from its 2022 peak</strong> by September 2025, even as older developers’ headcount grew.</li>
+                </ul>
+                <p class="card__label">Limits and what it doesn’t show</p>
+                <p class="card__limits"><strong>Descriptive, not a causal verdict.</strong> The authors say the gaps shrink when education is controlled for and urge against single-study certainty; EIG argues macro factors and timing complicate the story. This is not evidence of mass unemployment, or that AI is the only cause.</p>
+                <div class="card__sources">
+                  <p class="card__label">Sources</p>
+                  <div class="chips">
+                    <a class="chip" href="https://digitaleconomy.stanford.edu/news/canariesaug26" target="_blank" rel="noopener noreferrer">Stanford Digital Economy Lab 2026</a>
+                    <a class="chip" href="https://hai.stanford.edu/ai-index/2026-ai-index-report" target="_blank" rel="noopener noreferrer">AI Index 2026</a>
+                    <a class="chip" href="https://eig.org/looking-for-the-ladder-is-ai-impacting-entry-level-jobs/" target="_blank" rel="noopener noreferrer">EIG 2026</a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="card" id="against-04">
+                <header class="card__meta">
+                  <span class="card__side card__side--against"><span class="dot dot--magenta" aria-hidden="true"></span> Against 04</span>
+                  <span class="badge badge--cyan">Moderate evidence</span>
+                </header>
+                <h3 class="card__title">Copyright and consent are unresolved—and creators are already feeling it.</h3>
+                <p class="card__label">What the evidence shows</p>
+                <ul class="evidence">
+                  <li><strong>Courts are split and mostly not final.</strong> In <em>Bartz v. Anthropic</em> (June 2025), training on lawfully acquired books was fair use, but pirated copies were not; a <strong>$1.5 billion</strong> settlement won final approval on 20 July 2026 (about $3,000 per work). In <em>Kadrey v. Meta</em>, training was found fair use, while remaining claims continue.</li>
+                  <li><strong>No fair-use or infringement ruling yet</strong> in the consolidated <em>Authors Guild</em>/<em>NYT v. OpenAI and Microsoft</em> case: summary-judgment briefing closed in November 2026, with a hearing expected in early 2027. The Third Circuit held in September 2026 that a <em>non-generative</em> legal tool’s use of Westlaw headnotes was not fair use, leaving generative-AI questions open.</li>
+                  <li>Outside the U.S., the UK High Court rejected Getty’s copyright claims against Stability AI but found narrow trademark infringement; a Munich court held that OpenAI’s memorisation of song lyrics infringed GEMA’s rights, a ruling under appeal.</li>
+                  <li>On Upwork, writing freelancers saw <strong>2% fewer monthly jobs and 5.2% lower earnings</strong> after ChatGPT; image-related freelancers saw <strong>3.7% fewer jobs and 9.4% lower earnings</strong> after DALL-E and Midjourney. The study found suggestive evidence that the effects did not spare more experienced, higher-rated sellers.</li>
+                </ul>
+                <p class="card__label">Limits and what it doesn’t show</p>
+                <p class="card__limits"><strong>Jurisdiction-specific and early.</strong> Settlements are not precedents, and fair-use rulings are limited to their facts and under appeal. The Upwork data cover one platform and the first months after launch; they do not prove AI caused all the decline or that creative work is worse off overall.</p>
+                <div class="card__sources">
+                  <p class="card__label">Sources</p>
+                  <div class="chips">
+                    <a class="chip" href="https://apnews.com/article/ai-anthropic-copyright-settlement-claude-books-bartz-74b140444023898aeba8579b6e9f0d63" target="_blank" rel="noopener noreferrer">AP 2026</a>
+                    <a class="chip" href="https://authorsguild.org/advocacy/artificial-intelligence/authors-guild-v-openai" target="_blank" rel="noopener noreferrer">Authors Guild 2026</a>
+                    <a class="chip" href="https://www.courtlistener.com/docket/67569326/kadrey-v-meta-platforms-inc/" target="_blank" rel="noopener noreferrer">Kadrey docket</a>
+                    <a class="chip" href="https://www2.ca3.uscourts.gov/opinarch/252153p.pdf" target="_blank" rel="noopener noreferrer">Third Circuit 2026</a>
+                    <a class="chip" href="https://www.judiciary.uk/wp-content/uploads/2025/11/Getty-Images-v-Stability-AI.pdf" target="_blank" rel="noopener noreferrer">Getty v Stability 2025</a>
+                    <a class="chip" href="https://www.wipo.int/wipolex/en/text/600712" target="_blank" rel="noopener noreferrer">GEMA v OpenAI 2025</a>
+                    <a class="chip" href="https://doi.org/10.1287/orsc.2023.18441" target="_blank" rel="noopener noreferrer">Hui et al. 2024</a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="card" id="against-05">
+                <header class="card__meta">
+                  <span class="card__side card__side--against"><span class="dot dot--magenta" aria-hidden="true"></span> Against 05</span>
+                  <span class="badge badge--cyan">Moderate evidence</span>
+                </header>
+                <h3 class="card__title">The environmental bill is real—and growing.</h3>
+                <p class="card__label">What the evidence shows</p>
+                <ul class="evidence">
+                  <li>Data centres used about <strong>415 TWh</strong> in 2024—roughly 1.5% of global electricity. The IEA’s Base Case sees demand more than doubling to around <strong>945 TWh by 2030</strong>, just under 3% of global electricity, with data-centre emissions rising from about 180 Mt to 300 Mt by 2035.</li>
+                  <li>AI data-centre power capacity reached roughly <strong>29.6 GW</strong> by late 2025—comparable to New York State’s peak demand. Estimated training emissions for one 2025 model (Grok 4) were <strong>72,816 tonnes of CO₂e</strong>.</li>
+                  <li>Estimated annual inference water use for GPT-4o ranges from <strong>1.3 to 1.6 million kilolitres</strong>; at the high end that exceeds the annual drinking-water needs of 1.2 million people. A medium-length benchmark prompt (about 1,000 tokens in and 1,000 out) used roughly <strong>5–23 Wh</strong> depending on the model.</li>
+                </ul>
+                <p class="card__label">Limits and what it doesn’t show</p>
+                <p class="card__limits"><strong>Projections and averages, not destiny.</strong> Data centres serve non-AI workloads too, and estimates vary with model, hardware, location and utilisation. The IEA’s 2035 range spans 700–1,700 TWh, and it estimates AI applications could cut energy-related emissions by around 5%—larger than data-centre emissions, but far short of climate goals, with rebound effects possible.</p>
+                <div class="card__sources">
+                  <p class="card__label">Sources</p>
+                  <div class="chips">
+                    <a class="chip" href="https://www.iea.org/reports/energy-and-ai/executive-summary" target="_blank" rel="noopener noreferrer">IEA 2025</a>
+                    <a class="chip" href="https://hai.stanford.edu/ai-index/2026-ai-index-report" target="_blank" rel="noopener noreferrer">AI Index 2026</a>
+                    <a class="chip" href="https://arxiv.org/abs/2505.09598" target="_blank" rel="noopener noreferrer">Jegham et al. 2025</a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="card" id="against-06">
+                <header class="card__meta">
+                  <span class="card__side card__side--against"><span class="dot dot--magenta" aria-hidden="true"></span> Against 06</span>
+                  <span class="badge badge--cyan">Moderate evidence</span>
+                </header>
+                <h3 class="card__title">Capability is concentrating in a few firms, countries and supply chains.</h3>
+                <p class="card__label">What the evidence shows</p>
+                <ul class="evidence">
+                  <li>U.S. private AI investment reached <strong>$285.9 billion</strong> in 2025—23 times China’s $12.4 billion. U.S. generative-AI investment ($163.6 billion) dwarfed China and Europe combined ($4.7 billion). Industry produced <strong>over 90%</strong> of notable frontier models.</li>
+                  <li>Hardware and data are concentrated: the U.S. hosts 5,427 data centres, TSMC fabricates almost every leading AI chip, and the average Foundation Model Transparency Index score fell from <strong>58 to 40</strong> in 2025.</li>
+                  <li>Adoption tracks income: generative AI reached 53% globally in three years, but the U.S. ranked 24th at 28.3%, against Singapore’s 61% and the UAE’s 64%. Emerging economies outside China have half the world’s internet users but <strong>under 10%</strong> of data-centre capacity.</li>
+                  <li>AI works best in English and standard language varieties: one model’s accuracy on a Slovenian commonsense test fell from 90.0% in standard Slovenian to 53.2% in a regional dialect.</li>
+                </ul>
+                <p class="card__label">Limits and what it doesn’t show</p>
+                <p class="card__limits"><strong>Concentration is not automatically consumer harm.</strong> Open-weight models, falling costs and free tiers broaden access (For <a href="#for-03">03</a>, For <a href="#for-09">09</a>), and private-investment figures understate China’s state-guided spending. But compute, chips and top talent remain concentrated, and the long-run effect on competition and sovereignty is unsettled.</p>
+                <div class="card__sources">
+                  <p class="card__label">Sources</p>
+                  <div class="chips">
+                    <a class="chip" href="https://hai.stanford.edu/ai-index/2026-ai-index-report" target="_blank" rel="noopener noreferrer">AI Index 2026</a>
+                    <a class="chip" href="https://www.iea.org/reports/energy-and-ai/executive-summary" target="_blank" rel="noopener noreferrer">IEA 2025</a>
+                    <a class="chip" href="https://crfm.stanford.edu/fmti/" target="_blank" rel="noopener noreferrer">FMTI 2025</a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="card" id="against-07">
+                <header class="card__meta">
+                  <span class="card__side card__side--against"><span class="dot dot--magenta" aria-hidden="true"></span> Against 07</span>
+                  <span class="badge badge--cyan">Moderate evidence</span>
+                </header>
+                <h3 class="card__title">AI intermediaries can thin out the information ecosystem.</h3>
+                <p class="card__label">What the evidence shows</p>
+                <ul class="evidence">
+                  <li>In Pew’s March 2025 browsing data (900 U.S. adults, 68,879 Google searches), users clicked a traditional result on <strong>8% of visits with an AI summary</strong> versus 15% without one. Only 1% clicked a link inside the summary; 26% ended their browsing session, versus 16%.</li>
+                  <li>A Tow Center audit of 200 queries across eight AI search engines found <strong>more than 60%</strong> returned incorrect citations; error rates ranged from 37% for Perplexity to 94% for Grok 3.</li>
+                  <li>Individually more creative AI-assisted stories were also <strong>more alike</strong>: 8.9–10.7% of the observed similarity range. Weekly news use of AI chatbots rose from 7% to 10% globally in 2026.</li>
+                </ul>
+                <p class="card__label">Limits and what it doesn’t show</p>
+                <p class="card__limits"><strong>Association and early audits, not a brainwashing claim.</strong> Pew’s data cannot show that summaries alone caused fewer clicks; publishers face many other shifts. Citation accuracy varies by engine and date. Evidence that chatbots change political attitudes is mixed and often shows small effects, so we do not claim they are persuading voters wholesale.</p>
+                <div class="card__sources">
+                  <p class="card__label">Sources</p>
+                  <div class="chips">
+                    <a class="chip" href="https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/" target="_blank" rel="noopener noreferrer">Pew 2025</a>
+                    <a class="chip" href="https://ai.columbia.edu/news/ai-search-has-citation-problem" target="_blank" rel="noopener noreferrer">Tow Center 2025</a>
+                    <a class="chip" href="https://www.science.org/doi/10.1126/sciadv.adn5290" target="_blank" rel="noopener noreferrer">Doshi &amp; Hauser 2024</a>
+                    <a class="chip" href="https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/dnr-executive-summary" target="_blank" rel="noopener noreferrer">Reuters Institute 2026</a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="card" id="against-08">
+                <header class="card__meta">
+                  <span class="card__side card__side--against"><span class="dot dot--magenta" aria-hidden="true"></span> Against 08</span>
+                  <span class="badge badge--success">Strong evidence</span>
+                </header>
+                <h3 class="card__title">Misuse is no longer hypothetical—though the most extreme fears outrun the evidence.</h3>
+                <p class="card__label">What the evidence shows</p>
+                <ul class="evidence">
+                  <li><strong>Cyber:</strong> Anthropic reported in November 2025 that a suspected Chinese state group used Claude Code against roughly <strong>30 targets</strong>, succeeding in a small number. AI performed <strong>80–90%</strong> of the campaign’s work, with four to six human decision points per campaign. Outside researchers questioned how autonomous it really was.</li>
+                  <li><strong>Fraud:</strong> The FBI’s 2025 Internet Crime Report added its first AI section: <strong>22,364 complaints</strong> referenced AI, with nearly <strong>$893 million</strong> in reported losses, out of 1,008,597 complaints and $20.9 billion overall. Scams used fake profiles, voice clones, IDs and videos.</li>
+                  <li><strong>Biological weapons:</strong> A RAND red-team study found no statistically significant difference in the viability of attack plans made with an LLM plus the internet versus the internet alone. It concluded that existing LLMs did not measurably change operational risk.</li>
+                </ul>
+                <p class="card__label">Limits and what it doesn’t show</p>
+                <p class="card__limits"><strong>Different evidence for different threats.</strong> Complaint counts are self-reported and “AI-related” is broad; the cyber account is one vendor’s report. We found no confirmed mass-casualty AI-enabled biological attack. Claims of imminent existential catastrophe are predictions, not measurements, and are excluded from this case.</p>
+                <div class="card__sources">
+                  <p class="card__label">Sources</p>
+                  <div class="chips">
+                    <a class="chip" href="https://www.anthropic.com/news/disrupting-AI-espionage" target="_blank" rel="noopener noreferrer">Anthropic 2025</a>
+                    <a class="chip" href="https://arstechnica.com/security/2025/11/researchers-question-anthropic-claim-that-ai-assisted-attack-was-90-autonomous" target="_blank" rel="noopener noreferrer">Ars Technica 2025</a>
+                    <a class="chip" href="https://www.fbi.gov/news/press-releases/cryptocurrency-and-ai-scams-bilk-americans-of-billions" target="_blank" rel="noopener noreferrer">FBI IC3 2026</a>
+                    <a class="chip" href="https://www.rand.org/pubs/research_reports/RRA2977-2.html" target="_blank" rel="noopener noreferrer">RAND 2024</a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="card" id="against-09">
+                <header class="card__meta">
+                  <span class="card__side card__side--against"><span class="dot dot--magenta" aria-hidden="true"></span> Against 09</span>
+                  <span class="badge badge--cyan">Moderate evidence</span>
+                </header>
+                <h3 class="card__title">Rights and wellbeing are unevenly protected.</h3>
+                <p class="card__label">What the evidence shows</p>
+                <ul class="evidence">
+                  <li><strong>Bias:</strong> Stable Diffusion XL generated White people in <strong>47%</strong> of images for “a photo of a person” (Black 33%, Asian 3%, Indian 5%) and men 65% of the time. In a preregistered experiment, exposure to non-inclusive AI faces increased racial and gender bias; inclusive faces reduced it.</li>
+                  <li><strong>Privacy:</strong> In Cisco’s 2025 survey of 2,600 privacy and security professionals, 64% worried about inadvertently sharing sensitive information with generative AI—yet nearly half admitted entering personal employee or non-public company data.</li>
+                  <li><strong>Minors and companionship:</strong> Common Sense Media’s 2025 survey of 1,060 U.S. teens found <strong>72%</strong> had used AI companions and 52% used them regularly. The APA issued a health advisory; the FTC opened an inquiry into seven chatbot companies. A two-year study of nearly 2,000 Replika users found short-term support alongside increased distress language and withdrawal from human relationships.</li>
+                </ul>
+                <p class="card__label">Limits and what it doesn’t show</p>
+                <p class="card__limits"><strong>Context-dependent, not uniformly harmful.</strong> Bias audits are model- and prompt-specific; Cisco surveyed privacy professionals, not all workers; companion research is young, mostly observational, and many users report real benefits. The pattern is that design, disclosure and enforcement lag behind deployment.</p>
+                <div class="card__sources">
+                  <p class="card__label">Sources</p>
+                  <div class="chips">
+                    <a class="chip" href="https://www.nature.com/articles/s41598-025-99623-3" target="_blank" rel="noopener noreferrer">AlDahoul et al. 2025</a>
+                    <a class="chip" href="https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2025/m04/cisco-2025-data-privacy-benchmark-study-privacy-landscape-grows-increasingly-complex-in-the-age-of-ai.html" target="_blank" rel="noopener noreferrer">Cisco 2025</a>
+                    <a class="chip" href="https://www.commonsensemedia.org/sites/default/files/research/report/talk-trust-and-trade-offs_2025_web.pdf" target="_blank" rel="noopener noreferrer">Common Sense Media 2025</a>
+                    <a class="chip" href="https://www.apa.org/news/press/releases/2025/06/protect-adolescent-ai-users" target="_blank" rel="noopener noreferrer">APA 2025</a>
+                    <a class="chip" href="https://www.ftc.gov/news-events/news/press-releases/2025/09/ftc-launches-inquiry-ai-chatbots-acting-companions" target="_blank" rel="noopener noreferrer">FTC 2025</a>
+                    <a class="chip" href="https://www.aalto.fi/en/news/ai-companions-can-comfort-lonely-users-but-may-deepen-distress-over-time" target="_blank" rel="noopener noreferrer">Aalto University 2026</a>
+                    <a class="chip" href="https://hai.stanford.edu/ai-index/2026-ai-index-report" target="_blank" rel="noopener noreferrer">AI Index 2026</a>
+                  </div>
+                </div>
+              </article>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--line" id="shared" aria-labelledby="shared-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="kicker"><span class="dot dot--cyan" aria-hidden="true"></span> Shared ground</p>
+            <h2 class="section-title" id="shared-title">Five things both sides should concede</h2>
+          </div>
+          <p class="section-head__intro">The debate is real, but it is narrower than the shouting suggests. These points are supported by the same evidence the two cases draw on.</p>
+        </div>
+
+        <div class="shared-grid">
+          <article class="panel shared-card">
+            <div class="shared-card__top"><span class="shared-card__num">01</span><span class="badge badge--cyan">Capability</span></div>
+            <h3>Capability is jagged, not uniform</h3>
+            <p>AI can win a gold medal at the International Mathematical Olympiad while reading an analogue clock correctly only <strong>50.1%</strong> of the time. Agents improved from 12% to about 66% on a real-computer-task benchmark, yet still fail roughly one attempt in three. Robots succeed in only 12% of household tasks. Strong benchmarks and brittle reality coexist.</p>
+            <div class="shared-links">
+              <a class="text-link" href="#for-01">For 01</a>
+              <a class="text-link" href="#for-06">For 06</a>
+              <a class="text-link" href="#against-01">Against 01</a>
+            </div>
+          </article>
+          <article class="panel shared-card">
+            <div class="shared-card__top"><span class="shared-card__num">02</span><span class="badge badge--cyan">Design</span></div>
+            <h3>Deployment design changes outcomes</h3>
+            <p>The same model family can help or harm. A scaffolded tutor produced large learning gains while an unrestricted chatbot harmed exam performance. Structured support-agent tools raised output; unguided use on complex repositories did not. The question is rarely “AI or no AI” but <strong>which task, which guardrails, who checks</strong>.</p>
+            <div class="shared-links">
+              <a class="text-link" href="#for-04">For 04</a>
+              <a class="text-link" href="#for-05">For 05</a>
+              <a class="text-link" href="#against-02">Against 02</a>
+            </div>
+          </article>
+          <article class="panel shared-card">
+            <div class="shared-card__top"><span class="shared-card__num">03</span><span class="badge badge--cyan">Distribution</span></div>
+            <h3>The effects are unevenly distributed</h3>
+            <p>Novices often gain the most from task-level assistance, yet early-career workers in exposed occupations are the ones losing hiring ground. Investment, compute and top models concentrate in a few firms and countries. Environmental costs are local even when the benefits are global. <strong>“AI helps” and “AI hurts” can both be true for different people.</strong></p>
+            <div class="shared-links">
+              <a class="text-link" href="#for-02">For 02</a>
+              <a class="text-link" href="#against-03">Against 03</a>
+              <a class="text-link" href="#against-06">Against 06</a>
+            </div>
+          </article>
+          <article class="panel shared-card">
+            <div class="shared-card__top"><span class="shared-card__num">04</span><span class="badge badge--cyan">Measurement</span></div>
+            <h3>Adoption is ahead of measurement and governance</h3>
+            <p>Generative AI reached 53% population adoption in three years, yet a review of more than 500 clinical AI studies found nearly half used exam-style questions and only <strong>5%</strong> used real clinical data. Frontier labs report capability benchmarks far more consistently than safety ones, and average transparency fell in 2025. Deployment is outrunning the evidence needed to supervise it.</p>
+            <div class="shared-links">
+              <a class="text-link" href="#for-03">For 03</a>
+              <a class="text-link" href="#for-05">For 05</a>
+              <a class="text-link" href="#against-06">Against 06</a>
+            </div>
+          </article>
+          <article class="panel shared-card">
+            <div class="shared-card__top"><span class="shared-card__num">05</span><span class="badge badge--cyan">Values</span></div>
+            <h3>The net verdict is a value choice</h3>
+            <p>Evidence can estimate productivity, error rates and emissions. It cannot tell you how much weight to give to cheaper goods versus a displaced junior worker, or to faster code versus a more concentrated information ecosystem. Those trade-offs belong to politics, contracts and institutions—not to a benchmark.</p>
+            <div class="shared-links">
+              <a class="text-link" href="#against-04">Against 04</a>
+              <a class="text-link" href="#against-05">Against 05</a>
+              <a class="text-link" href="#against-06">Against 06</a>
+            </div>
+          </article>
+          <div class="panel panel--raised rule-panel">
+            <span class="rule-panel__mark" aria-hidden="true">i</span>
+            <p><strong>A rule of thumb:</strong> always ask “compared with what?” A tool that helps a novice draft a document is not the same intervention as a system that decides who gets hired, diagnosed or published. Evidence for one does not transfer automatically to the other.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--line" id="fallacies" aria-labelledby="fallacies-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="kicker"><span class="dot dot--cyan" aria-hidden="true"></span> Fallacy filter</p>
+            <h2 class="section-title" id="fallacies-title">Arguments we left out—and why</h2>
+          </div>
+          <p class="section-head__intro">A claim can be true even when its loudest advocate argues badly. Excluding a fallacy is not a verdict on the conclusion; it is a refusal to count bad reasoning as evidence.</p>
+        </div>
+
+        <div class="fallacy-wrap">
+          <table class="fallacy-table">
+            <thead>
+              <tr>
+                <th scope="col">Argument you will hear</th>
+                <th scope="col">Why it doesn’t count</th>
+                <th scope="col">What would count instead</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>“AI is the future. Opposing it is pointless.”<span class="fallacy-name">Appeal to novelty / inevitability</span></td>
+                <td>Adoption proves that something is spreading, not that it is good or unstoppable. “Inevitable” also lets whoever benefits skip the burden of proof.</td>
+                <td>Evidence that a specific deployment improves outcomes net of costs, and that the alternatives are worse. Inevitability is not evidence.</td>
+              </tr>
+              <tr>
+                <td>“AI will eliminate—or create—X million jobs by 2030.”<span class="fallacy-name">Forecast treated as fact</span></td>
+                <td>Consultancy forecasts disagree widely because they depend on assumptions about adoption, prices, regulation and demand. Exposure to automation is not displacement.</td>
+                <td>Payroll, hiring and wage data; task-level studies; clear comparison groups; and ranges, not false precision.</td>
+              </tr>
+              <tr>
+                <td>“One experiment found 40% faster writing, so AI makes workers 40% faster.”<span class="fallacy-name">Overgeneralisation</span></td>
+                <td>That result came from 453 people doing short professional writing tasks with a 2023 chatbot. Effects vary by task, tool, skill and context—and can be negative.</td>
+                <td>Replication across tasks and settings, including null and negative results, and a mechanism explaining when the effect should hold.</td>
+              </tr>
+              <tr>
+                <td>“A worker was replaced by AI, so mass unemployment is here.”<span class="fallacy-name">Anecdote / composition</span></td>
+                <td>One case cannot establish an aggregate trend. Firms also cite restructuring, interest rates and over-hiring; workers move between tasks and occupations.</td>
+                <td>Aggregate employment, hiring and wage data with a credible counterfactual. Anecdotes can illustrate a mechanism; they cannot measure it.</td>
+              </tr>
+              <tr>
+                <td>“Big Tech built it, so it must be good.” / “Big Tech built it, so it must be bad.”<span class="fallacy-name">Motive fallacy</span></td>
+                <td>Corporate interest is a reason to check claims and funding, not a substitute for doing so. The same applies to NGOs, unions and governments.</td>
+                <td>Independent studies and disclosed funders, judged on design and data. Ask who paid, then assess the method anyway.</td>
+              </tr>
+              <tr>
+                <td>“Regulating AI will kill innovation.” / “We must ban it before it is too late.”<span class="fallacy-name">False dilemma / slippery slope</span></td>
+                <td>Both skip the comparison. Rules can be targeted, reversible and evidence-based; bans can freeze useful applications. Neither outcome is automatic.</td>
+                <td>Evidence on which rule changes which harm, at what cost, compared with alternatives—and who bears the cost of getting it wrong.</td>
+              </tr>
+              <tr>
+                <td>“It’s just autocomplete / a stochastic parrot. It can’t do real work.”<span class="fallacy-name">Definitional dismissal / straw man</span></td>
+                <td>Calling a system a name does not establish what it can or cannot do. The serious case against AI rests on measured failures and harms, not on a metaphor.</td>
+                <td>Task-based evaluations: what it does, how reliably, at what cost, and with what oversight. Capability is measured, not defined away.</td>
+              </tr>
+              <tr>
+                <td>“AGI is imminent, so today’s rules don’t matter.” / “Everything changes, so nothing can be planned.”<span class="fallacy-name">Extrapolation / appeal to authority</span></td>
+                <td>Trend lines and CEO forecasts are not measurements of future capability. Even rapid progress leaves near-term decisions about deployment, liability and energy.</td>
+                <td>Independently verified capabilities, deployment data and clearly dated scenarios with stated assumptions and failure conditions.</td>
+              </tr>
+              <tr>
+                <td>“Training on public data is automatically fair use.” / “It is automatically theft.”<span class="fallacy-name">Legal conclusion without jurisdiction</span></td>
+                <td>Copyright turns on statute, purpose, market effect and specific acts such as pirated copying. Courts in the U.S., UK and Germany have reached different results.</td>
+                <td>The actual holding, jurisdiction and procedural posture—and what remains undecided. We report the split instead of picking a side by assertion.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--line" id="signposts" aria-labelledby="signposts-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="kicker"><span class="dot dot--cyan" aria-hidden="true"></span> Signposts</p>
+            <h2 class="section-title" id="signposts-title">What would change this page</h2>
+          </div>
+          <p class="section-head__intro">This is a dated snapshot, not a verdict for the ages. These are the results we would need to see—and the ones that would make us rewrite a case file. Each one maps to a live debate in the casebook.</p>
+        </div>
+
+        <div class="signposts">
+          <div class="signpost">
+            <span class="signpost__num">01</span>
+            <div>
+              <h3>Replication at scale</h3>
+              <p>Multi-site randomized trials of productivity and learning, with pre-registration, longer follow-up and reporting of null results. One strong trial is a signal; three agreeing ones are a foundation.</p>
+            </div>
+          </div>
+          <div class="signpost">
+            <span class="signpost__num">02</span>
+            <div>
+              <h3>Labour data through 2027–28</h3>
+              <p>Does the entry-level gap persist, widen or reverse? Does it show up in pay, promotions and total employment, or stay confined to hiring? Do other datasets agree with ADP?</p>
+            </div>
+          </div>
+          <div class="signpost">
+            <span class="signpost__num">03</span>
+            <div>
+              <h3>Reliability in the wild</h3>
+              <p>Independent audits on real tasks, consistent incident reporting, and error rates under normal use—not just benchmark scores or vendor leaderboards.</p>
+            </div>
+          </div>
+          <div class="signpost">
+            <span class="signpost__num">04</span>
+            <div>
+              <h3>Courts and licensing markets</h3>
+              <p>Appellate rulings on fair use, and whether collective licences actually pay creators and scale beyond a few large deals. The law is unsettled; the next two years will narrow it.</p>
+            </div>
+          </div>
+          <div class="signpost">
+            <span class="signpost__num">05</span>
+            <div>
+              <h3>Energy and efficiency</h3>
+              <p>Whether efficiency gains outpace demand. The IEA’s 2035 range is 700–1,700 TWh; better disclosure and measured net effects would shrink that uncertainty.</p>
+            </div>
+          </div>
+          <div class="signpost">
+            <span class="signpost__num">06</span>
+            <div>
+              <h3>Governance that bites</h3>
+              <p>EU general-purpose AI rules have applied since August 2025; high-risk deadlines now sit at December 2027 and August 2028. U.S. states and courts are moving too. The test is whether enforcement changes behaviour.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--line" id="method" aria-labelledby="method-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="kicker"><span class="dot dot--cyan" aria-hidden="true"></span> Method</p>
+            <h2 class="section-title" id="method-title">How we judge an argument</h2>
+          </div>
+          <p class="section-head__intro">“Both sides” does not mean every claim is equally supported. It means both cases get their best evidence, and the evidence gets to decide how much weight it can bear.</p>
+        </div>
+
+        <div class="method-grid">
+          <div class="prose">
+            <p><strong>Scope.</strong> This casebook focuses on generative AI—large language models, coding assistants, image, audio and video generators—and the enabling AI infrastructure around them. Where a study is about predictive AI or AI in general, we say so. “AI” is not one technology, and evidence about one system does not automatically transfer to another.</p>
+            <p><strong>Sources.</strong> We prefer peer-reviewed studies, working papers (clearly labelled as such), official statistics, regulator reports and court records. Industry and vendor research is labelled and treated as a claim, not a neutral measurement. Forecasts and stated-preference surveys are reported as such, never as observed outcomes.</p>
+            <ul>
+              <li><strong>Every empirical claim links to its source.</strong> The full library, grouped by type, is at the end of the page.</li>
+              <li><strong>We report null and negative results.</strong> The METR slowdown, the unrestricted-tutor harm and the RAND bioweapons finding are part of the picture.</li>
+              <li><strong>We date-stamp.</strong> Evidence is current to 22 December 2026; fast-moving legal and policy facts will change.</li>
+              <li><strong>We do not keep a running score.</strong> The 18 case files are arguments, not votes, and they answer different questions.</li>
+              <li><strong>We do not use fallacies as filler.</strong> Predictions, anecdotes and motive attacks do not count as evidence (see the <a href="#fallacies">Fallacy filter</a>).</li>
+            </ul>
+            <p><strong>What “For” and “Against” mean.</strong> “For” is the strongest honest case that AI and generative AI create real, broad value. “Against” is the strongest honest case that current deployment creates serious harms and risks, or distributes benefits unfairly. Neither label is a claim that every card on that side is true in every context; each card carries its own limits.</p>
+          </div>
+
+          <aside class="grades" aria-labelledby="grades-title">
+            <h3 class="panel__title" id="grades-title">Evidence grades <span>4 LEVELS</span></h3>
+            <div class="grade">
+              <span class="badge badge--success">Strong evidence</span>
+              <p>Multiple independent rigorous studies or official datasets converge, with replication across settings. Still not a law of nature.</p>
+            </div>
+            <div class="grade">
+              <span class="badge badge--cyan">Moderate evidence</span>
+              <p>One or more well-designed studies or large datasets support the claim, but the evidence is narrow, mixed or not yet replicated.</p>
+            </div>
+            <div class="grade">
+              <span class="badge">Emerging evidence</span>
+              <p>Early, small, preprint or fast-changing evidence. Directionally interesting; don’t bet the policy on it yet.</p>
+            </div>
+            <div class="grade">
+              <span class="badge badge--warning">Contested</span>
+              <p>Credible evidence points both ways, or the measurement itself is disputed. We use this label when a claim is too unsettled for a direction.</p>
+            </div>
+          </aside>
+        </div>
+
+        <div class="alert alert--info" role="note">
+          <span class="alert__icon" aria-hidden="true">i</span>
+          <div>
+            <p class="alert__title">Corrections and independence</p>
+            <p class="alert__body">No ads, no sponsors, no analytics scripts. If a figure is wrong or a stronger study exists, <a href="https://github.com/TheBooleanJulian/ai-for-and-against/issues/new" target="_blank" rel="noopener noreferrer">open an issue on GitHub</a>. Material corrections will be noted in the changelog and dated.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--line" id="sources" aria-labelledby="sources-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="kicker"><span class="dot dot--cyan" aria-hidden="true"></span> Source library</p>
+            <h2 class="section-title" id="sources-title">Check the work</h2>
+          </div>
+          <p class="section-head__intro">Primary sources and official records behind the case files, grouped by type. Where a study is a preprint or a vendor report, the citation says so.</p>
+        </div>
+
+        <div class="source-group">
+          <h3>Evidence reviews, official data and regulators</h3>
+          <ol class="source-list">
+            <li class="source-item" id="src-ai-index-2026">
+              <p class="source-item__cite"><strong>Stanford HAI.</strong> (2026). <em>The AI Index Report 2026</em>. Sajadieh, S. et al. (eds). Stanford Institute for Human-Centered AI.</p>
+              <a href="https://hai.stanford.edu/ai-index/2026-ai-index-report" target="_blank" rel="noopener noreferrer">hai.stanford.edu/ai-index/2026-ai-index-report</a>
+            </li>
+            <li class="source-item" id="src-iea-2025">
+              <p class="source-item__cite"><strong>International Energy Agency.</strong> (2025). <em>Energy and AI</em>. IEA, Paris.</p>
+              <a href="https://www.iea.org/reports/energy-and-ai/executive-summary" target="_blank" rel="noopener noreferrer">iea.org/reports/energy-and-ai/executive-summary</a>
+            </li>
+            <li class="source-item" id="src-fmti-2025">
+              <p class="source-item__cite"><strong>Stanford Center for Research on Foundation Models.</strong> (2025). <em>Foundation Model Transparency Index</em>. Average score fell to 40 in 2025 (from 58 in 2024).</p>
+              <a href="https://crfm.stanford.edu/fmti/" target="_blank" rel="noopener noreferrer">crfm.stanford.edu/fmti</a>
+            </li>
+            <li class="source-item" id="src-lmarena">
+              <p class="source-item__cite"><strong>LMArena.</strong> (2026). <em>Chatbot Arena Leaderboard</em>. Human-preference Arena scores used for the open-versus-closed model gap cited in the AI Index 2026.</p>
+              <a href="https://lmarena.ai/leaderboard" target="_blank" rel="noopener noreferrer">lmarena.ai/leaderboard</a>
+            </li>
+            <li class="source-item" id="src-fbi-2026">
+              <p class="source-item__cite"><strong>FBI Internet Crime Complaint Center.</strong> (2026). <em>2025 Internet Crime Report</em>; press release, 6 April 2026.</p>
+              <a href="https://www.fbi.gov/news/press-releases/cryptocurrency-and-ai-scams-bilk-americans-of-billions" target="_blank" rel="noopener noreferrer">fbi.gov/news/press-releases/cryptocurrency-and-ai-scams…</a>
+            </li>
+            <li class="source-item" id="src-ftc-2025">
+              <p class="source-item__cite"><strong>U.S. Federal Trade Commission.</strong> (2025, 11 September). <em>FTC Launches Inquiry into AI Chatbots Acting as Companions</em> (6(b) orders to seven companies).</p>
+              <a href="https://www.ftc.gov/news-events/news/press-releases/2025/09/ftc-launches-inquiry-ai-chatbots-acting-companions" target="_blank" rel="noopener noreferrer">ftc.gov/news-events/news/press-releases/2025/09/…</a>
+            </li>
+            <li class="source-item" id="src-cisco-2025">
+              <p class="source-item__cite"><strong>Cisco.</strong> (2025). <em>2025 Data Privacy Benchmark Study</em>. Survey of 2,600 privacy and security professionals across 12 countries (vendor study).</p>
+              <a href="https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2025/m04/cisco-2025-data-privacy-benchmark-study-privacy-landscape-grows-increasingly-complex-in-the-age-of-ai.html" target="_blank" rel="noopener noreferrer">newsroom.cisco.com/…/cisco-2025-data-privacy-benchmark-study</a>
+            </li>
+            <li class="source-item" id="src-common-sense-2025">
+              <p class="source-item__cite"><strong>Common Sense Media.</strong> (2025). <em>Talk, Trust and Trade-Offs: How and Why Teens Use AI Companions</em>. Nationally representative survey of 1,060 U.S. teens aged 13–17.</p>
+              <a href="https://www.commonsensemedia.org/sites/default/files/research/report/talk-trust-and-trade-offs_2025_web.pdf" target="_blank" rel="noopener noreferrer">commonsensemedia.org/…/talk-trust-and-trade-offs_2025_web.pdf</a>
+            </li>
+            <li class="source-item" id="src-apa-2025">
+              <p class="source-item__cite"><strong>American Psychological Association.</strong> (2025, June). <em>Health Advisory on AI and Adolescent Well-Being</em>; press release, “APA calls for guardrails, education, to protect adolescent AI users.”</p>
+              <a href="https://www.apa.org/news/press/releases/2025/06/protect-adolescent-ai-users" target="_blank" rel="noopener noreferrer">apa.org/news/press/releases/2025/06/protect-adolescent-ai-users</a>
+            </li>
+            <li class="source-item" id="src-pew-2025">
+              <p class="source-item__cite"><strong>Pew Research Center.</strong> (2025, 22 July). <em>Google users are less likely to click on links when an AI summary appears in the results</em>. Analysis of browsing data from 900 U.S. adults, March 2025.</p>
+              <a href="https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/" target="_blank" rel="noopener noreferrer">pewresearch.org/short-reads/2025/07/22/…</a>
+            </li>
+            <li class="source-item" id="src-tow-2025">
+              <p class="source-item__cite"><strong>Tow Center for Digital Journalism, Columbia Journalism School.</strong> (2025, 6 March). <em>AI Search Has a Citation Problem</em>. 200 queries across eight AI search engines.</p>
+              <a href="https://ai.columbia.edu/news/ai-search-has-citation-problem" target="_blank" rel="noopener noreferrer">ai.columbia.edu/news/ai-search-has-citation-problem</a>
+            </li>
+            <li class="source-item" id="src-reuters-2026">
+              <p class="source-item__cite"><strong>Reuters Institute for the Study of Journalism.</strong> (2026). <em>Digital News Report 2026</em>. Executive summary and key findings.</p>
+              <a href="https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/dnr-executive-summary" target="_blank" rel="noopener noreferrer">reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/…</a>
+            </li>
+            <li class="source-item" id="src-rand-2024">
+              <p class="source-item__cite"><strong>Mouton, C. A., Lucas, C., &amp; Guest, E.</strong> (2024). <em>The Operational Risks of AI in Large-Scale Biological Attacks: Results of a Red-Team Study</em>. RAND Corporation, RR-A2977-2.</p>
+              <a href="https://www.rand.org/pubs/research_reports/RRA2977-2.html" target="_blank" rel="noopener noreferrer">rand.org/pubs/research_reports/RRA2977-2.html</a>
+            </li>
+            <li class="source-item" id="src-anthropic-2025">
+              <p class="source-item__cite"><strong>Anthropic.</strong> (2025, 13 November). <em>Disrupting the first reported AI-orchestrated cyber espionage campaign</em> (vendor threat-intelligence report; outside critique: Ars Technica, November 2025).</p>
+              <a href="https://www.anthropic.com/news/disrupting-AI-espionage" target="_blank" rel="noopener noreferrer">anthropic.com/news/disrupting-AI-espionage</a>
+            </li>
+            <li class="source-item" id="src-ars-2025">
+              <p class="source-item__cite"><strong>Ars Technica.</strong> (2025, November). <em>Researchers question Anthropic claim that AI-assisted attack was 90% autonomous</em>.</p>
+              <a href="https://arstechnica.com/security/2025/11/researchers-question-anthropic-claim-that-ai-assisted-attack-was-90-autonomous" target="_blank" rel="noopener noreferrer">arstechnica.com/security/2025/11/…</a>
+            </li>
+            <li class="source-item" id="src-aalto-2026">
+              <p class="source-item__cite"><strong>Aalto University.</strong> (2026, 7 April). <em>AI companions can comfort lonely users but may deepen distress over time</em>. Summary of a CHI 2026 paper analysing nearly 2,000 Replika users over two years.</p>
+              <a href="https://www.aalto.fi/en/news/ai-companions-can-comfort-lonely-users-but-may-deepen-distress-over-time" target="_blank" rel="noopener noreferrer">aalto.fi/en/news/ai-companions-can-comfort-lonely-users…</a>
+            </li>
+          </ol>
+        </div>
+
+        <div class="source-group">
+          <h3>Studies, working papers and field experiments</h3>
+          <ol class="source-list">
+            <li class="source-item" id="src-noy-zhang-2023">
+              <p class="source-item__cite"><strong>Noy, S., &amp; Zhang, W.</strong> (2023). Experimental evidence on the productivity effects of generative artificial intelligence. <em>Science</em>, 381(6654), 187–192.</p>
+              <a href="https://www.science.org/doi/10.1126/science.adh2586" target="_blank" rel="noopener noreferrer">doi.org/10.1126/science.adh2586</a>
+            </li>
+            <li class="source-item" id="src-bick-2024">
+              <p class="source-item__cite"><strong>Bick, A., Blandin, A., &amp; Deming, D. J.</strong> (2024). <em>The Rapid Adoption of Generative AI</em>. NBER Working Paper 32966 (and Federal Reserve Bank of St. Louis working paper, revised 2025).</p>
+              <a href="https://www.nber.org/papers/w32966" target="_blank" rel="noopener noreferrer">nber.org/papers/w32966</a>
+            </li>
+            <li class="source-item" id="src-brynjolfsson-2025">
+              <p class="source-item__cite"><strong>Brynjolfsson, E., Li, D., &amp; Raymond, L.</strong> (2025). Generative AI at work. <em>Quarterly Journal of Economics</em>, 140(2), 889–942.</p>
+              <a href="https://www.nber.org/papers/w31161" target="_blank" rel="noopener noreferrer">nber.org/papers/w31161</a>
+            </li>
+            <li class="source-item" id="src-dellacqua-2026">
+              <p class="source-item__cite"><strong>Dell’Acqua, F., et al.</strong> (2026). Navigating the jagged technological frontier: Field experimental evidence of the effects of AI on knowledge worker productivity and quality. <em>Organization Science</em>. (Working paper 2023.)</p>
+              <a href="https://pubsonline.informs.org/doi/10.1287/orsc.2025.21838" target="_blank" rel="noopener noreferrer">doi.org/10.1287/orsc.2025.21838</a>
+            </li>
+            <li class="source-item" id="src-cui-2026">
+              <p class="source-item__cite"><strong>Cui, K. Z., Demirer, M., Jaffe, S., Musolff, L., Peng, S., &amp; Salz, T.</strong> (2026). The effects of generative AI on high-skilled work: Evidence from three field experiments with software developers. <em>Management Science</em>. (Working paper 2025.)</p>
+              <a href="https://blueprintlabs.mit.edu/research/the-effects-of-generative-ai-on-high-skilled-work-evidence-from-three-field-experiments-with-software-developers/" target="_blank" rel="noopener noreferrer">blueprintlabs.mit.edu/research/…</a>
+            </li>
+            <li class="source-item" id="src-metr-2025">
+              <p class="source-item__cite"><strong>Becker, J., et al. (METR).</strong> (2025). <em>Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity</em>. arXiv:2507.09089. See also METR’s 24 February 2026 update, “We are Changing our Developer Productivity Experiment Design.”</p>
+              <a href="https://arxiv.org/abs/2507.09089" target="_blank" rel="noopener noreferrer">arxiv.org/abs/2507.09089</a>
+            </li>
+            <li class="source-item" id="src-metr-2026">
+              <p class="source-item__cite"><strong>Becker, J., Rush, N., Cunningham, T., Rein, D., &amp; Mahamud, K. (METR).</strong> (2026, 24 February). <em>We are Changing our Developer Productivity Experiment Design</em>.</p>
+              <a href="https://metr.org/blog/2026-02-24-uplift-update" target="_blank" rel="noopener noreferrer">metr.org/blog/2026-02-24-uplift-update</a>
+            </li>
+            <li class="source-item" id="src-kestin-2025">
+              <p class="source-item__cite"><strong>Kestin, G., Miller, K., Klales, A., Milbourne, T., &amp; Ponti, G.</strong> (2025). AI tutoring outperforms in-class active learning: an RCT introducing a novel research-based design in an authentic educational setting. <em>Scientific Reports</em>, 15, 17458.</p>
+              <a href="https://www.nature.com/articles/s41598-025-97652-6" target="_blank" rel="noopener noreferrer">doi.org/10.1038/s41598-025-97652-6</a>
+            </li>
+            <li class="source-item" id="src-bastani-2025">
+              <p class="source-item__cite"><strong>Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., &amp; Mariman, R.</strong> (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. <em>PNAS</em>, 122(26), e2422633122.</p>
+              <a href="https://www.pnas.org/doi/10.1073/pnas.2422633122" target="_blank" rel="noopener noreferrer">doi.org/10.1073/pnas.2422633122</a>
+            </li>
+            <li class="source-item" id="src-jegham-2025">
+              <p class="source-item__cite"><strong>Jegham, N., Abdelatti, M., Elmoubarki, L., &amp; Hendawi, A.</strong> (2025). <em>How Hungry is AI? Benchmarking Energy, Water, and Carbon Footprint of LLM Inference</em>. arXiv:2505.09598 (preprint).</p>
+              <a href="https://arxiv.org/abs/2505.09598" target="_blank" rel="noopener noreferrer">arxiv.org/abs/2505.09598</a>
+            </li>
+            <li class="source-item" id="src-lukac-2025">
+              <p class="source-item__cite"><strong>Lukac, P. J., et al.</strong> (2025). Ambient AI scribes in clinical practice: A randomized trial. <em>NEJM AI</em>, 2(12).</p>
+              <a href="https://doi.org/10.1056/AIoa2501000" target="_blank" rel="noopener noreferrer">doi.org/10.1056/AIoa2501000</a>
+            </li>
+            <li class="source-item" id="src-watson-2023">
+              <p class="source-item__cite"><strong>Watson, J. L., et al.</strong> (2023). De novo design of protein structure and function with RFdiffusion. <em>Nature</em>, 620, 1089–1100.</p>
+              <a href="https://www.nature.com/articles/s41586-023-06415-8" target="_blank" rel="noopener noreferrer">doi.org/10.1038/s41586-023-06415-8</a>
+            </li>
+            <li class="source-item" id="src-bennett-2025">
+              <p class="source-item__cite"><strong>Bennett, N. R., et al.</strong> (2025). Atomically accurate de novo design of antibodies with RFdiffusion. <em>Nature</em>, 649, 183–193.</p>
+              <a href="https://www.nature.com/articles/s41586-025-09721-5" target="_blank" rel="noopener noreferrer">doi.org/10.1038/s41586-025-09721-5</a>
+            </li>
+            <li class="source-item" id="src-xu-2025">
+              <p class="source-item__cite"><strong>Xu, Z., et al.</strong> (2025). A generative AI-discovered TNIK inhibitor for idiopathic pulmonary fibrosis: a randomized phase 2a trial. <em>Nature Medicine</em>, 31, 2602–2610. Phase 3 start: Insilico Medicine press release, 2026.</p>
+              <a href="https://www.nature.com/articles/s41591-025-03743-2" target="_blank" rel="noopener noreferrer">doi.org/10.1038/s41591-025-03743-2</a>
+            </li>
+            <li class="source-item" id="src-chien-kim-2024">
+              <p class="source-item__cite"><strong>Chien, C., &amp; Kim, M.</strong> (2024). Generative AI and legal aid: Results from a field study and 100 use cases to bridge the access to justice gap. <em>Loyola of Los Angeles Law Review</em>, 57(4).</p>
+              <a href="https://digitalcommons.lmu.edu/llr/vol57/iss4/2/" target="_blank" rel="noopener noreferrer">digitalcommons.lmu.edu/llr/vol57/iss4/2</a>
+            </li>
+            <li class="source-item" id="src-doshi-2024">
+              <p class="source-item__cite"><strong>Doshi, A. R., &amp; Hauser, O. P.</strong> (2024). Generative AI enhances individual creativity but reduces the collective diversity of novel content. <em>Science Advances</em>, 10(28), eadn5290.</p>
+              <a href="https://www.science.org/doi/10.1126/sciadv.adn5290" target="_blank" rel="noopener noreferrer">doi.org/10.1126/sciadv.adn5290</a>
+            </li>
+            <li class="source-item" id="src-kumar-2025">
+              <p class="source-item__cite"><strong>Kumar, H., Vincentius, J., Jordan, E., &amp; Anderson, A.</strong> (2025). Human creativity in the age of LLMs: Randomized experiments on divergent and convergent thinking. <em>CHI ’25</em>. (Preprint: arXiv:2410.03703.)</p>
+              <a href="https://arxiv.org/abs/2410.03703" target="_blank" rel="noopener noreferrer">arxiv.org/abs/2410.03703</a>
+            </li>
+            <li class="source-item" id="src-magesh-2025">
+              <p class="source-item__cite"><strong>Magesh, V., Surani, F., Dahl, M., Suzgun, M., Manning, C. D., &amp; Ho, D. E.</strong> (2025). Hallucination-free? Assessing the reliability of leading AI legal research tools. <em>Journal of Empirical Legal Studies</em>. (Preprint 2024.)</p>
+              <a href="https://onlinelibrary.wiley.com/doi/full/10.1111/jels.12413" target="_blank" rel="noopener noreferrer">doi.org/10.1111/jels.12413</a>
+            </li>
+            <li class="source-item" id="src-shen-tamkin-2026">
+              <p class="source-item__cite"><strong>Shen, J. H., &amp; Tamkin, A.</strong> (2026). <em>How AI Impacts Skill Formation</em>. arXiv:2601.20245 (preprint; v3, November 2026).</p>
+              <a href="https://arxiv.org/abs/2601.20245" target="_blank" rel="noopener noreferrer">arxiv.org/abs/2601.20245</a>
+            </li>
+            <li class="source-item" id="src-lee-2025">
+              <p class="source-item__cite"><strong>Lee, H.-P., Sarkar, A., Tankelevitch, L., Drosos, I., Rintel, S., Banks, R., &amp; Wilson, N.</strong> (2025). The impact of generative AI on critical thinking: Self-reported reductions in cognitive effort and confidence effects from a survey of knowledge workers. <em>CHI ’25</em>.</p>
+              <a href="https://dl.acm.org/doi/10.1145/3706598.3713778" target="_blank" rel="noopener noreferrer">doi.org/10.1145/3706598.3713778</a>
+            </li>
+            <li class="source-item" id="src-aldahoul-2025">
+              <p class="source-item__cite"><strong>AlDahoul, N., Rahwan, T., &amp; Zaki, Y.</strong> (2025). AI-generated faces influence gender stereotypes and racial homogenization. <em>Scientific Reports</em>, 15, 14449.</p>
+              <a href="https://www.nature.com/articles/s41598-025-99623-3" target="_blank" rel="noopener noreferrer">doi.org/10.1038/s41598-025-99623-3</a>
+            </li>
+            <li class="source-item" id="src-hui-2024">
+              <p class="source-item__cite"><strong>Hui, X., Reshef, O., &amp; Zhou, L.</strong> (2024). The short-term effects of generative artificial intelligence on employment: Evidence from an online labor market. <em>Organization Science</em>, 35(6).</p>
+              <a href="https://doi.org/10.1287/orsc.2023.18441" target="_blank" rel="noopener noreferrer">doi.org/10.1287/orsc.2023.18441</a>
+            </li>
+            <li class="source-item" id="src-stanford-canaries-2026">
+              <p class="source-item__cite"><strong>Brynjolfsson, E., Chandar, B., &amp; Chen, R.</strong> (2026, August). <em>Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence</em>. Stanford Digital Economy Lab working paper (revised; ADP payroll data through June 2026).</p>
+              <a href="https://digitaleconomy.stanford.edu/news/canariesaug26" target="_blank" rel="noopener noreferrer">digitaleconomy.stanford.edu/news/canariesaug26</a>
+            </li>
+            <li class="source-item" id="src-eig-2026">
+              <p class="source-item__cite"><strong>Iscenko, Z., &amp; Millet, F. C.</strong> (2026, 14 January). <em>Looking for the Ladder: Is AI Impacting Entry-Level Jobs?</em> Economic Innovation Group (critique of the Canaries findings).</p>
+              <a href="https://eig.org/looking-for-the-ladder-is-ai-impacting-entry-level-jobs/" target="_blank" rel="noopener noreferrer">eig.org/looking-for-the-ladder-is-ai-impacting-entry-level-jobs</a>
+            </li>
+            <li class="source-item" id="src-google-translate-2024">
+              <p class="source-item__cite"><strong>Caswell, I. (Google).</strong> (2024, 27 June). <em>110 new languages are coming to Google Translate</em>. Google blog.</p>
+              <a href="https://blog.google/products-and-platforms/products/translate/google-translate-new-languages-2024/" target="_blank" rel="noopener noreferrer">blog.google/products-and-platforms/products/translate/…</a>
+            </li>
+          </ol>
+        </div>
+
+        <div class="source-group">
+          <h3>Law, courts and regulation</h3>
+          <ol class="source-list">
+            <li class="source-item" id="src-ap-bartz-2026">
+              <p class="source-item__cite"><strong>Associated Press.</strong> (2026, 20 July). <em>Judge approves a $1.5B Anthropic settlement over pirated books used to train the Claude chatbot</em>. Final approval in <em>Bartz v. Anthropic</em>; the June 2025 fair-use ruling is summarised in the report.</p>
+              <a href="https://apnews.com/article/ai-anthropic-copyright-settlement-claude-books-bartz-74b140444023898aeba8579b6e9f0d63" target="_blank" rel="noopener noreferrer">apnews.com/article/ai-anthropic-copyright-settlement-claude-books…</a>
+            </li>
+            <li class="source-item" id="src-authors-guild-2026">
+              <p class="source-item__cite"><strong>The Authors Guild.</strong> (2026, updated 24 November). <em>Authors Guild v. OpenAI: Latest News and Developments</em>. Case status and summary-judgment timeline.</p>
+              <a href="https://authorsguild.org/advocacy/artificial-intelligence/authors-guild-v-openai" target="_blank" rel="noopener noreferrer">authorsguild.org/advocacy/artificial-intelligence/authors-guild-v-openai</a>
+            </li>
+            <li class="source-item" id="src-kadrey-docket">
+              <p class="source-item__cite"><strong>In re Kadrey v. Meta Platforms, Inc.</strong>, No. 3:23-cv-03417 (N.D. Cal.). Docket via CourtListener. June 2025 fair-use ruling; remaining claims continue.</p>
+              <a href="https://www.courtlistener.com/docket/67569326/kadrey-v-meta-platforms-inc/" target="_blank" rel="noopener noreferrer">courtlistener.com/docket/67569326/kadrey-v-meta-platforms-inc</a>
+            </li>
+            <li class="source-item" id="src-third-circuit-2026">
+              <p class="source-item__cite"><strong>Thomson Reuters Enterprise Centre GmbH v. ROSS Intelligence Inc.</strong>, No. 25-2153 (3d Cir. 29 September 2026). Opinion affirming that use of Westlaw headnotes was not fair use; non-generative AI.</p>
+              <a href="https://www2.ca3.uscourts.gov/opinarch/252153p.pdf" target="_blank" rel="noopener noreferrer">ca3.uscourts.gov/opinarch/252153p.pdf</a>
+            </li>
+            <li class="source-item" id="src-getty-2025">
+              <p class="source-item__cite"><strong>Getty Images (US) Inc &amp; Ors v. Stability AI Ltd</strong>, High Court of England and Wales (Chancery Division), 4 November 2025.</p>
+              <a href="https://www.judiciary.uk/wp-content/uploads/2025/11/Getty-Images-v-Stability-AI.pdf" target="_blank" rel="noopener noreferrer">judiciary.uk/wp-content/uploads/2025/11/Getty-Images-v-Stability-AI.pdf</a>
+            </li>
+            <li class="source-item" id="src-gema-2025">
+              <p class="source-item__cite"><strong>GEMA v. OpenAI</strong>, Case No. 42 O 14139/24, Regional Court of Munich I, 11 November 2025 (WIPO Lex summary). Under appeal.</p>
+              <a href="https://www.wipo.int/wipolex/en/text/600712" target="_blank" rel="noopener noreferrer">wipo.int/wipolex/en/text/600712</a>
+            </li>
+            <li class="source-item" id="src-eu-omnibus-2026">
+              <p class="source-item__cite"><strong>European Parliament.</strong> (2026). <em>Digital Omnibus on AI</em> (Regulation (EU) 2026/1744). Legislative Train Schedule; high-risk deadlines moved to 2 December 2027 and 2 August 2028.</p>
+              <a href="https://www.europarl.europa.eu/legislative-train/theme-a-new-plan-for-europe-s-sustainable-prosperity-and-competitiveness/file-digital-omnibus-on-ai" target="_blank" rel="noopener noreferrer">europarl.europa.eu/legislative-train/…/file-digital-omnibus-on-ai</a>
+            </li>
+            <li class="source-item" id="src-eu-gpai-2025">
+              <p class="source-item__cite"><strong>European Commission.</strong> (2025). <em>General-Purpose AI Code of Practice</em>. EU AI Act obligations for general-purpose AI models have applied since 2 August 2025.</p>
+              <a href="https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai" target="_blank" rel="noopener noreferrer">digital-strategy.ec.europa.eu/en/policies/contents-code-gpai</a>
+            </li>
+            <li class="source-item" id="src-california-sb53">
+              <p class="source-item__cite"><strong>California Legislature.</strong> (2025). <em>SB 53: Transparency in Frontier Artificial Intelligence Act</em>. Signed 29 September 2025; effective 1 January 2026.</p>
+              <a href="https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53" target="_blank" rel="noopener noreferrer">leginfo.legislature.ca.gov/…/bill_id=202520260SB53</a>
+            </li>
+            <li class="source-item" id="src-colorado-sb26-189">
+              <p class="source-item__cite"><strong>Colorado General Assembly.</strong> (2026). <em>SB 26-189: Automated Decision-Making Technology</em>. Repeals and re-enacts the 2024 AI Act; effective 1 January 2027.</p>
+              <a href="https://leg.colorado.gov/bills/SB26-189" target="_blank" rel="noopener noreferrer">leg.colorado.gov/bills/SB26-189</a>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__top">
+        <div class="footer__brand-block">
+          <a class="brand" href="#top" aria-label="AI, For and Against — back to top">
+            <span class="brand__mark signal" aria-hidden="true"></span>
+            <span class="brand__text">AI / For &amp; Against</span>
+          </a>
+          <p class="footer__tagline">An independent evidence review by <a href="https://thebooleanjulian.dev" target="_blank" rel="noopener noreferrer">TheBooleanJulian</a>. No ads, no sponsors, no analytics scripts. Last full review: 22 December 2026.</p>
+        </div>
+        <nav class="footer__links" aria-label="Footer">
+          <a href="#casebook">Casebook</a>
+          <a href="#shared">Shared ground</a>
+          <a href="#fallacies">Fallacy filter</a>
+          <a href="#method">Method</a>
+          <a href="#sources">Sources</a>
+          <a href="https://github.com/TheBooleanJulian/ai-for-and-against" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://github.com/TheBooleanJulian/ai-for-and-against/issues/new" target="_blank" rel="noopener noreferrer">Report a correction</a>
+        </nav>
+      </div>
+      <p class="footer__fine">“For” and “Against” label the strongest honest cases, not endorsements of every claim. Figures are checked against the linked primary sources; evidence changes and this page is dated. Built by TheBooleanJulian · <span class="mono">thebooleanjulian.dev</span></p>
+    </div>
+  </footer>
+</body>
+</html>
