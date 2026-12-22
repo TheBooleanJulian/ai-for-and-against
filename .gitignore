@@ -1,0 +1,13 @@
+# Local tooling and OS noise
+.wrangler/
+node_modules/
+.claude/
+.vscode/
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# Local research and test output
+.tmp/
+dist/
+*.log
