@@ -1,0 +1,313 @@
+{
+  "schema": 1,
+  "site": "https://ai-for-and-against.thebooleanjulian.dev",
+  "generated_by": "scripts/update_watch.py",
+  "editorial_review": "2026-12-22",
+  "last_checked_utc": "2026-12-22T03:55:43Z",
+  "windows": {
+    "peer_reviewed_days": 21,
+    "official_days": 60
+  },
+  "note": "Automated index of recent peer-reviewed journal articles and official updates. Inclusion is not endorsement or verification by AI, For and Against. Titles and metadata are reproduced from the source; links go to the source. The 18 editorial case files are reviewed separately and are never rewritten by this script.",
+  "source_status": [
+    {
+      "id": "europe_pmc",
+      "name": "Europe PMC (MEDLINE)",
+      "kind": "peer_reviewed",
+      "ok": true,
+      "count": 98,
+      "selected": 4,
+      "error": null
+    },
+    {
+      "id": "openalex",
+      "name": "OpenAlex (curated journals)",
+      "kind": "peer_reviewed",
+      "ok": true,
+      "count": 69,
+      "selected": 4,
+      "error": null
+    },
+    {
+      "id": "fda",
+      "name": "FDA",
+      "kind": "official",
+      "ok": true,
+      "count": 0,
+      "selected": 0,
+      "error": null
+    },
+    {
+      "id": "ftc",
+      "name": "FTC",
+      "kind": "official",
+      "ok": true,
+      "count": 1,
+      "selected": 1,
+      "error": null
+    },
+    {
+      "id": "nist",
+      "name": "NIST",
+      "kind": "official",
+      "ok": true,
+      "count": 2,
+      "selected": 1,
+      "error": null
+    },
+    {
+      "id": "copyright",
+      "name": "U.S. Copyright Office",
+      "kind": "official",
+      "ok": true,
+      "count": 0,
+      "selected": 0,
+      "error": null
+    },
+    {
+      "id": "ec_digital",
+      "name": "European Commission",
+      "kind": "official",
+      "ok": true,
+      "count": 4,
+      "selected": 1,
+      "error": null
+    },
+    {
+      "id": "uk_dsit",
+      "name": "UK DSIT",
+      "kind": "official",
+      "ok": true,
+      "count": 0,
+      "selected": 0,
+      "error": null
+    },
+    {
+      "id": "uk_aisi",
+      "name": "UK AISI",
+      "kind": "official",
+      "ok": true,
+      "count": 1,
+      "selected": 1,
+      "error": null
+    },
+    {
+      "id": "who",
+      "name": "WHO",
+      "kind": "official",
+      "ok": true,
+      "count": 0,
+      "selected": 0,
+      "error": null
+    },
+    {
+      "id": "federal_register",
+      "name": "Federal Register",
+      "kind": "official",
+      "ok": true,
+      "count": 5,
+      "selected": 2,
+      "error": null
+    }
+  ],
+  "peer_reviewed": [
+    {
+      "id": "pr:562437165b336994",
+      "title": "Mapping generative AI-augmented embodied learning in education: A systematic review of 39 empirical studies",
+      "url": "https://doi.org/10.1038/s41539-026-00478-8",
+      "date": "2026-12-21",
+      "kind": "peer_reviewed",
+      "source": "OpenAlex",
+      "source_id": "openalex",
+      "venue": "npj Science of Learning",
+      "byline": "HuanHuan Yin et al.",
+      "excerpt": "",
+      "doi": "10.1038/s41539-026-00478-8",
+      "first_seen_utc": "2026-12-22T03:55:43Z"
+    },
+    {
+      "id": "pr:ce19228a75549f8e",
+      "title": "Evaluating scaffolding-oriented multi-agent large language model system for clinical interview training",
+      "url": "https://doi.org/10.1038/s41746-026-03083-6",
+      "date": "2026-12-20",
+      "kind": "peer_reviewed",
+      "source": "OpenAlex",
+      "source_id": "openalex",
+      "venue": "npj Digital Medicine",
+      "byline": "Luming Yang et al.",
+      "excerpt": "",
+      "doi": "10.1038/s41746-026-03083-6",
+      "first_seen_utc": "2026-12-22T03:55:43Z"
+    },
+    {
+      "id": "pr:471d262964ad2c42",
+      "title": "ChatGPT in pediatric ophthalmology: Comparative appraisal of free and paid versions using a multidomain expert framework.",
+      "url": "https://doi.org/10.5662/wjm.127335",
+      "date": "2026-12-20",
+      "kind": "peer_reviewed",
+      "source": "Europe PMC",
+      "source_id": "europe_pmc",
+      "venue": "World journal of methodology",
+      "byline": "Dhiman S et al.",
+      "excerpt": "",
+      "doi": "10.5662/wjm.127335",
+      "first_seen_utc": "2026-12-22T03:55:43Z"
+    },
+    {
+      "id": "pr:2cf4b054b3a55bc9",
+      "title": "Generative AI explanations as instructional supports for student dyads’ collaborative creativity: Behavioral and neural evidence",
+      "url": "https://doi.org/10.1016/j.compedu.2026.105827",
+      "date": "2026-12-19",
+      "kind": "peer_reviewed",
+      "source": "OpenAlex",
+      "source_id": "openalex",
+      "venue": "Computers & Education",
+      "byline": "Zhihao Zhou et al.",
+      "excerpt": "",
+      "doi": "10.1016/j.compedu.2026.105827",
+      "first_seen_utc": "2026-12-22T03:55:43Z"
+    },
+    {
+      "id": "pr:46abdf3a45c711b4",
+      "title": "Exposure to untrustworthy and AI-generated untrustworthy websites in the 2024 U.S. election",
+      "url": "https://doi.org/10.1038/s41467-026-80223-2",
+      "date": "2026-12-19",
+      "kind": "peer_reviewed",
+      "source": "OpenAlex",
+      "source_id": "openalex",
+      "venue": "Nature Communications",
+      "byline": "Ross Dahlke et al.",
+      "excerpt": "",
+      "doi": "10.1038/s41467-026-80223-2",
+      "first_seen_utc": "2026-12-22T03:55:43Z"
+    },
+    {
+      "id": "pr:c2eb4b08de315ce0",
+      "title": "Generative Artificial Intelligence in Clinical Practice Guideline Appraisal: Large Language Model Performance Versus Human AGREE II Ratings.",
+      "url": "https://doi.org/10.1111/jebm.70225",
+      "date": "2026-12-18",
+      "kind": "peer_reviewed",
+      "source": "Europe PMC",
+      "source_id": "europe_pmc",
+      "venue": "Journal of evidence-based medicine",
+      "byline": "Kim JK et al.",
+      "excerpt": "",
+      "doi": "10.1111/jebm.70225",
+      "first_seen_utc": "2026-12-22T03:55:43Z"
+    },
+    {
+      "id": "pr:8acbe915f32cb00c",
+      "title": "Evaluating Large Language Models for CPT Code Extraction From Operative Notes in Hand Surgery.",
+      "url": "https://doi.org/10.1016/j.jhsa.2026.11.007",
+      "date": "2026-12-17",
+      "kind": "peer_reviewed",
+      "source": "Europe PMC",
+      "source_id": "europe_pmc",
+      "venue": "The Journal of hand surgery",
+      "byline": "Byrd-Clayton B et al.",
+      "excerpt": "",
+      "doi": "10.1016/j.jhsa.2026.11.007",
+      "first_seen_utc": "2026-12-22T03:55:43Z"
+    },
+    {
+      "id": "pr:e59e8ca4dc6a52e7",
+      "title": "Academic stress, impulsivity, and loneliness in ChatGPT reliance among nursing students: A cross-sectional multigroup SEM study.",
+      "url": "https://doi.org/10.1016/j.nedt.2026.107564",
+      "date": "2026-12-16",
+      "kind": "peer_reviewed",
+      "source": "Europe PMC",
+      "source_id": "europe_pmc",
+      "venue": "Nurse education today",
+      "byline": "Elzeky MEH",
+      "excerpt": "",
+      "doi": "10.1016/j.nedt.2026.107564",
+      "first_seen_utc": "2026-12-22T03:55:43Z"
+    }
+  ],
+  "official": [
+    {
+      "id": "of:cfef8003d1321594",
+      "title": "NIST Initiates Effort to Help Distinguish Deepfakes From Real Evidence",
+      "url": "https://www.nist.gov/news-events/news/2026/12/nist-initiates-effort-help-distinguish-deepfakes-real-evidence",
+      "date": "2026-12-17",
+      "kind": "official",
+      "source": "NIST",
+      "source_id": "nist",
+      "venue": "",
+      "byline": "",
+      "excerpt": "NIST is asking forensic examiners to share their methods for spotting deepfaked images, videos and audio.",
+      "doi": "",
+      "first_seen_utc": "2026-12-22T03:55:43Z"
+    },
+    {
+      "id": "of:0b226ecf17b0fb12",
+      "title": "Forensic Practices in Deepfake Detection",
+      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25733/forensic-practices-in-deepfake-detection",
+      "date": "2026-12-17",
+      "kind": "official",
+      "source": "Federal Register",
+      "source_id": "federal_register",
+      "venue": "",
+      "byline": "Commerce Department, National Institute of Standards and Technology",
+      "excerpt": "The National Institute of Standards and Technology (NIST) at the Department of Commerce requests information from stakeholders in order to gain a better understanding of the operational challenges…",
+      "doi": "",
+      "first_seen_utc": "2026-12-22T03:55:43Z"
+    },
+    {
+      "id": "of:31257832ed556287",
+      "title": "FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children’s Privacy Law by Turning its Gemini Service on by Default for Children",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+      "date": "2026-12-16",
+      "kind": "official",
+      "source": "FTC",
+      "source_id": "ftc",
+      "venue": "",
+      "byline": "",
+      "excerpt": "Order blocks Google from requiring children to interact with a Gemini-powered chatbot to access Google Search Google will pay a record $1 billion to settle Federal Trade Commission charges that the…",
+      "doi": "",
+      "first_seen_utc": "2026-12-22T03:55:43Z"
+    },
+    {
+      "id": "of:c5612fde87bccf39",
+      "title": "UK drives global conversation on AI safety as AISI sets out best practice",
+      "url": "https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice",
+      "date": "2026-12-10",
+      "kind": "official",
+      "source": "UK AISI",
+      "source_id": "uk_aisi",
+      "venue": "",
+      "byline": "",
+      "excerpt": "AI Security Institute (AISI) publishes first drafts on AI safety best practice, kicking off a renewed global conversation on how humans can stay firmly in control of AI.",
+      "doi": "",
+      "first_seen_utc": "2026-12-22T03:55:43Z"
+    },
+    {
+      "id": "of:de786d05f4730991",
+      "title": "Self-Regulatory Organizations: Long-Term Stock Exchange, Inc.; Notice of Filing of Proposed Rule Change To Adopt a Voluntary Listing Segment With Standards Applicable To Operating Companies That Build or Rely Upon Artificial Intelligence Systems",
+      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24702/self-regulatory-organizations-long-term-stock-exchange-inc-notice-of-filing-of-proposed-rule-change",
+      "date": "2026-12-07",
+      "kind": "official",
+      "source": "Federal Register",
+      "source_id": "federal_register",
+      "venue": "",
+      "byline": "Securities and Exchange Commission",
+      "excerpt": "Notice from Securities and Exchange Commission.",
+      "doi": "",
+      "first_seen_utc": "2026-12-22T03:55:43Z"
+    },
+    {
+      "id": "of:27b7d01e5c8a540a",
+      "title": "EU ban on AI ‘nudification' apps starts to apply",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+      "date": "2026-12-02",
+      "kind": "official",
+      "source": "European Commission",
+      "source_id": "ec_digital",
+      "venue": "",
+      "byline": "",
+      "excerpt": "From 2 December 2026, the EU's Artificial Intelligence (AI) Act applies to AI systems that generate non-consensual sexually explicit and intimate content, including ‘nudification' apps, and child…",
+      "doi": "",
+      "first_seen_utc": "2026-12-22T03:55:43Z"
+    }
+  ]
+}

@@ -1,11 +1,14 @@
 // Cloudflare Workers static assets. No Worker script: HTML, CSS, JS and images
 // are served directly from this repository root, filtered by .assetsignore.
-// Workers Builds: build command blank, deploy command `npx wrangler deploy`.
+// Workers Builds: build command blank (or `npm run build`), deploy command
+// `npx wrangler deploy`. The build step below is a no-op syntax check; it runs
+// on every wrangler deploy, so the dashboard build command can stay blank.
 {
   "name": "ai-for-and-against",
   "account_id": "c580c4403524273d1bece674117472dd",
   "compatibility_date": "2026-12-01",
   "workers_dev": true,
+  "build": { "command": "npm run build" },
   "assets": {
     "directory": ".",
     "not_found_handling": "404-page"
