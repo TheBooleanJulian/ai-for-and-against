@@ -17,6 +17,14 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Test evidence watch script (offline)
+        run: python tests/test_update_watch.py
+
       - name: Set up Node
         uses: actions/setup-node@v4
         with:

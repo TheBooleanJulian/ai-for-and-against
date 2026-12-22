@@ -1,0 +1,80 @@
+# Daily Evidence Watch: scans peer-reviewed indexes and official feeds, then
+# refreshes only the marked watch blocks and data/evidence-watch.json.
+#
+# Schedule: 06:00 UTC every day = 14:00 Singapore time.
+# The editorial case files are never rewritten by this workflow.
+name: Daily Evidence Watch
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+
+  workflow_dispatch:
+
+  # Also run when the watcher itself changes, so the first merge is exercised.
+  push:
+    branches: [main]
+    paths:
+      - "scripts/update_watch.py"
+      - "tests/test_update_watch.py"
+      - ".github/workflows/evidence-watch.yml"
+
+permissions:
+  contents: write   # needed to commit the refreshed feed and page markers
+
+concurrency:
+  group: evidence-watch
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    name: Refresh evidence watch
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # full history so the commit step can rebase onto main
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Test watch script (offline)
+        run: python tests/test_update_watch.py
+
+      - name: Refresh feed and page
+        run: python scripts/update_watch.py
+
+      - name: Check the site
+        run: |
+          node --check theme.js
+          node --check app.js
+          node --test tests/site.test.js
+
+      - name: Commit refreshed feed if changed
+        run: |
+          if git diff --quiet -- data/evidence-watch.json index.html; then
+            echo "Evidence watch unchanged; nothing to commit."
+            exit 0
+          fi
+          git config user.name "ai-for-and-against-bot[bot]"
+          git config user.email "ai-for-and-against-bot@users.noreply.github.com"
+          git add data/evidence-watch.json index.html
+          git commit -m "chore(watch): refresh evidence watch [$(date -u '+%Y-%m-%d %H:%M UTC')]"
+          for attempt in 1 2 3; do
+            git pull --rebase -X theirs origin main && git push && exit 0
+            echo "Push attempt ${attempt} failed; retrying in 5s"
+            sleep 5
+          done
+          exit 1
+
+      - name: Summary
+        if: always()
+        run: |
+          if [ -f data/evidence-watch.json ]; then
+            python -c 'import json; d=json.load(open("data/evidence-watch.json", encoding="utf-8")); print("Last checked:", d["last_checked_utc"]); print("Peer-reviewed:", len(d["peer_reviewed"]), "| Official:", len(d["official"])); [print("  ", s["id"], "ok" if s["ok"] else "FAILED", "candidates=", s["count"], "selected=", s["selected"]) for s in d["source_status"]]'
+          fi

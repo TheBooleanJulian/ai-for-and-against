@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-22 — Daily Evidence Watch
+
+- Added an explicit **Last updated** cover stamp, driven by the daily watch sync, with the editorial review date shown separately.
+- Added the **Evidence Watch** section and `data/evidence-watch.json`: recent peer-reviewed journal articles from Europe PMC (MEDLINE) and a curated OpenAlex journal list, plus official updates from FDA, FTC, NIST, U.S. Copyright Office, European Commission, UK DSIT, UK AI Security Institute, WHO and the Federal Register.
+- Added `scripts/update_watch.py` (Python stdlib only) and `tests/test_update_watch.py` (15 offline tests).
+- Added `.github/workflows/evidence-watch.yml`: daily at 06:00 UTC, manual dispatch, tests before commit; updates only marked watch blocks and the JSON feed, never the editorial case files.
+- Updated CI to run the Python watcher tests alongside the Node site checks.
+- Added a documented editorial-update procedure (`EDITORIAL_REVIEW` in the watcher script) and expanded README.
+
 ## 2026-12-22 — Initial release
 
 - Published the single-page evidence review at `ai-for-and-against.thebooleanjulian.dev`.

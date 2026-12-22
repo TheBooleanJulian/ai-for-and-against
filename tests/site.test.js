@@ -14,6 +14,7 @@ const app = read("app.js");
 const theme = read("theme.js");
 
 const ORIGIN = "https://ai-for-and-against.thebooleanjulian.dev";
+const watch = JSON.parse(read("data/evidence-watch.json"));
 
 function cardBlocks(source) {
   const starts = [...source.matchAll(/<article class="card" id="(for|against)-(\d{2})">/g)];
@@ -82,7 +83,8 @@ test("pages avoid inline scripts and inline styles so the CSP can stay strict", 
 test("referenced local assets exist", () => {
   const assets = [
     "theme.js", "app.js", "tokens.css", "styles.css", "favicon.svg",
-    "og-image.png", "robots.txt", "sitemap.xml", "404.html", "_headers"
+    "og-image.png", "robots.txt", "sitemap.xml", "404.html", "_headers",
+    "data/evidence-watch.json"
   ];
   for (const asset of assets) assert.ok(existsSync(join(root, asset)), `missing ${asset}`);
   for (const asset of ["theme.js", "app.js", "tokens.css", "styles.css", "favicon.svg"]) {
@@ -126,13 +128,14 @@ test("wrangler config serves the repo root as static assets on the custom domain
   assert.equal(config.account_id, "c580c4403524273d1bece674117472dd");
   assert.equal(config.assets.directory, ".");
   assert.equal(config.assets.not_found_handling, "404-page");
+  assert.deepEqual(config.build, { command: "npm run build" });
   assert.deepEqual(config.routes, [{ pattern: "ai-for-and-against.thebooleanjulian.dev", custom_domain: true }]);
-  const ignore = read(".assetsignore");
-  for (const excluded of [".git", ".github", "README.md", "LICENSE", "wrangler.jsonc", "tests", "docs"]) {
-    assert.ok(ignore.split(/\r?\n/).includes(excluded), `.assetsignore should exclude ${excluded}`);
+  const ignoreLines = read(".assetsignore").split(/\r?\n/);
+  for (const excluded of [".git", ".github", "README.md", "LICENSE", "wrangler.jsonc", "tests", "docs", "scripts"]) {
+    assert.ok(ignoreLines.includes(excluded), `.assetsignore should exclude ${excluded}`);
   }
-  for (const included of ["index.html", "styles.css", "app.js", "og-image.png", "404.html", "_headers", "favicon.svg"]) {
-    assert.ok(!ignore.split(/\r?\n/).includes(included), `.assetsignore must not exclude ${included}`);
+  for (const included of ["index.html", "styles.css", "app.js", "og-image.png", "404.html", "_headers", "favicon.svg", "data"]) {
+    assert.ok(!ignoreLines.includes(included), `.assetsignore must not exclude ${included}`);
   }
 });
 
@@ -156,6 +159,64 @@ test("scripts are syntactically valid and the 404 page reuses the shell", () => 
   assert.ok(notFound.includes("/tokens.css"));
   assert.ok(notFound.includes("/styles.css"));
   assert.ok(notFound.includes('name="robots" content="noindex"'));
+});
+
+test("the cover has an explicit Last updated stamp and all watch markers exist once", () => {
+  assert.match(html, /<div class="cover-stamp" id="last-updated"[^>]*>/);
+  assert.match(html, /<span class="cover-stamp__label">Last updated<\/span>/);
+  assert.match(html, /case files reviewed 22 Dec 2026/);
+  for (const marker of ["STAMP", "META", "RESEARCH", "OFFICIAL"]) {
+    const start = `<!-- WATCH:${marker}:START -->`;
+    const end = `<!-- WATCH:${marker}:END -->`;
+    assert.equal(html.split(start).length - 1, 1, `${marker}: one start marker`);
+    assert.equal(html.split(end).length - 1, 1, `${marker}: one end marker`);
+  }
+  for (const id of ["watch", "watch-meta", "watch-research", "watch-official", "watch-method"]) {
+    assert.match(html, new RegExp(`id="${id}"`), `missing #${id}`);
+  }
+  assert.match(html, /href="\/data\/evidence-watch\.json"/);
+});
+
+test("the watch feed is valid and its items match what is rendered", () => {
+  assert.equal(watch.schema, 1);
+  assert.equal(watch.editorial_review, "2026-12-22");
+  assert.match(watch.last_checked_utc, /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$/);
+  assert.ok(watch.windows.peer_reviewed_days > 0 && watch.windows.official_days > 0);
+  assert.ok(Array.isArray(watch.source_status) && watch.source_status.length >= 8);
+  for (const status of watch.source_status) {
+    assert.equal(typeof status.ok, "boolean");
+    assert.equal(typeof status.selected, "number");
+    if (!status.ok) assert.ok(status.error, `${status.id}: failed source needs an error`);
+  }
+  const checkedDate = new Date(watch.last_checked_utc);
+  assert.ok(!Number.isNaN(checkedDate.getTime()));
+  assert.ok(Array.isArray(watch.peer_reviewed) && watch.peer_reviewed.length >= 4, "expected peer-reviewed items");
+  assert.ok(Array.isArray(watch.official) && watch.official.length >= 2, "expected official items");
+  for (const [kind, items] of [["peer_reviewed", watch.peer_reviewed], ["official", watch.official]]) {
+    for (const item of items) {
+      assert.equal(item.kind, kind);
+      assert.ok(item.id && item.title && item.source && item.date && item.first_seen_utc);
+      assert.match(item.url, /^https:\/\//, `${item.id}: URL must be HTTPS`);
+      assert.ok(!Number.isNaN(new Date(item.date).getTime()), `${item.id}: bad date`);
+      assert.ok(new Date(item.date) <= checkedDate, `${item.id}: item date is in the future`);
+    }
+  }
+  const peerSources = new Set(watch.peer_reviewed.map((item) => item.source));
+  assert.ok(peerSources.size >= 1, "expected at least one research index");
+  for (const source of peerSources) {
+    assert.ok(["Europe PMC", "OpenAlex"].includes(source), `unexpected research source ${source}`);
+  }
+  const okResearch = watch.source_status.filter((status) => status.kind === "peer_reviewed" && status.ok);
+  assert.ok(okResearch.length >= 1, "at least one peer-reviewed source must have succeeded");
+  const renderedList = (id) => {
+    const start = html.indexOf(`id="${id}"`);
+    const end = html.indexOf("</ol>", start);
+    return html.slice(start, end);
+  };
+  assert.equal((renderedList("watch-research").match(/<li class="watch-item">/g) || []).length, watch.peer_reviewed.length);
+  assert.equal((renderedList("watch-official").match(/<li class="watch-item">/g) || []).length, watch.official.length);
+  assert.ok((renderedList("watch-research").match(/rel="noopener noreferrer"/g) || []).length >= watch.peer_reviewed.length);
+  assert.ok(renderedList("watch-research").includes(watch.peer_reviewed[0].date));
 });
 
 test("the page is substantive and contains no placeholders or obvious secrets", () => {
