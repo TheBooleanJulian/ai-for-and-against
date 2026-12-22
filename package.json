@@ -1,0 +1,21 @@
+{
+  "name": "ai-for-and-against",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A research-backed casebook on AI and generative AI: the strongest honest arguments for and against, graded by evidence strength and paired with their limits.",
+  "homepage": "https://ai-for-and-against.thebooleanjulian.dev",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TheBooleanJulian/ai-for-and-against.git"
+  },
+  "license": "AGPL-3.0-or-later",
+  "scripts": {
+    "test": "node --check theme.js && node --check app.js && node --test tests/site.test.js",
+    "check": "npm test",
+    "deploy": "npx wrangler deploy"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
