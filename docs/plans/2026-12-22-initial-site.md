@@ -15,7 +15,7 @@ Build a public, research-backed site discussing AI and generative AI with both s
 - **Balanced structure.** Nine For case files and nine Against case files, each with an evidence grade, at least two primary source links, and a mandatory limits block. A shared-ground section, fallacy filter and signpost section carry claims that do not fit either side cleanly.
 - **Evidence grades.** Strong / Moderate / Emerging / Contested, defined on the page. Grades describe the evidence, not whether we like the conclusion.
 - **No false balance.** Where evidence is one-sided (e.g. legal-research hallucination rates, structured-task gains) we say so; forecasts, anecdotes, motive attacks and slippery slopes are excluded from the case files and explained in the fallacy filter.
-- **Editorial independence.** No ads, sponsors or analytics scripts. Corrections via GitHub issues.
+- **Editorial independence.** No ads, sponsors or first-party analytics. Corrections via GitHub issues.
 - **Design.** Julian Unified UI tokens, dark default with light mode, Chakra Petch + IBM Plex Sans + JetBrains Mono, cyan primary accent, magenta restricted to the Against side label, hero bracket and brand mark, signal gradient only on the brand mark, hero hairline, active filter underline and bracket accents.
 - **Security.** Static output with a strict CSP (`script-src 'self'`, no inline scripts/styles), nosniff, frame denial, referrer policy and minimal permissions policy.
 - **Workflow.** Bootstrap `dev` from the empty repo, build on `feature/initial-site`, PR to `dev`, then promote `dev` to `main`; register the repo in `tbj-brand/repos.toml` in the same piece of work.
