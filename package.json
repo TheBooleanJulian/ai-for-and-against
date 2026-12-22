@@ -12,7 +12,9 @@
   "license": "AGPL-3.0-or-later",
   "scripts": {
     "test": "node --check theme.js && node --check app.js && node --test tests/site.test.js",
+    "test:watch": "python tests/test_update_watch.py",
     "check": "npm test",
+    "watch": "python scripts/update_watch.py",
     "deploy": "npx wrangler deploy"
   },
   "engines": {
