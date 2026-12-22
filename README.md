@@ -61,7 +61,9 @@ Evidence is current to **22 December 2026**. The page is dated, carries no ads, 
 
 ## Screenshots
 
-Open the [live site](https://ai-for-and-against.thebooleanjulian.dev) or run it locally. There are no screenshots checked in; the page is the artefact.
+![AI, For and Against cover: title, last-updated stamp and four numbers that frame the debate](docs/screenshots/cover.png)
+
+![Casebook section: For and Against case files side by side, each with an evidence grade](docs/screenshots/casebook.png)
 
 ## Quick Start
 
