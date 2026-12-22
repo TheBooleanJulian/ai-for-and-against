@@ -3,7 +3,7 @@
   "site": "https://ai-for-and-against.thebooleanjulian.dev",
   "generated_by": "scripts/update_watch.py",
   "editorial_review": "2026-12-22",
-  "last_checked_utc": "2026-12-22T04:04:46Z",
+  "last_checked_utc": "2026-12-22T13:25:00Z",
   "windows": {
     "peer_reviewed_days": 21,
     "official_days": 60
@@ -24,7 +24,7 @@
       "name": "OpenAlex (curated journals)",
       "kind": "peer_reviewed",
       "ok": true,
-      "count": 69,
+      "count": 71,
       "selected": 4,
       "error": null
     },
@@ -112,18 +112,46 @@
   ],
   "peer_reviewed": [
     {
-      "id": "pr:562437165b336994",
-      "title": "Mapping generative AI-augmented embodied learning in education: A systematic review of 39 empirical studies",
-      "url": "https://doi.org/10.1038/s41539-026-00478-8",
+      "id": "pr:0e171ff635605f19",
+      "title": "The Appeal of Dr Chatbot: Why Patients Use AI for Health Care Advice",
+      "url": "https://doi.org/10.2196/119516",
       "date": "2026-12-21",
       "kind": "peer_reviewed",
       "source": "OpenAlex",
       "source_id": "openalex",
-      "venue": "npj Science of Learning",
-      "byline": "HuanHuan Yin et al.",
+      "venue": "Journal of Medical Internet Research",
+      "byline": "Lexie Corner",
       "excerpt": "",
-      "doi": "10.1038/s41539-026-00478-8",
-      "first_seen_utc": "2026-12-22T03:55:43Z"
+      "doi": "10.2196/119516",
+      "first_seen_utc": "2026-12-22T13:25:00Z"
+    },
+    {
+      "id": "pr:9beb1b48b1755f66",
+      "title": "AI models can predict and collaboratively modulate human memory search",
+      "url": "https://doi.org/10.1073/pnas.2521811123",
+      "date": "2026-12-21",
+      "kind": "peer_reviewed",
+      "source": "OpenAlex",
+      "source_id": "openalex",
+      "venue": "Proceedings of the National Academy of Sciences",
+      "byline": "Eric Lacosse et al.",
+      "excerpt": "",
+      "doi": "10.1073/pnas.2521811123",
+      "first_seen_utc": "2026-12-22T13:25:00Z"
+    },
+    {
+      "id": "pr:e76557def590dd07",
+      "title": "A forward look on AI foundation models in computational fluid dynamics",
+      "url": "https://doi.org/10.1038/s42256-026-01342-5",
+      "date": "2026-12-21",
+      "kind": "peer_reviewed",
+      "source": "OpenAlex",
+      "source_id": "openalex",
+      "venue": "Nature Machine Intelligence",
+      "byline": "Neil Ashton et al.",
+      "excerpt": "",
+      "doi": "10.1038/s42256-026-01342-5",
+      "first_seen_utc": "2026-12-22T13:25:00Z"
     },
     {
       "id": "pr:ce19228a75549f8e",
@@ -151,34 +179,6 @@
       "byline": "Dhiman S et al.",
       "excerpt": "",
       "doi": "10.5662/wjm.127335",
-      "first_seen_utc": "2026-12-22T03:55:43Z"
-    },
-    {
-      "id": "pr:2cf4b054b3a55bc9",
-      "title": "Generative AI explanations as instructional supports for student dyads’ collaborative creativity: Behavioral and neural evidence",
-      "url": "https://doi.org/10.1016/j.compedu.2026.105827",
-      "date": "2026-12-19",
-      "kind": "peer_reviewed",
-      "source": "OpenAlex",
-      "source_id": "openalex",
-      "venue": "Computers & Education",
-      "byline": "Zhihao Zhou et al.",
-      "excerpt": "",
-      "doi": "10.1016/j.compedu.2026.105827",
-      "first_seen_utc": "2026-12-22T03:55:43Z"
-    },
-    {
-      "id": "pr:46abdf3a45c711b4",
-      "title": "Exposure to untrustworthy and AI-generated untrustworthy websites in the 2024 U.S. election",
-      "url": "https://doi.org/10.1038/s41467-026-80223-2",
-      "date": "2026-12-19",
-      "kind": "peer_reviewed",
-      "source": "OpenAlex",
-      "source_id": "openalex",
-      "venue": "Nature Communications",
-      "byline": "Ross Dahlke et al.",
-      "excerpt": "",
-      "doi": "10.1038/s41467-026-80223-2",
       "first_seen_utc": "2026-12-22T03:55:43Z"
     },
     {
