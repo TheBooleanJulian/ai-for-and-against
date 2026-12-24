@@ -3,7 +3,7 @@
   "site": "https://ai-for-and-against.thebooleanjulian.dev",
   "generated_by": "scripts/update_watch.py",
   "editorial_review": "2026-12-22",
-  "last_checked_utc": "2026-12-23T13:01:44Z",
+  "last_checked_utc": "2026-12-24T13:10:09Z",
   "windows": {
     "peer_reviewed_days": 21,
     "official_days": 60
@@ -15,7 +15,7 @@
       "name": "Europe PMC (MEDLINE)",
       "kind": "peer_reviewed",
       "ok": true,
-      "count": 98,
+      "count": 97,
       "selected": 4,
       "error": null
     },
@@ -24,7 +24,7 @@
       "name": "OpenAlex (curated journals)",
       "kind": "peer_reviewed",
       "ok": true,
-      "count": 67,
+      "count": 68,
       "selected": 4,
       "error": null
     },
@@ -140,20 +140,6 @@
       "first_seen_utc": "2026-12-23T13:01:44Z"
     },
     {
-      "id": "pr:c463b132c1d552ba",
-      "title": "Reconciling safety and utility in scientific question answering with large language models",
-      "url": "https://doi.org/10.1038/s41467-026-80200-9",
-      "date": "2026-12-22",
-      "kind": "peer_reviewed",
-      "source": "OpenAlex",
-      "source_id": "openalex",
-      "venue": "Nature Communications",
-      "byline": "Yiyi Zhang et al.",
-      "excerpt": "",
-      "doi": "10.1038/s41467-026-80200-9",
-      "first_seen_utc": "2026-12-23T13:01:44Z"
-    },
-    {
       "id": "pr:c3d467a47ceb4c7e",
       "title": "Medical AI Agents: Evidence Gaps, Methodological Standards, and a Roadmap to Prospective Validation",
       "url": "https://doi.org/10.2196/112250",
@@ -166,6 +152,20 @@
       "excerpt": "",
       "doi": "10.2196/112250",
       "first_seen_utc": "2026-12-23T13:01:44Z"
+    },
+    {
+      "id": "pr:509dcb210ae97301",
+      "title": "Ethic and legal management of high fidelity synthetic clinical data",
+      "url": "https://doi.org/10.1038/s41746-026-03614-1",
+      "date": "2026-12-22",
+      "kind": "peer_reviewed",
+      "source": "OpenAlex",
+      "source_id": "openalex",
+      "venue": "npj Digital Medicine",
+      "byline": "Pilar Nicolás et al.",
+      "excerpt": "",
+      "doi": "10.1038/s41746-026-03614-1",
+      "first_seen_utc": "2026-12-24T13:10:09Z"
     },
     {
       "id": "pr:092e9b3d94b2ddf0",
@@ -196,32 +196,32 @@
       "first_seen_utc": "2026-12-23T13:01:44Z"
     },
     {
-      "id": "pr:765da195a9abfbb3",
-      "title": "Large Language Model Use and Performance-Based Generative AI Literacy Among Dental Students at 5 German Universities: Multicenter Cross-Sectional Analysis.",
-      "url": "https://doi.org/10.2196/111600",
+      "id": "pr:e9778d652482072a",
+      "title": "Em-dash frequency in medRxiv preprints at the dawn of the large language model era: a preregistered cross-sectional study.",
+      "url": "https://doi.org/10.1136/bmjopen-2026-125368",
       "date": "2026-12-21",
       "kind": "peer_reviewed",
       "source": "Europe PMC",
       "source_id": "europe_pmc",
-      "venue": "JMIR medical education",
-      "byline": "Morlock L et al.",
+      "venue": "BMJ open",
+      "byline": "Czuma P",
       "excerpt": "",
-      "doi": "10.2196/111600",
-      "first_seen_utc": "2026-12-23T13:01:44Z"
+      "doi": "10.1136/bmjopen-2026-125368",
+      "first_seen_utc": "2026-12-24T13:10:09Z"
     },
     {
-      "id": "pr:1ade481c24da9e32",
-      "title": "How Reliable are AI Chatbots in Answering Patient Questions About Breast Imaging? A Blinded Expert Evaluation of Three Large Language Models.",
-      "url": "https://doi.org/10.1007/s13187-026-03083-w",
-      "date": "2026-12-21",
+      "id": "pr:96e65ed8ecf3ca04",
+      "title": "Variability in Simultaneous ChatGPT Responses to HIV Pharmacotherapy Questions: Implications for Medication Safety.",
+      "url": "https://doi.org/10.1177/00185787261514041",
+      "date": "2026-12-19",
       "kind": "peer_reviewed",
       "source": "Europe PMC",
       "source_id": "europe_pmc",
-      "venue": "Journal of cancer education : the official journal of the American Association for Cancer Education",
-      "byline": "Halis Y et al.",
+      "venue": "Hospital pharmacy",
+      "byline": "Tran E et al.",
       "excerpt": "",
-      "doi": "10.1007/s13187-026-03083-w",
-      "first_seen_utc": "2026-12-23T13:01:44Z"
+      "doi": "10.1177/00185787261514041",
+      "first_seen_utc": "2026-12-24T13:10:09Z"
     }
   ],
   "official": [
