@@ -3,7 +3,7 @@
   "site": "https://ai-for-and-against.thebooleanjulian.dev",
   "generated_by": "scripts/update_watch.py",
   "editorial_review": "2026-12-22",
-  "last_checked_utc": "2026-12-25T12:59:09Z",
+  "last_checked_utc": "2026-12-26T12:21:24Z",
   "windows": {
     "peer_reviewed_days": 21,
     "official_days": 60
@@ -15,7 +15,7 @@
       "name": "Europe PMC (MEDLINE)",
       "kind": "peer_reviewed",
       "ok": true,
-      "count": 98,
+      "count": 99,
       "selected": 4,
       "error": null
     },
@@ -24,7 +24,7 @@
       "name": "OpenAlex (curated journals)",
       "kind": "peer_reviewed",
       "ok": true,
-      "count": 68,
+      "count": 64,
       "selected": 4,
       "error": null
     },
@@ -112,6 +112,20 @@
   ],
   "peer_reviewed": [
     {
+      "id": "pr:ba31d86855ad32e8",
+      "title": "[Construction of an intelligent agent for postoperative complications of pancreatic surgery and comparative study of its diagnostic efficacy with universal large language models].",
+      "url": "https://doi.org/10.3760/cma.j.cn112139-20260908-00364",
+      "date": "2026-12-25",
+      "kind": "peer_reviewed",
+      "source": "Europe PMC",
+      "source_id": "europe_pmc",
+      "venue": "Zhonghua wai ke za zhi [Chinese journal of surgery]",
+      "byline": "Zhang MG et al.",
+      "excerpt": "",
+      "doi": "10.3760/cma.j.cn112139-20260908-00364",
+      "first_seen_utc": "2026-12-26T12:21:24Z"
+    },
+    {
       "id": "pr:d916722a17ecb32d",
       "title": "Mental Health Benchmarks for Large Language Models: Systematic Scoping Review",
       "url": "https://doi.org/10.2196/108791",
@@ -123,20 +137,6 @@
       "byline": "Matthew Flathers et al.",
       "excerpt": "",
       "doi": "10.2196/108791",
-      "first_seen_utc": "2026-12-25T12:59:09Z"
-    },
-    {
-      "id": "pr:35a6ada1ef7e5ed8",
-      "title": "Evidence and Applications of Artificial Intelligence in Target Trial Emulation: Scoping Review",
-      "url": "https://doi.org/10.2196/107144",
-      "date": "2026-12-24",
-      "kind": "peer_reviewed",
-      "source": "OpenAlex",
-      "source_id": "openalex",
-      "venue": "Journal of Medical Internet Research",
-      "byline": "Tianyi Liu et al.",
-      "excerpt": "",
-      "doi": "10.2196/107144",
       "first_seen_utc": "2026-12-25T12:59:09Z"
     },
     {
@@ -154,6 +154,20 @@
       "first_seen_utc": "2026-12-25T12:59:09Z"
     },
     {
+      "id": "pr:8d4152bd97b46715",
+      "title": "Psychological and cognitive antecedents of generative AI dependency: The moderating roles of efficiency and interaction motivations.",
+      "url": "https://doi.org/10.1016/j.actpsy.2026.108412",
+      "date": "2026-12-24",
+      "kind": "peer_reviewed",
+      "source": "Europe PMC",
+      "source_id": "europe_pmc",
+      "venue": "Acta psychologica",
+      "byline": "Kim J et al.",
+      "excerpt": "",
+      "doi": "10.1016/j.actpsy.2026.108412",
+      "first_seen_utc": "2026-12-26T12:21:24Z"
+    },
+    {
       "id": "pr:0a4a8f4daf99e555",
       "title": "SimMOF: AI agent for automated MOF simulations",
       "url": "https://doi.org/10.1038/s41467-026-80768-2",
@@ -166,6 +180,20 @@
       "excerpt": "",
       "doi": "10.1038/s41467-026-80768-2",
       "first_seen_utc": "2026-12-23T13:01:44Z"
+    },
+    {
+      "id": "pr:15d2731e0aadbf5b",
+      "title": "Shadow AI and Patient-Data Governance in Hospital Nursing: Multistakeholder Qualitative Study Using the Theory of Workarounds",
+      "url": "https://doi.org/10.2196/109146",
+      "date": "2026-12-22",
+      "kind": "peer_reviewed",
+      "source": "OpenAlex",
+      "source_id": "openalex",
+      "venue": "Journal of Medical Internet Research",
+      "byline": "Junzhang et al.",
+      "excerpt": "",
+      "doi": "10.2196/109146",
+      "first_seen_utc": "2026-12-26T12:21:24Z"
     },
     {
       "id": "pr:6a18a147ce707599",
@@ -182,20 +210,6 @@
       "first_seen_utc": "2026-12-25T12:59:09Z"
     },
     {
-      "id": "pr:092e9b3d94b2ddf0",
-      "title": "Exploring the experiences of using ChatGPT for mental health support among informal caregivers of older adults with Parkinson's disease.",
-      "url": "https://doi.org/10.1016/j.gerinurse.2026.104532",
-      "date": "2026-12-22",
-      "kind": "peer_reviewed",
-      "source": "Europe PMC",
-      "source_id": "europe_pmc",
-      "venue": "Geriatric nursing (New York, N.Y.)",
-      "byline": "Elzeky MEH et al.",
-      "excerpt": "",
-      "doi": "10.1016/j.gerinurse.2026.104532",
-      "first_seen_utc": "2026-12-23T13:01:44Z"
-    },
-    {
       "id": "pr:fdf24872b1222bb0",
       "title": "Can Large Language Models Diagnose and Manage Skin Cancer? Benchmarking Artificial Intelligence Against Plastic Surgeons.",
       "url": "https://doi.org/10.1097/gox.0000000000008348",
@@ -208,20 +222,6 @@
       "excerpt": "",
       "doi": "10.1097/gox.0000000000008348",
       "first_seen_utc": "2026-12-25T12:59:09Z"
-    },
-    {
-      "id": "pr:e9778d652482072a",
-      "title": "Em-dash frequency in medRxiv preprints at the dawn of the large language model era: a preregistered cross-sectional study.",
-      "url": "https://doi.org/10.1136/bmjopen-2026-125368",
-      "date": "2026-12-21",
-      "kind": "peer_reviewed",
-      "source": "Europe PMC",
-      "source_id": "europe_pmc",
-      "venue": "BMJ open",
-      "byline": "Czuma P",
-      "excerpt": "",
-      "doi": "10.1136/bmjopen-2026-125368",
-      "first_seen_utc": "2026-12-24T13:10:09Z"
     }
   ],
   "official": [
