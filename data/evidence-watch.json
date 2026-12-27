@@ -3,7 +3,7 @@
   "site": "https://ai-for-and-against.thebooleanjulian.dev",
   "generated_by": "scripts/update_watch.py",
   "editorial_review": "2026-12-22",
-  "last_checked_utc": "2026-12-26T12:21:24Z",
+  "last_checked_utc": "2026-12-27T12:36:10Z",
   "windows": {
     "peer_reviewed_days": 21,
     "official_days": 60
@@ -24,7 +24,7 @@
       "name": "OpenAlex (curated journals)",
       "kind": "peer_reviewed",
       "ok": true,
-      "count": 64,
+      "count": 62,
       "selected": 4,
       "error": null
     },
@@ -112,18 +112,18 @@
   ],
   "peer_reviewed": [
     {
-      "id": "pr:ba31d86855ad32e8",
-      "title": "[Construction of an intelligent agent for postoperative complications of pancreatic surgery and comparative study of its diagnostic efficacy with universal large language models].",
-      "url": "https://doi.org/10.3760/cma.j.cn112139-20260908-00364",
+      "id": "pr:4953c34ecba1f2ab",
+      "title": "Generative artificial intelligence in multiple sclerosis neuroimaging.",
+      "url": "https://doi.org/10.1177/13524585261515930",
       "date": "2026-12-25",
       "kind": "peer_reviewed",
       "source": "Europe PMC",
       "source_id": "europe_pmc",
-      "venue": "Zhonghua wai ke za zhi [Chinese journal of surgery]",
-      "byline": "Zhang MG et al.",
+      "venue": "Multiple sclerosis (Houndmills, Basingstoke, England)",
+      "byline": "Ponti LG et al.",
       "excerpt": "",
-      "doi": "10.3760/cma.j.cn112139-20260908-00364",
-      "first_seen_utc": "2026-12-26T12:21:24Z"
+      "doi": "10.1177/13524585261515930",
+      "first_seen_utc": "2026-12-27T12:36:10Z"
     },
     {
       "id": "pr:d916722a17ecb32d",
