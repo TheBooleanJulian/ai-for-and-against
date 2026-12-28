@@ -3,7 +3,7 @@
   "site": "https://ai-for-and-against.thebooleanjulian.dev",
   "generated_by": "scripts/update_watch.py",
   "editorial_review": "2026-12-22",
-  "last_checked_utc": "2026-12-27T12:36:10Z",
+  "last_checked_utc": "2026-12-28T15:28:38Z",
   "windows": {
     "peer_reviewed_days": 21,
     "official_days": 60
@@ -24,7 +24,7 @@
       "name": "OpenAlex (curated journals)",
       "kind": "peer_reviewed",
       "ok": true,
-      "count": 62,
+      "count": 61,
       "selected": 4,
       "error": null
     },
@@ -112,6 +112,34 @@
   ],
   "peer_reviewed": [
     {
+      "id": "pr:35304938c155bcb7",
+      "title": "Guideline concordance of large language models in critical care: a multirater evaluation of retrieval-augmented generation versus standard generative artificial intelligence.",
+      "url": "https://doi.org/10.1136/bmjopen-2026-123129",
+      "date": "2026-12-26",
+      "kind": "peer_reviewed",
+      "source": "Europe PMC",
+      "source_id": "europe_pmc",
+      "venue": "BMJ open",
+      "byline": "Derector E et al.",
+      "excerpt": "",
+      "doi": "10.1136/bmjopen-2026-123129",
+      "first_seen_utc": "2026-12-28T15:28:38Z"
+    },
+    {
+      "id": "pr:79be80a4f7bd5ece",
+      "title": "Comparative evaluation of large language models for extracting critical diagnostic information from malignant histopathology reports.",
+      "url": "https://doi.org/10.1016/j.patol.2026.100917",
+      "date": "2026-12-26",
+      "kind": "peer_reviewed",
+      "source": "Europe PMC",
+      "source_id": "europe_pmc",
+      "venue": "Revista espanola de patologia : publicacion oficial de la Sociedad Espanola de Anatomia Patologica y de la Sociedad Espanola de Citologia",
+      "byline": "Bhuyan G et al.",
+      "excerpt": "",
+      "doi": "10.1016/j.patol.2026.100917",
+      "first_seen_utc": "2026-12-28T15:28:38Z"
+    },
+    {
       "id": "pr:4953c34ecba1f2ab",
       "title": "Generative artificial intelligence in multiple sclerosis neuroimaging.",
       "url": "https://doi.org/10.1177/13524585261515930",
@@ -194,34 +222,6 @@
       "excerpt": "",
       "doi": "10.2196/109146",
       "first_seen_utc": "2026-12-26T12:21:24Z"
-    },
-    {
-      "id": "pr:6a18a147ce707599",
-      "title": "Large Language Models Versus Human Reference Standards in Plastic Surgery Patient Education: A Systematic Review.",
-      "url": "https://doi.org/10.1097/gox.0000000000008292",
-      "date": "2026-12-22",
-      "kind": "peer_reviewed",
-      "source": "Europe PMC",
-      "source_id": "europe_pmc",
-      "venue": "Plastic and reconstructive surgery. Global open",
-      "byline": "Fukumoto-Inukai KA et al.",
-      "excerpt": "",
-      "doi": "10.1097/gox.0000000000008292",
-      "first_seen_utc": "2026-12-25T12:59:09Z"
-    },
-    {
-      "id": "pr:fdf24872b1222bb0",
-      "title": "Can Large Language Models Diagnose and Manage Skin Cancer? Benchmarking Artificial Intelligence Against Plastic Surgeons.",
-      "url": "https://doi.org/10.1097/gox.0000000000008348",
-      "date": "2026-12-22",
-      "kind": "peer_reviewed",
-      "source": "Europe PMC",
-      "source_id": "europe_pmc",
-      "venue": "Plastic and reconstructive surgery. Global open",
-      "byline": "Astolfi M et al.",
-      "excerpt": "",
-      "doi": "10.1097/gox.0000000000008348",
-      "first_seen_utc": "2026-12-25T12:59:09Z"
     }
   ],
   "official": [
