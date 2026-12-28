@@ -7,7 +7,11 @@
 ![Static site](https://img.shields.io/badge/-Static%20site-00E5FF?logo=html5&logoColor=05060D)
 ![Cloudflare Workers](https://img.shields.io/badge/-Cloudflare%20Workers-F38020?logo=cloudflare&logoColor=white)
 ![Dependencies](https://img.shields.io/badge/dependencies-none-FF2BD6)
-![License](https://img.shields.io/badge/license-AGPLv3%20%2B%20Commercial-00E5FF)
+
+<!-- tbj:badges:start · managed by thebooleanjulian-brand — edits inside are overwritten -->
+[![License](https://img.shields.io/badge/license-AGPLv3%20%2F%20Commercial-00E5FF)](LICENSE)
+[![thebooleanjulian.dev](https://img.shields.io/badge/by-thebooleanjulian.dev-05060D)](https://thebooleanjulian.dev)
+<!-- tbj:badges:end -->
 
 **Live:** https://ai-for-and-against.thebooleanjulian.dev
 
@@ -203,10 +207,19 @@ Hosted on **Cloudflare Workers (static assets)** at `ai-for-and-against.theboole
 
 See [CHANGELOG.md](CHANGELOG.md).
 
+<!-- tbj:license:start · managed by thebooleanjulian-brand — edits inside are overwritten -->
 ## License
 
-Dual licensed under the [GNU Affero General Public License v3](LICENSE) and a [commercial licence](COMMERCIAL-LICENSE.md). The AGPLv3 option remains available to everyone.
+This project is dual licensed.
 
+- **Community Edition** — [GNU Affero General Public License v3 (AGPLv3)](LICENSE). Free to use, modify, and self-host. If you distribute a modified version or run it as a network service, you must make the corresponding source available.
+- **Commercial License** — for organisations that want to embed, modify, or distribute this software without AGPLv3's obligations. See [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md).
+<!-- tbj:license:end -->
+
+<!-- tbj:footer:start · managed by thebooleanjulian-brand — edits inside are overwritten -->
 ---
 
-Built by [TheBooleanJulian](https://github.com/TheBooleanJulian) · [thebooleanjulian.dev](https://thebooleanjulian.dev)
+<div align="center">
+<sub>Built by <a href="https://github.com/TheBooleanJulian">@TheBooleanJulian</a> · <a href="https://thebooleanjulian.dev">thebooleanjulian.dev</a></sub>
+</div>
+<!-- tbj:footer:end -->
