@@ -3,7 +3,7 @@
   "site": "https://ai-for-and-against.thebooleanjulian.dev",
   "generated_by": "scripts/update_watch.py",
   "editorial_review": "2026-12-22",
-  "last_checked_utc": "2026-12-28T15:28:38Z",
+  "last_checked_utc": "2026-12-29T14:28:33Z",
   "windows": {
     "peer_reviewed_days": 21,
     "official_days": 60
@@ -15,7 +15,7 @@
       "name": "Europe PMC (MEDLINE)",
       "kind": "peer_reviewed",
       "ok": true,
-      "count": 99,
+      "count": 97,
       "selected": 4,
       "error": null
     },
@@ -24,7 +24,7 @@
       "name": "OpenAlex (curated journals)",
       "kind": "peer_reviewed",
       "ok": true,
-      "count": 61,
+      "count": 57,
       "selected": 4,
       "error": null
     },
@@ -112,6 +112,20 @@
   ],
   "peer_reviewed": [
     {
+      "id": "pr:140f798717b76fda",
+      "title": "The unintended consequences of large language models as a labor-augmenting technology in science",
+      "url": "https://doi.org/10.1073/pnas.2625657124",
+      "date": "2026-12-28",
+      "kind": "peer_reviewed",
+      "source": "OpenAlex",
+      "source_id": "openalex",
+      "venue": "Proceedings of the National Academy of Sciences",
+      "byline": "Eamon Duede et al.",
+      "excerpt": "",
+      "doi": "10.1073/pnas.2625657124",
+      "first_seen_utc": "2026-12-29T14:28:33Z"
+    },
+    {
       "id": "pr:35304938c155bcb7",
       "title": "Guideline concordance of large language models in critical care: a multirater evaluation of retrieval-augmented generation versus standard generative artificial intelligence.",
       "url": "https://doi.org/10.1136/bmjopen-2026-123129",
@@ -154,6 +168,20 @@
       "first_seen_utc": "2026-12-27T12:36:10Z"
     },
     {
+      "id": "pr:4a1dcff82de8a6ba",
+      "title": "ChatGPT Provides More Accurate Information on Anterior Cruciate Ligament Reconstruction in English Than in Non-English Languages.",
+      "url": "https://doi.org/10.1002/ars2.70180",
+      "date": "2026-12-25",
+      "kind": "peer_reviewed",
+      "source": "Europe PMC",
+      "source_id": "europe_pmc",
+      "venue": "Arthroscopy, sports medicine, and rehabilitation",
+      "byline": "Muth SA et al.",
+      "excerpt": "",
+      "doi": "10.1002/ars2.70180",
+      "first_seen_utc": "2026-12-29T14:28:33Z"
+    },
+    {
       "id": "pr:d916722a17ecb32d",
       "title": "Mental Health Benchmarks for Large Language Models: Systematic Scoping Review",
       "url": "https://doi.org/10.2196/108791",
@@ -182,20 +210,6 @@
       "first_seen_utc": "2026-12-25T12:59:09Z"
     },
     {
-      "id": "pr:8d4152bd97b46715",
-      "title": "Psychological and cognitive antecedents of generative AI dependency: The moderating roles of efficiency and interaction motivations.",
-      "url": "https://doi.org/10.1016/j.actpsy.2026.108412",
-      "date": "2026-12-24",
-      "kind": "peer_reviewed",
-      "source": "Europe PMC",
-      "source_id": "europe_pmc",
-      "venue": "Acta psychologica",
-      "byline": "Kim J et al.",
-      "excerpt": "",
-      "doi": "10.1016/j.actpsy.2026.108412",
-      "first_seen_utc": "2026-12-26T12:21:24Z"
-    },
-    {
       "id": "pr:0a4a8f4daf99e555",
       "title": "SimMOF: AI agent for automated MOF simulations",
       "url": "https://doi.org/10.1038/s41467-026-80768-2",
@@ -208,20 +222,6 @@
       "excerpt": "",
       "doi": "10.1038/s41467-026-80768-2",
       "first_seen_utc": "2026-12-23T13:01:44Z"
-    },
-    {
-      "id": "pr:15d2731e0aadbf5b",
-      "title": "Shadow AI and Patient-Data Governance in Hospital Nursing: Multistakeholder Qualitative Study Using the Theory of Workarounds",
-      "url": "https://doi.org/10.2196/109146",
-      "date": "2026-12-22",
-      "kind": "peer_reviewed",
-      "source": "OpenAlex",
-      "source_id": "openalex",
-      "venue": "Journal of Medical Internet Research",
-      "byline": "Junzhang et al.",
-      "excerpt": "",
-      "doi": "10.2196/109146",
-      "first_seen_utc": "2026-12-26T12:21:24Z"
     }
   ],
   "official": [
