@@ -3,7 +3,7 @@
   "site": "https://ai-for-and-against.thebooleanjulian.dev",
   "generated_by": "scripts/update_watch.py",
   "editorial_review": "2026-12-22",
-  "last_checked_utc": "2026-12-29T14:28:33Z",
+  "last_checked_utc": "2026-12-30T13:36:31Z",
   "windows": {
     "peer_reviewed_days": 21,
     "official_days": 60
@@ -15,7 +15,7 @@
       "name": "Europe PMC (MEDLINE)",
       "kind": "peer_reviewed",
       "ok": true,
-      "count": 97,
+      "count": 98,
       "selected": 4,
       "error": null
     },
@@ -24,7 +24,7 @@
       "name": "OpenAlex (curated journals)",
       "kind": "peer_reviewed",
       "ok": true,
-      "count": 57,
+      "count": 54,
       "selected": 4,
       "error": null
     },
@@ -112,6 +112,48 @@
   ],
   "peer_reviewed": [
     {
+      "id": "pr:2184a09f4bc27063",
+      "title": "General-Purpose Large Language Models for Mental Health Support: Mixed Methods Analysis of Online Discussions",
+      "url": "https://doi.org/10.2196/102790",
+      "date": "2026-12-29",
+      "kind": "peer_reviewed",
+      "source": "OpenAlex",
+      "source_id": "openalex",
+      "venue": "Journal of Medical Internet Research",
+      "byline": "Tala Mirzaei et al.",
+      "excerpt": "",
+      "doi": "10.2196/102790",
+      "first_seen_utc": "2026-12-30T13:36:31Z"
+    },
+    {
+      "id": "pr:4e2cb4f5c4144b4a",
+      "title": "OneGenome-Rice: A genomic foundation model for rice.",
+      "url": "https://doi.org/10.1016/j.molp.2026.12.017",
+      "date": "2026-12-29",
+      "kind": "peer_reviewed",
+      "source": "Europe PMC",
+      "source_id": "europe_pmc",
+      "venue": "Molecular plant",
+      "byline": "Qian B et al.",
+      "excerpt": "",
+      "doi": "10.1016/j.molp.2026.12.017",
+      "first_seen_utc": "2026-12-30T13:36:31Z"
+    },
+    {
+      "id": "pr:7b0373d23201fb1d",
+      "title": "Association between ChatGPT-assisted symptom checking and health anxiety among adults in the West Bank, Palestine: an analytical cross-sectional study.",
+      "url": "https://doi.org/10.1080/17538157.2026.2767205",
+      "date": "2026-12-29",
+      "kind": "peer_reviewed",
+      "source": "Europe PMC",
+      "source_id": "europe_pmc",
+      "venue": "Informatics for health & social care",
+      "byline": "Zahda A et al.",
+      "excerpt": "",
+      "doi": "10.1080/17538157.2026.2767205",
+      "first_seen_utc": "2026-12-30T13:36:31Z"
+    },
+    {
       "id": "pr:140f798717b76fda",
       "title": "The unintended consequences of large language models as a labor-augmenting technology in science",
       "url": "https://doi.org/10.1073/pnas.2625657124",
@@ -126,6 +168,20 @@
       "first_seen_utc": "2026-12-29T14:28:33Z"
     },
     {
+      "id": "pr:0adf9c0f9d46578b",
+      "title": "Accuracy and Agreement of ChatGPT-4o in Generating Nursing Care Plans Using the Omaha System.",
+      "url": "https://doi.org/10.1097/cin.0000000000001655",
+      "date": "2026-12-28",
+      "kind": "peer_reviewed",
+      "source": "Europe PMC",
+      "source_id": "europe_pmc",
+      "venue": "Computers, informatics, nursing : CIN",
+      "byline": "Ardıç A et al.",
+      "excerpt": "",
+      "doi": "10.1097/cin.0000000000001655",
+      "first_seen_utc": "2026-12-30T13:36:31Z"
+    },
+    {
       "id": "pr:35304938c155bcb7",
       "title": "Guideline concordance of large language models in critical care: a multirater evaluation of retrieval-augmented generation versus standard generative artificial intelligence.",
       "url": "https://doi.org/10.1136/bmjopen-2026-123129",
@@ -138,48 +194,6 @@
       "excerpt": "",
       "doi": "10.1136/bmjopen-2026-123129",
       "first_seen_utc": "2026-12-28T15:28:38Z"
-    },
-    {
-      "id": "pr:79be80a4f7bd5ece",
-      "title": "Comparative evaluation of large language models for extracting critical diagnostic information from malignant histopathology reports.",
-      "url": "https://doi.org/10.1016/j.patol.2026.100917",
-      "date": "2026-12-26",
-      "kind": "peer_reviewed",
-      "source": "Europe PMC",
-      "source_id": "europe_pmc",
-      "venue": "Revista espanola de patologia : publicacion oficial de la Sociedad Espanola de Anatomia Patologica y de la Sociedad Espanola de Citologia",
-      "byline": "Bhuyan G et al.",
-      "excerpt": "",
-      "doi": "10.1016/j.patol.2026.100917",
-      "first_seen_utc": "2026-12-28T15:28:38Z"
-    },
-    {
-      "id": "pr:4953c34ecba1f2ab",
-      "title": "Generative artificial intelligence in multiple sclerosis neuroimaging.",
-      "url": "https://doi.org/10.1177/13524585261515930",
-      "date": "2026-12-25",
-      "kind": "peer_reviewed",
-      "source": "Europe PMC",
-      "source_id": "europe_pmc",
-      "venue": "Multiple sclerosis (Houndmills, Basingstoke, England)",
-      "byline": "Ponti LG et al.",
-      "excerpt": "",
-      "doi": "10.1177/13524585261515930",
-      "first_seen_utc": "2026-12-27T12:36:10Z"
-    },
-    {
-      "id": "pr:4a1dcff82de8a6ba",
-      "title": "ChatGPT Provides More Accurate Information on Anterior Cruciate Ligament Reconstruction in English Than in Non-English Languages.",
-      "url": "https://doi.org/10.1002/ars2.70180",
-      "date": "2026-12-25",
-      "kind": "peer_reviewed",
-      "source": "Europe PMC",
-      "source_id": "europe_pmc",
-      "venue": "Arthroscopy, sports medicine, and rehabilitation",
-      "byline": "Muth SA et al.",
-      "excerpt": "",
-      "doi": "10.1002/ars2.70180",
-      "first_seen_utc": "2026-12-29T14:28:33Z"
     },
     {
       "id": "pr:d916722a17ecb32d",
@@ -208,20 +222,6 @@
       "excerpt": "",
       "doi": "10.1126/science.ael6556",
       "first_seen_utc": "2026-12-25T12:59:09Z"
-    },
-    {
-      "id": "pr:0a4a8f4daf99e555",
-      "title": "SimMOF: AI agent for automated MOF simulations",
-      "url": "https://doi.org/10.1038/s41467-026-80768-2",
-      "date": "2026-12-22",
-      "kind": "peer_reviewed",
-      "source": "OpenAlex",
-      "source_id": "openalex",
-      "venue": "Nature Communications",
-      "byline": "Jaewoong Lee et al.",
-      "excerpt": "",
-      "doi": "10.1038/s41467-026-80768-2",
-      "first_seen_utc": "2026-12-23T13:01:44Z"
     }
   ],
   "official": [
