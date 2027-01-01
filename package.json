@@ -1,6 +1,6 @@
 {
   "name": "ai-for-and-against",
-  "version": "1.1.1",
+  "version": "1.2.0",
   "private": true,
   "type": "module",
   "description": "A research-backed casebook on AI and generative AI: the strongest honest arguments for and against, graded by evidence strength and paired with their limits.",

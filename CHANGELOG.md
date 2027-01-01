@@ -1,5 +1,9 @@
 # Changelog
 
+## 2027-01-02 — Debate game v2: matched rebuttals
+
+- Every claim now has one matched proof with written rebuttal, opponent counter and judge ruling; wrong cards explain the mismatch. Multi-stage rounds, streak bonus, Easy/Normal/Hard, optional sound (off by default), courtroom backdrop, expressive original SVG poses and judge gavel. ELI5 retained; academic casebook unchanged. Version 1.2.0.
+
 ## 2027-01-02 — Debate game in plain English
 
 - Rewrote all minigame claims, proof cards and UI in short, everyday words for lay readers (e.g. “AI summaries can starve the websites that made the info”).
