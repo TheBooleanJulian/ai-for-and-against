@@ -1,5 +1,9 @@
 # Changelog
 
+## 2027-01-02 — Debate game v3: illustrated animated scenes
+
+- Original illustrated cyan/magenta counsel and judge expression sets (pointing, thinking, hit, win/lose; neutral, thinking, ruling, verdict) plus courtroom art, optimised as embedded WebP. Full animated scenes: parallax backdrop, camera zoom/pan cuts per phase, objection/order cut-ins, speed lines, particles, flash and screen shake, card/result transitions. Mobile layout and reduced-motion support retained; ELI5 and academic casebook unchanged. Version 1.3.0.
+
 ## 2027-01-02 — Debate game v2: matched rebuttals
 
 - Every claim now has one matched proof with written rebuttal, opponent counter and judge ruling; wrong cards explain the mismatch. Multi-stage rounds, streak bonus, Easy/Normal/Hard, optional sound (off by default), courtroom backdrop, expressive original SVG poses and judge gavel. ELI5 retained; academic casebook unchanged. Version 1.2.0.
