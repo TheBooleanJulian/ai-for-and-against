@@ -197,7 +197,8 @@
    "debate-player-hp", "debate-opp-hp", "debate-player-name", "debate-opp-name",
    "debate-objection", "debate-result", "debate-result-title", "debate-result-text",
    "debate-next", "debate-player-fig", "debate-opp-fig", "debate-judge",
-   "debate-share", "debate-replay"].forEach(function (id) { els[id] = $(id); });
+   "debate-share", "debate-replay", "debate-camera", "debate-backdrop",
+   "debate-particles", "debate-flash", "debate-cutin", "debate-cutin-face", "debate-cutin-word", "debate-judge-face"].forEach(function (id) { els[id] = $(id); });
   if (!els["debate-start"]) return;
 
   function shuffle(a) {
@@ -255,6 +256,7 @@
   function pose(fig, name) {
     if (!fig) return;
     POSES.forEach(function (p) { fig.classList.remove(p); });
+    fig.dataset.expression = name ? name.replace("is-", "") : "thinking";
     if (name) {
       void fig.offsetWidth; /* restart the animation */
       fig.classList.add(name);
@@ -267,6 +269,54 @@
     void o.offsetWidth;
     o.classList.add("is-on");
   }
+
+  var ASSETS = window.DEBATE_ASSETS || {};
+  var reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function paintAssets() {
+    if (els["debate-backdrop"] && ASSETS.court) els["debate-backdrop"].style.backgroundImage = "url(" + ASSETS.court + ")";
+    [["debate-player-fig", ASSETS.cyan], ["debate-opp-fig", ASSETS.magenta], ["debate-judge-face", ASSETS.judge]].forEach(function (pair) {
+      if (els[pair[0]] && pair[1]) els[pair[0]].style.backgroundImage = "url(" + pair[1] + ")";
+    });
+  }
+  function judgeFace(name) {
+    var f = els["debate-judge-face"]; if (!f) return;
+    f.dataset.expression = name || "neutral";
+  }
+  function burst(n) {
+    var wrap = els["debate-particles"]; if (!wrap || reduced) return;
+    wrap.innerHTML = "";
+    for (var i = 0; i < (n || 18); i++) {
+      var s = document.createElement("span");
+      s.style.left = (8 + Math.random() * 84) + "%";
+      s.style.top = (18 + Math.random() * 55) + "%";
+      s.style.animationDelay = (Math.random() * 0.18) + "s";
+      s.className = i % 3 === 0 ? "is-gold" : (i % 2 ? "is-magenta" : "is-cyan");
+      wrap.appendChild(s);
+    }
+    setTimeout(function () { wrap.innerHTML = ""; }, 1100);
+  }
+  function cutin(who, word) {
+    var c = els["debate-cutin"], face = els["debate-cutin-face"];
+    if (!c || !face) return;
+    face.style.backgroundImage = "url(" + (who === "judge" ? ASSETS.judge : who === "opp" ? ASSETS.magenta : ASSETS.cyan) + ")";
+    face.dataset.expression = who === "judge" ? "ruling" : "pointing";
+    face.dataset.who = who;
+    els["debate-cutin-word"].textContent = word;
+    c.classList.remove("is-on"); void c.offsetWidth; c.classList.add("is-on");
+    if (els["debate-flash"]) { els["debate-flash"].classList.remove("is-on"); void els["debate-flash"].offsetWidth; els["debate-flash"].classList.add("is-on"); }
+  }
+  function scene(name) {
+    var stage = els["debate-stage"], cam = els["debate-camera"];
+    if (stage) stage.dataset.scene = name;
+    if (cam) { cam.className = "debate__camera is-" + name; }
+    var court = document.querySelector(".debate__court");
+    if (court) court.dataset.scene = name;
+  }
+  function shake() {
+    var court = document.querySelector(".debate__court"); if (!court || reduced) return;
+    court.classList.remove("is-shaking"); void court.offsetWidth; court.classList.add("is-shaking");
+  }
+  paintAssets(); judgeFace("neutral");
   function bars() {
     els["debate-player-bar"].style.transform = "scaleX(" + Math.max(state.player, 0) / 100 + ")";
     els["debate-opp-bar"].style.transform = "scaleX(" + Math.max(state.opp, 0) / 100 + ")";
@@ -293,6 +343,7 @@
     els["debate-result"].hidden = true;
     els["debate-stage"].hidden = false;
     if (els["debate-judge"]) els["debate-judge"].classList.remove("is-ruling");
+    scene("intro"); cutin("player", "LET\u2019S GO!"); burst(14);
     bars();
     nextRound();
   }
@@ -307,6 +358,7 @@
     els["debate-round"].textContent = "Round " + (state.round + 1) + " / " + state.diff.rounds;
     els["debate-next"].hidden = true;
     if (els["debate-judge"]) els["debate-judge"].classList.remove("is-ruling");
+    scene("claim"); judgeFace("thinking");
     pose(els["debate-opp-fig"], "is-pointing");
     pose(els["debate-player-fig"], "is-thinking");
     say(els["debate-opp-name"].textContent, state.match[0]);
@@ -349,7 +401,7 @@
     state.phase = "rebuttal";
     state.picked = card;
     state.isBest = card[0] === state.best[0];
-    object_(state.isBest ? "OBJECTION!" : "HOLD ON…");
+    scene(state.isBest ? "rebuttal" : "rebuttal-weak"); cutin("player", state.isBest ? "OBJECTION!" : "HOLD ON\u2026"); if (state.isBest) { burst(24); shake(); }
     beep(state.isBest ? 880 : 330, 0.14);
     pose(els["debate-player-fig"], "is-pointing");
     pose(els["debate-opp-fig"], "is-thinking");
@@ -364,7 +416,7 @@
   }
 
   function theirReply() {
-    state.phase = "counter";
+    state.phase = "counter"; scene("counter"); judgeFace("thinking");
     pose(els["debate-opp-fig"], "is-pointing");
     pose(els["debate-player-fig"], "is-thinking");
     beep(520, 0.1);
@@ -380,7 +432,7 @@
   }
 
   function judgeRules() {
-    state.phase = "ruling";
+    state.phase = "ruling"; scene("ruling"); judgeFace("ruling"); cutin("judge", "ORDER!"); burst(20); shake();
     if (els["debate-judge"]) {
       els["debate-judge"].classList.remove("is-ruling");
       void els["debate-judge"].offsetWidth;
@@ -423,7 +475,7 @@
   }
 
   function finish() {
-    state.phase = "done";
+    state.phase = "done"; scene("verdict"); judgeFace("verdict"); burst(36);
     els["debate-choices"].innerHTML = "";
     els["debate-next"].hidden = true;
     var diff = state.player - state.opp;
@@ -497,7 +549,7 @@
       pose(els["debate-player-fig"], null);
       pose(els["debate-opp-fig"], null);
       if (els["debate-judge"]) els["debate-judge"].classList.remove("is-ruling");
-      say("The Judge", "Pick a side to start again.");
+      scene("intro"); judgeFace("neutral"); say("The Judge", "Pick a side to start again.");
     });
   }
   if (els["debate-share"]) {
