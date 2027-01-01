@@ -1,5 +1,10 @@
 # Changelog
 
+## 2027-01-02 — Debate game in plain English
+
+- Rewrote all minigame claims, proof cards and UI in short, everyday words for lay readers (e.g. “AI summaries can starve the websites that made the info”).
+- Academic casebook unchanged. Version 1.1.1.
+
 ## 2027-01-02 — Courtroom debate minigame (M1)
 
 - Added a playable select-your-own-choice courtroom debate above the casebook: pick For or Against, five rounds, evidence cards from all 18 case files, objection animation, credibility bars, win/lose/shared-ground endings, copy-result sharing.
