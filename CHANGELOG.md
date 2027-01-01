@@ -1,5 +1,11 @@
 # Changelog
 
+## 2027-01-02 — Courtroom debate minigame (M1)
+
+- Added a playable select-your-own-choice courtroom debate above the casebook: pick For or Against, five rounds, evidence cards from all 18 case files, objection animation, credibility bars, win/lose/shared-ground endings, copy-result sharing.
+- Original homage only: no third-party characters, names or assets. Academic casebook unchanged below.
+- New `debate.css` / `debate.js` (tokens-only colours, no inline styles/scripts, reduced-motion support, mobile layout); build/test scripts syntax-check `debate.js`. Version 1.1.0.
+
 ## 2027-01-02 — Debate points incorporated
 
 - For 08: talent-floor tools are not new; commissions sell provenance/status on top of the artefact.

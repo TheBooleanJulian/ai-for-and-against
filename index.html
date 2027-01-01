@@ -29,7 +29,9 @@
   <script src="/theme.js"></script>
   <link rel="stylesheet" href="/tokens.css">
   <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/debate.css">
   <script src="/app.js" defer></script>
+  <script src="/debate.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -41,6 +43,7 @@
         <span class="brand__text">AI / For &amp; Against</span>
       </a>
       <nav class="topnav" aria-label="Page sections">
+        <a href="#debate">Debate game</a>
         <a href="#overview">Overview</a>
         <a href="#watch">Evidence watch</a>
         <a href="#casebook">Casebook</a>
@@ -87,8 +90,8 @@
           <p class="hero__lede">A research-backed casebook on artificial intelligence and generative AI. Both sides get their strongest honest arguments. Weak ones are left out.</p>
           <p class="hero__body">Every case file states a claim, the evidence behind it and what that evidence does not show. We separate what studies measure from what advocates predict, grade the strength of the evidence, and say plainly where the research is still too thin to call.</p>
           <div class="hero__actions">
-            <a class="btn btn--primary btn--lg" href="#casebook">Open the casebook</a>
-            <a class="btn btn--lg" href="#method">How we judge evidence</a>
+            <a class="btn btn--primary btn--lg" href="#debate">Enter the debate</a>
+            <a class="btn btn--lg" href="#casebook">Open the casebook</a>
           </div>
           <p class="hero__meta">
             <span>18 CASE FILES</span><span class="sep">/</span>
@@ -124,6 +127,85 @@
           </dl>
           <p class="snapshot__foot">Sources: Stanford AI Index 2026; Stanford Digital Economy Lab 2026; IEA 2025. Each figure comes with a scope and a caveat—the case files unpack both.</p>
         </aside>
+      </div>
+    </section>
+
+
+    <section class="debate section--line" id="debate" aria-labelledby="debate-title">
+      <div class="wrap">
+        <div class="debate__head">
+          <p class="kicker"><span class="dot dot--cyan" aria-hidden="true"></span> Playable casebook · 2 minutes</p>
+          <h2 class="debate__title" id="debate-title">Court is in session.</h2>
+          <p class="debate__intro">Pick a side. Opposing counsel makes a claim; you answer with an evidence card drawn from the 18 case files below. Match the claim to win credibility — miss, and the court notices. The full academic casebook follows underneath.</p>
+        </div>
+        <div class="debate__court">
+          <div class="debate__objection" id="debate-objection" aria-hidden="true">OBJECTION!</div>
+          <div class="debate__start" id="debate-start">
+            <p class="debate__versus"><span class="is-for">Counsel For</span> vs <span class="is-against">Counsel Against</span></p>
+            <p class="debate__intro">Five rounds. One judge: the evidence.</p>
+            <div class="debate__pick">
+              <button class="btn btn--primary" type="button" data-debate-side="for">Argue FOR AI</button>
+              <button class="btn" type="button" data-debate-side="against">Argue AGAINST AI</button>
+            </div>
+            <p class="debate__note">Original courtroom homage. No third-party characters or assets. Every card links to its graded case file.</p>
+            <noscript><p class="debate__note">The debate game needs JavaScript; the casebook below does not.</p></noscript>
+          </div>
+          <div class="debate__stage" id="debate-stage" hidden>
+            <div class="debate__hud">
+              <div class="debate__fighter debate__fighter--player">
+                <div class="debate__name" id="debate-player-name">You</div>
+                <div class="debate__bar"><div class="debate__fill" id="debate-player-bar"></div></div>
+                <div class="debate__hp" id="debate-player-hp">100 credibility</div>
+              </div>
+              <div class="debate__round" id="debate-round">Round 1 / 5</div>
+              <div class="debate__fighter debate__fighter--opp">
+                <div class="debate__name" id="debate-opp-name">Opponent</div>
+                <div class="debate__bar"><div class="debate__fill" id="debate-opp-bar"></div></div>
+                <div class="debate__hp" id="debate-opp-hp">100 credibility</div>
+              </div>
+            </div>
+            <div class="debate__arena">
+              <div class="debate__fig" id="debate-player-fig"><svg viewBox="0 0 200 220" role="img" aria-label="Counsel for the player, pointing">
+                <circle cx="86" cy="42" r="30" fill="var(--surface-overlay)" stroke="var(--cyan-ink)" stroke-width="3"/>
+                <path d="M56 38 Q86 4 116 38 L112 22 Q86 8 60 22 Z" fill="var(--cyan)"/>
+                <circle cx="76" cy="42" r="4" fill="var(--ink)"/><circle cx="98" cy="42" r="4" fill="var(--ink)"/>
+                <path d="M74 60 Q87 68 100 60" fill="none" stroke="var(--ink)" stroke-width="3" stroke-linecap="round"/>
+                <path d="M48 210 L58 96 Q86 78 114 96 L124 210 Z" fill="var(--surface-raised)" stroke="var(--cyan-ink)" stroke-width="3"/>
+                <path d="M86 88 L74 130 L86 158 L98 130 Z" fill="var(--cyan)"/>
+                <path d="M112 104 L176 78 L186 92 L122 126 Z" fill="var(--surface-raised)" stroke="var(--cyan-ink)" stroke-width="3"/>
+                <circle cx="186" cy="84" r="10" fill="var(--surface-overlay)" stroke="var(--cyan-ink)" stroke-width="3"/>
+              </svg></div>
+              <div class="debate__judge"><strong aria-hidden="true">§</strong>The Evidence<br>presiding</div>
+              <div class="debate__fig debate__fig--opp" id="debate-opp-fig"><svg viewBox="0 0 200 220" role="img" aria-label="Opposing counsel, pointing">
+                <circle cx="86" cy="42" r="30" fill="var(--surface-overlay)" stroke="var(--magenta-ink)" stroke-width="3"/>
+                <path d="M56 38 Q86 4 116 38 L112 22 Q86 8 60 22 Z" fill="var(--magenta)"/>
+                <circle cx="76" cy="42" r="4" fill="var(--ink)"/><circle cx="98" cy="42" r="4" fill="var(--ink)"/>
+                <path d="M74 60 Q87 68 100 60" fill="none" stroke="var(--ink)" stroke-width="3" stroke-linecap="round"/>
+                <path d="M48 210 L58 96 Q86 78 114 96 L124 210 Z" fill="var(--surface-raised)" stroke="var(--magenta-ink)" stroke-width="3"/>
+                <path d="M86 88 L74 130 L86 158 L98 130 Z" fill="var(--magenta)"/>
+                <path d="M112 104 L176 78 L186 92 L122 126 Z" fill="var(--surface-raised)" stroke="var(--magenta-ink)" stroke-width="3"/>
+                <circle cx="186" cy="84" r="10" fill="var(--surface-overlay)" stroke="var(--magenta-ink)" stroke-width="3"/>
+              </svg></div>
+            </div>
+            <div class="debate__dialogue" aria-live="polite">
+              <span class="debate__speaker" id="debate-speaker">The Evidence</span>
+              <p class="debate__text" id="debate-dialogue">Court is in session.</p>
+            </div>
+            <div class="debate__choices" id="debate-choices"></div>
+            <div class="debate__actions">
+              <button class="btn btn--primary" type="button" id="debate-next" hidden>Next round</button>
+            </div>
+            <div class="debate__result" id="debate-result" hidden>
+              <h3 id="debate-result-title">Verdict</h3>
+              <p id="debate-result-text"></p>
+              <div class="debate__pick">
+                <button class="btn btn--primary" type="button" id="debate-replay">Play again</button>
+                <button class="btn" type="button" id="debate-share">Copy result</button>
+                <a class="btn" href="#casebook">Read the casebook</a>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
