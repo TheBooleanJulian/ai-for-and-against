@@ -1,5 +1,12 @@
 # Changelog
 
+## 2027-01-02 — Debate points incorporated
+
+- For 08: talent-floor tools are not new; commissions sell provenance/status on top of the artefact.
+- Against 04: training vs pirated acquisition vs near-identical output split; style unprotected; consent-asymmetry at industrial scale.
+- Against 05: local externalities (water, grid, land, noise) as siting/compensation problems, distinct from global share.
+- Fallacy filter: goalpost relay, appeal to popularity, bot accusation as exit, psychoanalysing the opponent.
+
 ## 2026-12-22 — Daily Evidence Watch
 
 - Added an explicit **Last updated** cover stamp, driven by the daily watch sync, with the editorial review date shown separately.
