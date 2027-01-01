@@ -1,6 +1,6 @@
 {
   "name": "ai-for-and-against",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "type": "module",
   "description": "A research-backed casebook on AI and generative AI: the strongest honest arguments for and against, graded by evidence strength and paired with their limits.",
@@ -11,8 +11,8 @@
   },
   "license": "AGPL-3.0-or-later",
   "scripts": {
-    "build": "node --check theme.js && node --check app.js",
-    "test": "node --check theme.js && node --check app.js && node --test tests/site.test.js",
+    "build": "node --check theme.js && node --check app.js && node --check debate.js",
+    "test": "node --check theme.js && node --check app.js && node --check debate.js && node --test tests/site.test.js",
     "test:watch": "python tests/test_update_watch.py",
     "check": "npm test",
     "watch": "python scripts/update_watch.py",
