@@ -4,47 +4,47 @@
   "use strict";
   var CARDS = {
     for: [
-      ["for-01", "Gains are measurable", "Well-scoped tasks show large, measured gains in trials.", "gains"],
-      ["for-02", "It raises the floor", "Less-experienced workers gain the most from assistance.", "work"],
-      ["for-03", "Cheap, fast, valued", "Low cost spreads capability fast, and users value it highly.", "access"],
-      ["for-04", "A tutor that works", "Structured AI tutoring can beat a large active-learning class.", "learning"],
-      ["for-05", "Less clinician paperwork", "Documentation burden that drives burnout can be cut.", "health"],
-      ["for-06", "Molecules to patients", "AI is beginning to design real molecules tested in patients.", "science"],
-      ["for-07", "Access across languages", "Expertise and information widen across languages.", "information"],
-      ["for-08", "More creative output", "Individuals produce more creative work with assistance.", "creativity"],
-      ["for-09", "Open weights resist monopoly", "Open models make capability harder to monopolise.", "openness"]
+      ["for-01", "It really helps at work", "In tests, people finished clear tasks much faster with AI help.", "gains"],
+      ["for-02", "Beginners gain most", "New and less skilled workers improve the most with AI help.", "work"],
+      ["for-03", "Cheap and easy to get", "AI is low cost, spreads fast, and many people find it useful.", "access"],
+      ["for-04", "A good AI tutor", "A well-made AI tutor can teach better than a big class.", "learning"],
+      ["for-05", "Less doctor paperwork", "AI can cut doctors' form-filling, so they have more time for patients.", "health"],
+      ["for-06", "New medicines", "AI is helping design real new drugs now being tested on patients.", "science"],
+      ["for-07", "Help in your language", "AI can explain expert topics in many languages.", "information"],
+      ["for-08", "More art and ideas", "With AI help, people make more songs, stories and art.", "creativity"],
+      ["for-09", "Free models stop big firms", "Free, open AI models stop a few big firms owning it all.", "openness"]
     ],
     against: [
-      ["against-01", "Fluent is not reliable", "Confident answers are not the same as correct answers.", "gains"],
-      ["against-02", "Easy answers, weaker learning", "Offloading can undermine learning and critical thinking.", "learning"],
-      ["against-03", "The entry-level squeeze", "Young workers feel the bill first in exposed occupations.", "work"],
-      ["against-04", "Copyright and consent unresolved", "Creators feel unresolved training and consent questions now.", "creativity"],
-      ["against-05", "The environmental bill grows", "Energy, water and land costs are real and rising.", "science"],
-      ["against-06", "Capability is concentrating", "A few firms, countries and supply chains hold the keys.", "access"],
-      ["against-07", "A thinner information ecosystem", "AI intermediaries can thin out sources and diversity.", "information"],
-      ["against-08", "Misuse is no longer hypothetical", "Real misuse exists, even if extreme fears outrun evidence.", "openness"],
-      ["against-09", "Rights and wellbeing uneven", "Protections lag deployment for many people.", "health"]
+      ["against-01", "Sounds sure, can be wrong", "AI can sound confident and still give a wrong answer.", "gains"],
+      ["against-02", "Easy answers, less learning", "If AI does your homework, you may learn less.", "learning"],
+      ["against-03", "First jobs at risk", "Young workers may lose entry jobs first.", "work"],
+      ["against-04", "Artists did not agree", "AI learned from artists' work, often without asking them.", "creativity"],
+      ["against-05", "It uses power and water", "AI data centres use lots of power, water and land.", "science"],
+      ["against-06", "A few firms own it", "A few big firms and countries control the best AI.", "access"],
+      ["against-07", "Websites may starve", "AI summaries can take clicks from the websites that made the info.", "information"],
+      ["against-08", "Bad use is real", "People already use AI for scams and fake news.", "openness"],
+      ["against-09", "Rules lag behind", "AI spreads faster than laws that protect people.", "health"]
     ]
   };
   var CLAIMS = {
-    "for-01": "Your honour, the gains are measured, not promised. Trials, not vibes!",
-    "for-02": "Novices gain most. This raises the floor for everyone!",
-    "for-03": "It is cheap, it spreads fast, and users plainly value it!",
-    "for-04": "A structured tutor outperformed a large class. Learning, delivered!",
-    "for-05": "Clinicians drown in paperwork. Cut it, and care improves!",
-    "for-06": "Molecules designed by AI are reaching patients. Real science!",
-    "for-07": "Expertise in every language, for everyone. Access wins!",
-    "for-08": "More people making more creative work. That is the point!",
-    "for-09": "Open weights break monopolies. Capability for all!",
-    "against-01": "Fluent, confident, and wrong. Reliability is not there!",
-    "against-02": "Easy answers today, weaker thinking tomorrow!",
-    "against-03": "Entry-level workers pay first. Who speaks for them?",
-    "against-04": "Trained on creators' work, consent unresolved. Answer that!",
-    "against-05": "Energy, water, land: the environmental bill keeps growing!",
-    "against-06": "A handful of firms hold the keys. That is concentration!",
-    "against-07": "Intermediaries thin the information ecosystem itself!",
-    "against-08": "Misuse is real and documented. No longer hypothetical!",
-    "against-09": "Rights and wellbeing are protected unevenly, if at all!"
+    "for-01": "Tests prove it: AI helps people get work done faster!",
+    "for-02": "Beginners improve most. AI lifts everyone up!",
+    "for-03": "It is cheap, everyone can get it, and people love it!",
+    "for-04": "An AI tutor beat a big class. Kids learned more!",
+    "for-05": "Doctors drown in forms. AI cuts the forms, patients win!",
+    "for-06": "AI-designed drugs are reaching real patients!",
+    "for-07": "Expert help in every language, for everyone!",
+    "for-08": "More people can now make art, music and stories!",
+    "for-09": "Free open models stop big firms owning AI!",
+    "against-01": "It sounds sure of itself — and still gets it wrong!",
+    "against-02": "Easy answers today. Weaker brains tomorrow!",
+    "against-03": "Young workers lose first jobs first. Who helps them?",
+    "against-04": "It learned from artists who never said yes. Answer that!",
+    "against-05": "Power, water, land — AI keeps using more and more!",
+    "against-06": "A few giant firms hold all the keys!",
+    "against-07": "AI summaries can starve the websites that made the info!",
+    "against-08": "Scams and fake news with AI are already real!",
+    "against-09": "Laws protect some people, but many are left out!"
   };
   var ROUNDS = 5;
   var state = null;
@@ -81,8 +81,8 @@
   function bars() {
     els["debate-player-bar"].style.transform = "scaleX(" + Math.max(state.player, 0) / 100 + ")";
     els["debate-opp-bar"].style.transform = "scaleX(" + Math.max(state.opp, 0) / 100 + ")";
-    els["debate-player-hp"].textContent = Math.max(state.player, 0) + " credibility";
-    els["debate-opp-hp"].textContent = Math.max(state.opp, 0) + " credibility";
+    els["debate-player-hp"].textContent = Math.max(state.player, 0) + " points";
+    els["debate-opp-hp"].textContent = Math.max(state.opp, 0) + " points";
   }
   function object_(word) {
     var o = els["debate-objection"];
@@ -102,8 +102,8 @@
       side: side, oppSide: oppSide, round: 0, player: 100, opp: 100,
       deck: shuffle(CARDS[oppSide]).slice(0, ROUNDS), busy: false
     };
-    els["debate-player-name"].textContent = side === "for" ? "You · Counsel For" : "You · Counsel Against";
-    els["debate-opp-name"].textContent = oppSide === "for" ? "Counsel For" : "Counsel Against";
+    els["debate-player-name"].textContent = side === "for" ? "You · For AI" : "You · Against AI";
+    els["debate-opp-name"].textContent = oppSide === "for" ? "For AI" : "Against AI";
     els["debate-start"].hidden = true;
     els["debate-result"].hidden = true;
     els["debate-stage"].hidden = false;
@@ -128,7 +128,7 @@
       b.className = "debate-card";
       b.innerHTML = "";
       var tag = document.createElement("span"); tag.className = "debate-card__tag";
-      tag.textContent = "Evidence · " + card[0].replace("-", " ").toUpperCase();
+      tag.textContent = "Proof · " + card[0].replace("-", " ").toUpperCase();
       var title = document.createElement("strong"); title.textContent = card[1];
       var punch = document.createElement("span"); punch.className = "debate-card__punch";
       punch.textContent = card[2];
@@ -147,24 +147,24 @@
     if (isBest) {
       state.opp -= 22;
       hit(els["debate-opp-fig"]);
-      say("The Evidence", "Sustained. " + card[2] + " Opposing credibility −22. Read the full case file: " + card[0].toUpperCase() + " below.");
+      say("The Judge", "Good match! " + card[2] + " Other side −22 points. Full story: " + card[0].toUpperCase() + " below.");
     } else {
       state.opp -= 8;
       state.player -= 10;
       hit(els["debate-player-fig"]);
-      say("The Evidence", "Partially relevant, counsel. " + card[2] + " But it does not answer the claim. You −10, opponent −8. The sharper card was “" + best[1] + "”.");
+      say("The Judge", "Not quite. " + card[2] + " But that does not answer them. You −10, other side −8. Best card was “" + best[1] + "”.");
     }
     bars();
     els["debate-choices"].innerHTML = "";
     var link = document.createElement("a");
     link.className = "btn debate-read";
     link.href = "#" + card[0];
-    link.textContent = "Read case file " + card[0].toUpperCase();
+    link.textContent = "Read the full story (" + card[0].toUpperCase() + ")";
     els["debate-choices"].appendChild(link);
     state.round += 1;
     els["debate-next"].hidden = false;
     els["debate-next"].textContent =
-      (state.round >= ROUNDS || state.player <= 0 || state.opp <= 0) ? "Hear the verdict" : "Next round";
+      (state.round >= ROUNDS || state.player <= 0 || state.opp <= 0) ? "See who won" : "Next round";
   }
   function finish() {
     els["debate-choices"].innerHTML = "";
@@ -172,21 +172,21 @@
     var diff = state.player - state.opp;
     var title, text;
     if (state.opp <= 0 || diff > 15) {
-      title = "Verdict: you win the room";
-      text = "Your evidence landed. But the casebook below still grades every claim — including the other side's strongest. Winners read the limits too.";
+      title = "You win!";
+      text = "Your proof hit home. But read below too — the other side has strong points, and every claim has limits.";
     } else if (state.player <= 0 || diff < -15) {
-      title = "Verdict: opposing counsel wins";
-      text = "The other case is stronger than it looks. Scroll down: both sides get their strongest honest arguments, graded by evidence.";
+      title = "The other side wins";
+      text = "Their case is stronger than it looks. Scroll down to see both sides, with proof for each.";
     } else {
-      title = "Verdict: shared ground";
-      text = "A close debate — which is the honest result. Capability is jagged, effects are uneven, and the net verdict is a value choice. See the five concessions below.";
+      title = "It is a draw — both sides have a point";
+      text = "Too close to call — and that is the honest answer. AI helps in some ways, hurts in others. See where both sides agree, below.";
     }
-    say("The Evidence", title + ". Final credibility — you " + Math.max(state.player, 0) + ", opponent " + Math.max(state.opp, 0) + ".");
+    say("The Judge", title + " Final points — you " + Math.max(state.player, 0) + ", other side " + Math.max(state.opp, 0) + ".");
     els["debate-result-title"].textContent = title;
     els["debate-result-text"].textContent = text;
     els["debate-result"].hidden = false;
     state.result = title + " (" + Math.max(state.player, 0) + "–" + Math.max(state.opp, 0) +
-      ") in the AI, For and Against courtroom debate.";
+      ") in the AI courtroom game.";
   }
   document.querySelectorAll("[data-debate-side]").forEach(function (b) {
     b.addEventListener("click", function () { start(b.getAttribute("data-debate-side")); });
@@ -195,11 +195,11 @@
   $("debate-replay").addEventListener("click", function () {
     els["debate-stage"].hidden = true;
     els["debate-start"].hidden = false;
-    say("The Evidence", "Court is in session. Choose your side, counsel.");
+    say("The Judge", "Pick a side to start again.");
   });
   els["debate-share"].addEventListener("click", function () {
-    var text = (state && state.result) || "AI, For and Against — courtroom debate";
-    var done = function () { els["debate-share"].textContent = "Result copied"; };
+    var text = (state && state.result) || "AI courtroom game";
+    var done = function () { els["debate-share"].textContent = "Copied!"; };
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(text + " https://ai-for-and-against.thebooleanjulian.dev/#debate").then(done, done);
     } else { done(); }
