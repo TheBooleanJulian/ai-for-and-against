@@ -503,6 +503,7 @@
                 <ul class="evidence">
                   <li>In a preregistered experiment, <strong>293 writers</strong> wrote eight-sentence stories; <strong>600 separate evaluators</strong> rated them blind. Access to up to five GPT-4 story ideas raised <strong>novelty by 8.1%</strong> and <strong>usefulness by 9.0%</strong> versus no AI.</li>
                   <li>For writers who scored lower on a baseline creativity test, the gains reached <strong>10.7% novelty</strong> and <strong>11.5% usefulness</strong>, bringing them level with more creative peers. Stories were also rated more enjoyable and more likely to have a plot twist.</li>
+                  <li><strong>Lowering the talent floor is not new.</strong> Tablets, free editors such as Krita and stock libraries each let non-specialists produce work that once needed trained hands. What commissions have always sold on top of the artefact is provenance: a named maker, a process, and status. That part is not automated by a cheaper image.</li>
                 </ul>
                 <p class="card__label">Limits and what it doesn’t show</p>
                 <p class="card__limits"><strong>Short stories, not professional careers.</strong> The study used UK online participants, GPT-4 in 2024 and eight-sentence stories with no financial stakes. The most inherently creative writers did not improve, and the same study found AI-assisted stories were more alike—a collective cost (<a href="#against-07">Against 07</a>). A separate CHI 2025 study of 1,100 participants found short-term creative boosts during assisted tasks but weaker independent performance afterwards.</p>
@@ -631,6 +632,8 @@
                   <li><strong>Courts are split and mostly not final.</strong> In <em>Bartz v. Anthropic</em> (June 2025), training on lawfully acquired books was fair use, but pirated copies were not; a <strong>$1.5 billion</strong> settlement won final approval on 20 July 2026 (about $3,000 per work). In <em>Kadrey v. Meta</em>, training was found fair use, while remaining claims continue.</li>
                   <li><strong>No fair-use or infringement ruling yet</strong> in the consolidated <em>Authors Guild</em>/<em>NYT v. OpenAI and Microsoft</em> case: summary-judgment briefing closed in November 2026, with a hearing expected in early 2027. The Third Circuit held in September 2026 that a <em>non-generative</em> legal tool’s use of Westlaw headnotes was not fair use, leaving generative-AI questions open.</li>
                   <li>Outside the U.S., the UK High Court rejected Getty’s copyright claims against Stability AI but found narrow trademark infringement; a Munich court held that OpenAI’s memorisation of song lyrics infringed GEMA’s rights, a ruling under appeal.</li>
+                  <li><strong>Three different acts are being conflated.</strong> Training extracts statistical patterns across many works; pirated acquisition is about how copies were obtained; a near-identical output is about what a system emits. Courts have treated these differently, and copyright protects expression, not style, ideas or technique as such—learning how an artist works is not, by itself, copying a work.</li>
+                  <li><strong>Consent asymmetry is the sharper objection.</strong> Human study is selective, attributed and slow; industrial training is bulk, largely unconsented and commercially scaled. Scale can change the ethics—and the bargaining power—even where a court finds the training itself lawful. Legality and legitimacy are separate questions.</li>
                   <li>On Upwork, writing freelancers saw <strong>2% fewer monthly jobs and 5.2% lower earnings</strong> after ChatGPT; image-related freelancers saw <strong>3.7% fewer jobs and 9.4% lower earnings</strong> after DALL-E and Midjourney. The study found suggestive evidence that the effects did not spare more experienced, higher-rated sellers.</li>
                 </ul>
                 <p class="card__label">Limits and what it doesn’t show</p>
@@ -659,6 +662,7 @@
                 <ul class="evidence">
                   <li>Data centres used about <strong>415 TWh</strong> in 2024—roughly 1.5% of global electricity. The IEA’s Base Case sees demand more than doubling to around <strong>945 TWh by 2030</strong>, just under 3% of global electricity, with data-centre emissions rising from about 180 Mt to 300 Mt by 2035.</li>
                   <li>AI data-centre power capacity reached roughly <strong>29.6 GW</strong> by late 2025—comparable to New York State’s peak demand. Estimated training emissions for one 2025 model (Grok 4) were <strong>72,816 tonnes of CO₂e</strong>.</li>
+                  <li><strong>Global share is not local impact.</strong> A small percentage of world electricity can still mean a large water draw, grid upgrade, land take and generator noise in one host community. Those are siting, disclosure and compensation problems: real even if the global total is modest, and solvable in ways a blanket verdict on the technology is not.</li>
                   <li>Estimated annual inference water use for GPT-4o ranges from <strong>1.3 to 1.6 million kilolitres</strong>; at the high end that exceeds the annual drinking-water needs of 1.2 million people. A medium-length benchmark prompt (about 1,000 tokens in and 1,000 out) used roughly <strong>5–23 Wh</strong> depending on the model.</li>
                 </ul>
                 <p class="card__label">Limits and what it doesn’t show</p>
@@ -915,6 +919,26 @@
                 <td>“Training on public data is automatically fair use.” / “It is automatically theft.”<span class="fallacy-name">Legal conclusion without jurisdiction</span></td>
                 <td>Copyright turns on statute, purpose, market effect and specific acts such as pirated copying. Courts in the U.S., UK and Germany have reached different results.</td>
                 <td>The actual holding, jurisdiction and procedural posture—and what remains undecided. We report the split instead of picking a side by assertion.</td>
+              </tr>
+              <tr>
+                <td>“It’s theft.” → “It’s killing the planet.” → “You’re a bot.”<span class="fallacy-name">Goalpost relay</span></td>
+                <td>Each claim is abandoned when challenged and replaced with a new one, so nothing is ever conceded or tested. A relay of accusations is not a cumulative case.</td>
+                <td>One claim at a time, with its evidence, and an explicit concession when a point fails. Score the argument that was actually made.</td>
+              </tr>
+              <tr>
+                <td>“Most artists / most people don’t want AI.”<span class="fallacy-name">Appeal to popularity</span></td>
+                <td>Headcounts measure sentiment, not truth, harm or rights—and the claimed majority is usually asserted, not surveyed. Majorities have opposed and embraced harmful things alike.</td>
+                <td>Representative survey data for the sentiment claim, and separate evidence for the underlying harm or benefit.</td>
+              </tr>
+              <tr>
+                <td>“You write in paragraphs, so you must be a bot / paid shill.”<span class="fallacy-name">Bot accusation as exit</span></td>
+                <td>Attacking the speaker’s identity avoids the argument entirely; punctuation and length prove nothing about authorship or correctness.</td>
+                <td>Answer the claim, or show specific evidence of inauthentic behaviour. Even a bot can make a true statement.</td>
+              </tr>
+              <tr>
+                <td>“You only defend / attack AI because you’re scared of being replaced / losing status.”<span class="fallacy-name">Psychoanalysing the opponent</span></td>
+                <td>Imputed motives are unfalsifiable and symmetric—both sides can play. Fear may explain intensity; it does not settle copyright, emissions or quality.</td>
+                <td>Engage the stated reasons and the measurable stakes. Motive is context, never a refutation.</td>
               </tr>
             </tbody>
           </table>
