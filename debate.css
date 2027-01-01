@@ -104,3 +104,35 @@
   .debate__fig, .debate-card, .debate__fill { transition: none; }
   .debate__objection.is-on, .debate__fig.is-hit, .debate__fig.is-pointing { animation-duration: .01s; }
 }
+
+/* v2: courtroom backdrop, poses, difficulty, streak */
+.debate__court{background:
+  radial-gradient(60% 42% at 22% 30%,var(--cyan-tint),transparent 70%),
+  radial-gradient(60% 42% at 78% 30%,var(--magenta-tint,var(--cyan-tint)),transparent 70%),
+  repeating-linear-gradient(90deg,transparent 0 118px,var(--line) 118px 120px),
+  linear-gradient(180deg,var(--surface-raised),var(--surface));}
+.debate__arena{position:relative;border-bottom:6px solid var(--line-strong);
+  background:linear-gradient(180deg,transparent 78%,var(--surface-raised));border-radius:var(--radius-md);}
+.debate__diff{display:flex;flex-wrap:wrap;gap:var(--space-3);justify-content:center;margin-top:var(--space-4);}
+.debate__round{display:grid;gap:2px;text-align:center;justify-items:center;}
+.debate__streak{color:var(--warning);font:700 12px/16px var(--font-mono);min-height:16px;}
+.debate__sound{cursor:pointer;background:none;border:1px solid var(--line-strong);border-radius:999px;
+  color:var(--ink-muted);font:600 11px/16px var(--font-mono);padding:2px 10px;}
+.debate__judge{width:min(130px,24vw);margin-inline:auto;}
+.debate__judge svg{display:block;width:100%;height:auto;}
+.debate__judge.is-ruling .gavel{animation:debate-gavel .5s ease;}
+.fig-sweat{opacity:0;}
+.debate__fig.is-hit .fig-sweat{opacity:1;}
+.debate__fig.is-thinking{animation:debate-think 1.6s ease-in-out infinite;}
+.debate__fig.is-win{animation:debate-win .7s ease infinite alternate;}
+.debate__fig.is-lose{transform:translateY(10px) rotate(-4deg);opacity:.75;}
+.debate__fig--opp.is-lose{transform:scaleX(-1) translateY(10px) rotate(-4deg);}
+.debate__fig--opp.is-thinking{animation:debate-think-opp 1.6s ease-in-out infinite;}
+.debate__fig--opp.is-win{animation:debate-win-opp .7s ease infinite alternate;}
+@keyframes debate-gavel{0%,100%{transform:rotate(0)}35%{transform:rotate(-38deg)}60%{transform:rotate(8deg)}}
+@keyframes debate-think{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-5px) rotate(1deg)}}
+@keyframes debate-think-opp{0%,100%{transform:scaleX(-1) translateY(0)}50%{transform:scaleX(-1) translateY(-5px)}}
+@keyframes debate-win{from{transform:translateY(0)}to{transform:translateY(-12px) rotate(2deg)}}
+@keyframes debate-win-opp{from{transform:scaleX(-1) translateY(0)}to{transform:scaleX(-1) translateY(-12px)}}
+@media (max-width:720px){.debate__judge{display:block;width:84px}.debate__arena{grid-template-columns:1fr auto 1fr}}
+@media (prefers-reduced-motion:reduce){.debate__fig.is-thinking,.debate__fig.is-win,.debate__judge.is-ruling .gavel{animation-duration:.01s}}
