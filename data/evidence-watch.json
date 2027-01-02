@@ -3,7 +3,7 @@
   "site": "https://ai-for-and-against.thebooleanjulian.dev",
   "generated_by": "scripts/update_watch.py",
   "editorial_review": "2026-12-22",
-  "last_checked_utc": "2027-01-01T14:26:36Z",
+  "last_checked_utc": "2027-01-02T12:57:01Z",
   "windows": {
     "peer_reviewed_days": 21,
     "official_days": 60
@@ -16,7 +16,7 @@
       "kind": "peer_reviewed",
       "ok": true,
       "count": 98,
-      "selected": 5,
+      "selected": 4,
       "error": null
     },
     {
@@ -25,7 +25,7 @@
       "kind": "peer_reviewed",
       "ok": true,
       "count": 98,
-      "selected": 3,
+      "selected": 4,
       "error": null
     },
     {
@@ -154,17 +154,17 @@
       "first_seen_utc": "2027-01-01T14:26:36Z"
     },
     {
-      "id": "pr:2180e1a1097efe87",
-      "title": "Development and Validation of a Foundation Model-Based System for Neoplasia Detection in Ulcerative Colitis Patients: A Multicenter Study.",
-      "url": "https://doi.org/10.1111/den.70357",
-      "date": "2027-01-01",
+      "id": "pr:127ad3157f7e7714",
+      "title": "Reliability and Safety of Medication Counseling Through Generative AI: Content Analysis",
+      "url": "https://doi.org/10.2196/91909",
+      "date": "2026-12-31",
       "kind": "peer_reviewed",
-      "source": "Europe PMC",
-      "source_id": "europe_pmc",
-      "venue": "Digestive endoscopy : official journal of the Japan Gastroenterological Endoscopy Society",
-      "byline": "Zhang L et al.",
+      "source": "OpenAlex",
+      "source_id": "openalex",
+      "venue": "Journal of Medical Internet Research",
+      "byline": "Yasi Mojab et al.",
       "excerpt": "",
-      "doi": "10.1111/den.70357",
+      "doi": "10.2196/91909",
       "first_seen_utc": "2027-01-01T14:26:36Z"
     },
     {
@@ -182,18 +182,18 @@
       "first_seen_utc": "2027-01-01T14:26:36Z"
     },
     {
-      "id": "pr:127ad3157f7e7714",
-      "title": "Reliability and Safety of Medication Counseling Through Generative AI: Content Analysis.",
-      "url": "https://doi.org/10.2196/91909",
+      "id": "pr:aeed5e9dee141910",
+      "title": "Fidelity of ChatGPT-5 in reproducing international expert consensus on the surgical management of progressive collapsing foot deformity.",
+      "url": "https://doi.org/10.1016/j.otsr.2026.105073",
       "date": "2026-12-31",
       "kind": "peer_reviewed",
       "source": "Europe PMC",
       "source_id": "europe_pmc",
-      "venue": "Journal of medical Internet research",
-      "byline": "Mojab Y et al.",
+      "venue": "Orthopaedics & traumatology, surgery & research : OTSR",
+      "byline": "Micicoi L et al.",
       "excerpt": "",
-      "doi": "10.2196/91909",
-      "first_seen_utc": "2027-01-01T14:26:36Z"
+      "doi": "10.1016/j.otsr.2026.105073",
+      "first_seen_utc": "2027-01-02T12:57:01Z"
     },
     {
       "id": "pr:c77542c1bd25d4dc",
